@@ -1,0 +1,87 @@
+import json
+from pathlib import Path
+
+DATA_PATH = Path("src/data/sf_zones_geojson.json")
+
+TOTAL_CURRENT_AMBULANCES = 60
+TOTAL_OPTIMIZED_AMBULANCES = 60
+MEDICS_PER_AMBULANCE = 2
+
+with open(DATA_PATH, "r") as f:
+    data = json.load(f)
+
+features = data["features"]
+
+# Use predicted calls as demand weight
+total_demand = sum(
+    feature["properties"].get("predicted_calls_daily") or 0
+    for feature in features
+)
+
+def allocate(total_ambulances):
+    raw = []
+
+    for i, feature in enumerate(features):
+        props = feature["properties"]
+        demand = props.get("predicted_calls_daily") or 0
+
+        if total_demand == 0:
+            share = 1 / len(features)
+        else:
+            share = demand / total_demand
+
+        exact = share * total_ambulances
+        base = int(exact)
+
+        raw.append({
+            "index": i,
+            "base": base,
+            "remainder": exact - base,
+        })
+
+    # Give every zone at least 1 ambulance if possible
+    for item in raw:
+        if item["base"] == 0:
+            item["base"] = 1
+
+    current_total = sum(item["base"] for item in raw)
+
+    # If we gave out too many, remove from lowest-remainder zones but keep minimum 1
+    while current_total > total_ambulances:
+        candidates = [item for item in raw if item["base"] > 1]
+        if not candidates:
+            break
+
+        item = min(candidates, key=lambda x: x["remainder"])
+        item["base"] -= 1
+        current_total -= 1
+
+    # If we gave out too few, add to highest-remainder zones
+    while current_total < total_ambulances:
+        item = max(raw, key=lambda x: x["remainder"])
+        item["base"] += 1
+        item["remainder"] = 0
+        current_total += 1
+
+    return {item["index"]: item["base"] for item in raw}
+
+current_alloc = allocate(TOTAL_CURRENT_AMBULANCES)
+optimized_alloc = allocate(TOTAL_OPTIMIZED_AMBULANCES)
+
+for i, feature in enumerate(features):
+    props = feature["properties"]
+
+    props["current_ambulances"] = current_alloc[i]
+    props["optimized_ambulances"] = optimized_alloc[i]
+
+    props["current_medics"] = current_alloc[i] * MEDICS_PER_AMBULANCE
+    props["optimized_medics"] = optimized_alloc[i] * MEDICS_PER_AMBULANCE
+
+with open(DATA_PATH, "w") as f:
+    json.dump(data, f, indent=2)
+
+print("Updated ambulance and medic counts.")
+print(f"Current ambulances: {sum(f['properties']['current_ambulances'] for f in features)}")
+print(f"Optimized ambulances: {sum(f['properties']['optimized_ambulances'] for f in features)}")
+print(f"Current medics: {sum(f['properties']['current_medics'] for f in features)}")
+print(f"Optimized medics: {sum(f['properties']['optimized_medics'] for f in features)}")

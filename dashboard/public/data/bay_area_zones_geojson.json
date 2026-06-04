@@ -1,0 +1,2249 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0000",
+        "neighborhood": "Bayview Hunters Point",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 26.074,
+        "current_response_minutes": 10.31,
+        "optimized_response_minutes": 9.49,
+        "probability_over_8": 0.4972,
+        "equity_risk_score": 53,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Bayview Hunters Point (San Francisco) has 2112 observed responses in the processed dataset. The average total response time is 10.3 minutes, with 50% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.39634067768779,
+              37.72824671157093
+            ],
+            [
+              -122.38362174294477,
+              37.72824671157093
+            ],
+            [
+              -122.38362174294477,
+              37.73830571307016
+            ],
+            [
+              -122.39634067768779,
+              37.73830571307016
+            ],
+            [
+              -122.39634067768779,
+              37.72824671157093
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0001",
+        "neighborhood": "Bernal Heights",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 9.634,
+        "current_response_minutes": 9.89,
+        "optimized_response_minutes": 9.1,
+        "probability_over_8": 0.4971,
+        "equity_risk_score": 52,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Bernal Heights (San Francisco) has 684 observed responses in the processed dataset. The average total response time is 9.9 minutes, with 50% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42323401918766,
+              37.735946726243625
+            ],
+            [
+              -122.41044028816323,
+              37.735946726243625
+            ],
+            [
+              -122.41044028816323,
+              37.74606382546105
+            ],
+            [
+              -122.42323401918766,
+              37.74606382546105
+            ],
+            [
+              -122.42323401918766,
+              37.735946726243625
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0002",
+        "neighborhood": "Castro/Upper Market",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 14.426,
+        "current_response_minutes": 8.63,
+        "optimized_response_minutes": 7.94,
+        "probability_over_8": 0.3772,
+        "equity_risk_score": 46,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Castro/Upper Market (San Francisco) has 981 observed responses in the processed dataset. The average total response time is 8.6 minutes, with 38% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43919083660077,
+              37.75883409553161
+            ],
+            [
+              -122.42640843353175,
+              37.75883409553161
+            ],
+            [
+              -122.42640843353175,
+              37.76893911140009
+            ],
+            [
+              -122.43919083660077,
+              37.76893911140009
+            ],
+            [
+              -122.43919083660077,
+              37.75883409553161
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0003",
+        "neighborhood": "Chinatown",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 11.066,
+        "current_response_minutes": 8.92,
+        "optimized_response_minutes": 8.21,
+        "probability_over_8": 0.3698,
+        "equity_risk_score": 47,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Chinatown (San Francisco) has 841 observed responses in the processed dataset. The average total response time is 8.9 minutes, with 37% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41375969251412,
+              37.79124886493032
+            ],
+            [
+              -122.40096447419457,
+              37.79124886493032
+            ],
+            [
+              -122.40096447419457,
+              37.80135957665352
+            ],
+            [
+              -122.41375969251412,
+              37.80135957665352
+            ],
+            [
+              -122.41375969251412,
+              37.79124886493032
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0004",
+        "neighborhood": "Excelsior",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 9.867,
+        "current_response_minutes": 9.58,
+        "optimized_response_minutes": 8.81,
+        "probability_over_8": 0.4595,
+        "equity_risk_score": 50,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Excelsior (San Francisco) has 740 observed responses in the processed dataset. The average total response time is 9.6 minutes, with 46% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43953583623404,
+              37.714905238210875
+            ],
+            [
+              -122.4267486205227,
+              37.714905238210875
+            ],
+            [
+              -122.4267486205227,
+              37.72502005908642
+            ],
+            [
+              -122.43953583623404,
+              37.72502005908642
+            ],
+            [
+              -122.43953583623404,
+              37.714905238210875
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0005",
+        "neighborhood": "Financial District/South Beach",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 37.085,
+        "current_response_minutes": 9.58,
+        "optimized_response_minutes": 8.81,
+        "probability_over_8": 0.4196,
+        "equity_risk_score": 50,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Financial District/South Beach (San Francisco) has 3041 observed responses in the processed dataset. The average total response time is 9.6 minutes, with 42% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.40630910382514,
+              37.78418620073417
+            ],
+            [
+              -122.39362837660762,
+              37.78418620073417
+            ],
+            [
+              -122.39362837660762,
+              37.79420740616882
+            ],
+            [
+              -122.40630910382514,
+              37.79420740616882
+            ],
+            [
+              -122.40630910382514,
+              37.78418620073417
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0006",
+        "neighborhood": "Glen Park",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 3.593,
+        "current_response_minutes": 9.57,
+        "optimized_response_minutes": 8.8,
+        "probability_over_8": 0.4845,
+        "equity_risk_score": 50,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Glen Park (San Francisco) has 194 observed responses in the processed dataset. The average total response time is 9.6 minutes, with 48% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43903639101185,
+              37.73317454965582
+            ],
+            [
+              -122.4262179285758,
+              37.73317454965582
+            ],
+            [
+              -122.4262179285758,
+              37.7433115843648
+            ],
+            [
+              -122.43903639101185,
+              37.7433115843648
+            ],
+            [
+              -122.43903639101185,
+              37.73317454965582
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0007",
+        "neighborhood": "Golden Gate Park",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 6.104,
+        "current_response_minutes": 9.18,
+        "optimized_response_minutes": 8.45,
+        "probability_over_8": 0.4523,
+        "equity_risk_score": 49,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Golden Gate Park (San Francisco) has 409 observed responses in the processed dataset. The average total response time is 9.2 minutes, with 45% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47547220588125,
+              37.76478286942674
+            ],
+            [
+              -122.46265933257841,
+              37.76478286942674
+            ],
+            [
+              -122.46265933257841,
+              37.77491115693023
+            ],
+            [
+              -122.47547220588125,
+              37.77491115693023
+            ],
+            [
+              -122.47547220588125,
+              37.76478286942674
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0008",
+        "neighborhood": "Haight Ashbury",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 8.522,
+        "current_response_minutes": 8.76,
+        "optimized_response_minutes": 8.06,
+        "probability_over_8": 0.4046,
+        "equity_risk_score": 47,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Haight Ashbury (San Francisco) has 571 observed responses in the processed dataset. The average total response time is 8.8 minutes, with 40% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.45046774073874,
+              37.76444437237256
+            ],
+            [
+              -122.43766326451522,
+              37.76444437237256
+            ],
+            [
+              -122.43766326451522,
+              37.77456606895844
+            ],
+            [
+              -122.45046774073874,
+              37.77456606895844
+            ],
+            [
+              -122.45046774073874,
+              37.76444437237256
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0009",
+        "neighborhood": "Hayes Valley",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 11.903,
+        "current_response_minutes": 8.53,
+        "optimized_response_minutes": 7.85,
+        "probability_over_8": 0.3594,
+        "equity_risk_score": 46,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Hayes Valley (San Francisco) has 857 observed responses in the processed dataset. The average total response time is 8.5 minutes, with 36% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43382202136173,
+              37.76992608844778
+            ],
+            [
+              -122.42103131781913,
+              37.76992608844778
+            ],
+            [
+              -122.42103131781913,
+              37.780036149216166
+            ],
+            [
+              -122.43382202136173,
+              37.780036149216166
+            ],
+            [
+              -122.43382202136173,
+              37.76992608844778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0010",
+        "neighborhood": "Inner Richmond",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 7.309,
+        "current_response_minutes": 8.14,
+        "optimized_response_minutes": 7.49,
+        "probability_over_8": 0.3219,
+        "equity_risk_score": 44,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Inner Richmond (San Francisco) has 497 observed responses in the processed dataset. The average total response time is 8.1 minutes, with 32% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47178285543099,
+              37.775506932088305
+            ],
+            [
+              -122.45897265362332,
+              37.775506932088305
+            ],
+            [
+              -122.45897265362332,
+              37.78563163934027
+            ],
+            [
+              -122.47178285543099,
+              37.78563163934027
+            ],
+            [
+              -122.47178285543099,
+              37.775506932088305
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0011",
+        "neighborhood": "Inner Sunset",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 8.954,
+        "current_response_minutes": 9.06,
+        "optimized_response_minutes": 8.34,
+        "probability_over_8": 0.4141,
+        "equity_risk_score": 48,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Inner Sunset (San Francisco) has 582 observed responses in the processed dataset. The average total response time is 9.1 minutes, with 41% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47104768610522,
+              37.75564043389202
+            ],
+            [
+              -122.4582453001491,
+              37.75564043389202
+            ],
+            [
+              -122.4582453001491,
+              37.76576168294647
+            ],
+            [
+              -122.47104768610522,
+              37.76576168294647
+            ],
+            [
+              -122.47104768610522,
+              37.75564043389202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0012",
+        "neighborhood": "Japantown",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 5.914,
+        "current_response_minutes": 8.76,
+        "optimized_response_minutes": 8.06,
+        "probability_over_8": 0.3768,
+        "equity_risk_score": 46,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Japantown (San Francisco) has 414 observed responses in the processed dataset. The average total response time is 8.8 minutes, with 38% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43924362243821,
+              37.78028387583434
+            ],
+            [
+              -122.42642831959076,
+              37.78028387583434
+            ],
+            [
+              -122.42642831959076,
+              37.79041195991445
+            ],
+            [
+              -122.43924362243821,
+              37.79041195991445
+            ],
+            [
+              -122.43924362243821,
+              37.78028387583434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0013",
+        "neighborhood": "Lakeshore",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 8.928,
+        "current_response_minutes": 11.25,
+        "optimized_response_minutes": 10.35,
+        "probability_over_8": 0.5747,
+        "equity_risk_score": 56,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Lakeshore (San Francisco) has 616 observed responses in the processed dataset. The average total response time is 11.2 minutes, with 57% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.4863826621514,
+              37.715325182216176
+            ],
+            [
+              -122.47358899568626,
+              37.715325182216176
+            ],
+            [
+              -122.47358899568626,
+              37.72544504799161
+            ],
+            [
+              -122.4863826621514,
+              37.72544504799161
+            ],
+            [
+              -122.4863826621514,
+              37.715325182216176
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0014",
+        "neighborhood": "Lincoln Park",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 2.0,
+        "current_response_minutes": 10.48,
+        "optimized_response_minutes": 9.64,
+        "probability_over_8": 0.5,
+        "equity_risk_score": 52,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Lincoln Park (San Francisco) has 22 observed responses in the processed dataset. The average total response time is 10.5 minutes, with 50% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.50340268230963,
+              37.777525492626964
+            ],
+            [
+              -122.49056767723582,
+              37.777525492626964
+            ],
+            [
+              -122.49056767723582,
+              37.78766952510031
+            ],
+            [
+              -122.50340268230963,
+              37.78766952510031
+            ],
+            [
+              -122.50340268230963,
+              37.777525492626964
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0015",
+        "neighborhood": "Lone Mountain/USF",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 7.899,
+        "current_response_minutes": 8.93,
+        "optimized_response_minutes": 8.22,
+        "probability_over_8": 0.4257,
+        "equity_risk_score": 48,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Lone Mountain/USF (San Francisco) has 545 observed responses in the processed dataset. The average total response time is 8.9 minutes, with 43% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.45562774147439,
+              37.77280563198057
+            ],
+            [
+              -122.44282047870908,
+              37.77280563198057
+            ],
+            [
+              -122.44282047870908,
+              37.78292838636805
+            ],
+            [
+              -122.45562774147439,
+              37.78292838636805
+            ],
+            [
+              -122.45562774147439,
+              37.77280563198057
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0016",
+        "neighborhood": "Marina",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 10.75,
+        "current_response_minutes": 8.71,
+        "optimized_response_minutes": 8.01,
+        "probability_over_8": 0.3618,
+        "equity_risk_score": 46,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Marina (San Francisco) has 774 observed responses in the processed dataset. The average total response time is 8.7 minutes, with 36% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.44280435690693,
+              37.79554722620432
+            ],
+            [
+              -122.43000494396905,
+              37.79554722620432
+            ],
+            [
+              -122.43000494396905,
+              37.80566066380085
+            ],
+            [
+              -122.44280435690693,
+              37.80566066380085
+            ],
+            [
+              -122.44280435690693,
+              37.79554722620432
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0017",
+        "neighborhood": "McLaren Park",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 2.8,
+        "current_response_minutes": 15.45,
+        "optimized_response_minutes": 14.21,
+        "probability_over_8": 0.8214,
+        "equity_risk_score": 70,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "McLaren Park (San Francisco) has 28 observed responses in the processed dataset. The average total response time is 15.4 minutes, with 82% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42012379395642,
+              37.71592996296022
+            ],
+            [
+              -122.40729977747215,
+              37.71592996296022
+            ],
+            [
+              -122.40729977747215,
+              37.7260737513255
+            ],
+            [
+              -122.42012379395642,
+              37.7260737513255
+            ],
+            [
+              -122.42012379395642,
+              37.71592996296022
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0018",
+        "neighborhood": "Mission",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 37.434,
+        "current_response_minutes": 9.07,
+        "optimized_response_minutes": 8.34,
+        "probability_over_8": 0.3972,
+        "equity_risk_score": 49,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Mission (San Francisco) has 3706 observed responses in the processed dataset. The average total response time is 9.1 minutes, with 40% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42331952521201,
+              37.756205230927925
+            ],
+            [
+              -122.41067782125319,
+              37.756205230927925
+            ],
+            [
+              -122.41067782125319,
+              37.76619938105264
+            ],
+            [
+              -122.42331952521201,
+              37.76619938105264
+            ],
+            [
+              -122.42331952521201,
+              37.756205230927925
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0019",
+        "neighborhood": "Mission Bay",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 7.5,
+        "current_response_minutes": 9.53,
+        "optimized_response_minutes": 8.77,
+        "probability_over_8": 0.4267,
+        "equity_risk_score": 49,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Mission Bay (San Francisco) has 525 observed responses in the processed dataset. The average total response time is 9.5 minutes, with 43% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.40032790199635,
+              37.767811033896635
+            ],
+            [
+              -122.38752047494842,
+              37.767811033896635
+            ],
+            [
+              -122.38752047494842,
+              37.77793460197765
+            ],
+            [
+              -122.40032790199635,
+              37.77793460197765
+            ],
+            [
+              -122.40032790199635,
+              37.767811033896635
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0020",
+        "neighborhood": "Nob Hill",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 16.167,
+        "current_response_minutes": 7.73,
+        "optimized_response_minutes": 7.11,
+        "probability_over_8": 0.2887,
+        "equity_risk_score": 43,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Nob Hill (San Francisco) has 1261 observed responses in the processed dataset. The average total response time is 7.7 minutes, with 29% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42214453746006,
+              37.785142615217076
+            ],
+            [
+              -122.40937200077944,
+              37.785142615217076
+            ],
+            [
+              -122.40937200077944,
+              37.7952362393761
+            ],
+            [
+              -122.42214453746006,
+              37.7952362393761
+            ],
+            [
+              -122.42214453746006,
+              37.785142615217076
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0021",
+        "neighborhood": "Noe Valley",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 6.727,
+        "current_response_minutes": 8.08,
+        "optimized_response_minutes": 7.43,
+        "probability_over_8": 0.3266,
+        "equity_risk_score": 44,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Noe Valley (San Francisco) has 444 observed responses in the processed dataset. The average total response time is 8.1 minutes, with 33% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43936806431752,
+              37.7447690727346
+            ],
+            [
+              -122.426560458205,
+              37.7447690727346
+            ],
+            [
+              -122.426560458205,
+              37.75489593627441
+            ],
+            [
+              -122.43936806431752,
+              37.75489593627441
+            ],
+            [
+              -122.43936806431752,
+              37.7447690727346
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0022",
+        "neighborhood": "North Beach",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 12.639,
+        "current_response_minutes": 9.88,
+        "optimized_response_minutes": 9.09,
+        "probability_over_8": 0.467,
+        "equity_risk_score": 51,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "North Beach (San Francisco) has 910 observed responses in the processed dataset. The average total response time is 9.9 minutes, with 47% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.4165128192558,
+              37.799367232375126
+            ],
+            [
+              -122.40371974777717,
+              37.799367232375126
+            ],
+            [
+              -122.40371974777717,
+              37.809475136855646
+            ],
+            [
+              -122.4165128192558,
+              37.809475136855646
+            ],
+            [
+              -122.4165128192558,
+              37.799367232375126
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0023",
+        "neighborhood": "Oceanview/Merced/Ingleside",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 8.044,
+        "current_response_minutes": 9.59,
+        "optimized_response_minutes": 8.82,
+        "probability_over_8": 0.4333,
+        "equity_risk_score": 49,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Oceanview/Merced/Ingleside (San Francisco) has 547 observed responses in the processed dataset. The average total response time is 9.6 minutes, with 43% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.46720529634442,
+              37.712850850569545
+            ],
+            [
+              -122.45440850810894,
+              37.712850850569545
+            ],
+            [
+              -122.45440850810894,
+              37.722973523587676
+            ],
+            [
+              -122.46720529634442,
+              37.722973523587676
+            ],
+            [
+              -122.46720529634442,
+              37.712850850569545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0024",
+        "neighborhood": "Outer Mission",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 8.07,
+        "current_response_minutes": 9.93,
+        "optimized_response_minutes": 9.14,
+        "probability_over_8": 0.4799,
+        "equity_risk_score": 51,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Outer Mission (San Francisco) has 573 observed responses in the processed dataset. The average total response time is 9.9 minutes, with 48% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.44986615159141,
+              37.71435685989086
+            ],
+            [
+              -122.43707044056916,
+              37.71435685989086
+            ],
+            [
+              -122.43707044056916,
+              37.7244784751074
+            ],
+            [
+              -122.44986615159141,
+              37.7244784751074
+            ],
+            [
+              -122.44986615159141,
+              37.71435685989086
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0025",
+        "neighborhood": "Outer Richmond",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 13.79,
+        "current_response_minutes": 9.65,
+        "optimized_response_minutes": 8.88,
+        "probability_over_8": 0.4584,
+        "equity_risk_score": 50,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Outer Richmond (San Francisco) has 1117 observed responses in the processed dataset. The average total response time is 9.7 minutes, with 46% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.49964476640214,
+              37.77300047541966
+            ],
+            [
+              -122.4868669151359,
+              37.77300047541966
+            ],
+            [
+              -122.4868669151359,
+              37.78309995817211
+            ],
+            [
+              -122.49964476640214,
+              37.78309995817211
+            ],
+            [
+              -122.49964476640214,
+              37.77300047541966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0026",
+        "neighborhood": "Pacific Heights",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 9.479,
+        "current_response_minutes": 7.73,
+        "optimized_response_minutes": 7.11,
+        "probability_over_8": 0.276,
+        "equity_risk_score": 42,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Pacific Heights (San Francisco) has 692 observed responses in the processed dataset. The average total response time is 7.7 minutes, with 28% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43943656685148,
+              37.78518065937276
+            ],
+            [
+              -122.4266347279462,
+              37.78518065937276
+            ],
+            [
+              -122.4266347279462,
+              37.795297433112786
+            ],
+            [
+              -122.43943656685148,
+              37.795297433112786
+            ],
+            [
+              -122.43943656685148,
+              37.78518065937276
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0027",
+        "neighborhood": "Portola",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 4.941,
+        "current_response_minutes": 10.25,
+        "optimized_response_minutes": 9.43,
+        "probability_over_8": 0.5417,
+        "equity_risk_score": 53,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Portola (San Francisco) has 336 observed responses in the processed dataset. The average total response time is 10.2 minutes, with 54% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41393795679384,
+              37.72166869628136
+            ],
+            [
+              -122.40112879082521,
+              37.72166869628136
+            ],
+            [
+              -122.40112879082521,
+              37.73179995376625
+            ],
+            [
+              -122.41393795679384,
+              37.73179995376625
+            ],
+            [
+              -122.41393795679384,
+              37.72166869628136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0028",
+        "neighborhood": "Potrero Hill",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 6.318,
+        "current_response_minutes": 8.83,
+        "optimized_response_minutes": 8.12,
+        "probability_over_8": 0.3789,
+        "equity_risk_score": 46,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Potrero Hill (San Francisco) has 417 observed responses in the processed dataset. The average total response time is 8.8 minutes, with 38% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.40195076470974,
+              37.75400964501094
+            ],
+            [
+              -122.38914016934783,
+              37.75400964501094
+            ],
+            [
+              -122.38914016934783,
+              37.76413760703703
+            ],
+            [
+              -122.40195076470974,
+              37.76413760703703
+            ],
+            [
+              -122.40195076470974,
+              37.75400964501094
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0029",
+        "neighborhood": "Presidio",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 4.463,
+        "current_response_minutes": 12.32,
+        "optimized_response_minutes": 11.33,
+        "probability_over_8": 0.6598,
+        "equity_risk_score": 60,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Presidio (San Francisco) has 241 observed responses in the processed dataset. The average total response time is 12.3 minutes, with 66% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47356328746088,
+              37.79833757357359
+            ],
+            [
+              -122.46073594392504,
+              37.79833757357359
+            ],
+            [
+              -122.46073594392504,
+              37.808472696102754
+            ],
+            [
+              -122.47356328746088,
+              37.808472696102754
+            ],
+            [
+              -122.47356328746088,
+              37.79833757357359
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0030",
+        "neighborhood": "Presidio Heights",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 4.661,
+        "current_response_minutes": 8.25,
+        "optimized_response_minutes": 7.59,
+        "probability_over_8": 0.3806,
+        "equity_risk_score": 45,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Presidio Heights (San Francisco) has 289 observed responses in the processed dataset. The average total response time is 8.2 minutes, with 38% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.45841503931746,
+              37.78061068852405
+            ],
+            [
+              -122.44559324441957,
+              37.78061068852405
+            ],
+            [
+              -122.44559324441957,
+              37.79074385818875
+            ],
+            [
+              -122.45841503931746,
+              37.79074385818875
+            ],
+            [
+              -122.45841503931746,
+              37.78061068852405
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0031",
+        "neighborhood": "Russian Hill",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 9.761,
+        "current_response_minutes": 8.66,
+        "optimized_response_minutes": 7.97,
+        "probability_over_8": 0.3639,
+        "equity_risk_score": 46,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Russian Hill (San Francisco) has 654 observed responses in the processed dataset. The average total response time is 8.7 minutes, with 36% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42653349268937,
+              37.79553051780463
+            ],
+            [
+              -122.41372790343598,
+              37.79553051780463
+            ],
+            [
+              -122.41372790343598,
+              37.80564883756235
+            ],
+            [
+              -122.42653349268937,
+              37.80564883756235
+            ],
+            [
+              -122.42653349268937,
+              37.79553051780463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0032",
+        "neighborhood": "Seacliff",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 2.682,
+        "current_response_minutes": 10.81,
+        "optimized_response_minutes": 9.95,
+        "probability_over_8": 0.5763,
+        "equity_risk_score": 55,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Seacliff (San Francisco) has 59 observed responses in the processed dataset. The average total response time is 10.8 minutes, with 58% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.49355710123797,
+              37.7813351093112
+            ],
+            [
+              -122.48072333944,
+              37.7813351093112
+            ],
+            [
+              -122.48072333944,
+              37.79147763645152
+            ],
+            [
+              -122.49355710123797,
+              37.79147763645152
+            ],
+            [
+              -122.49355710123797,
+              37.7813351093112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0033",
+        "neighborhood": "South of Market",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 45.329,
+        "current_response_minutes": 9.33,
+        "optimized_response_minutes": 8.58,
+        "probability_over_8": 0.4194,
+        "equity_risk_score": 50,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "South of Market (San Francisco) has 3853 observed responses in the processed dataset. The average total response time is 9.3 minutes, with 42% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41370351337778,
+              37.77405020067533
+            ],
+            [
+              -122.40106632557266,
+              37.77405020067533
+            ],
+            [
+              -122.40106632557266,
+              37.78403837015259
+            ],
+            [
+              -122.41370351337778,
+              37.78403837015259
+            ],
+            [
+              -122.41370351337778,
+              37.77405020067533
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0034",
+        "neighborhood": "Sunset/Parkside",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 20.2,
+        "current_response_minutes": 10.44,
+        "optimized_response_minutes": 9.6,
+        "probability_over_8": 0.5204,
+        "equity_risk_score": 54,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Sunset/Parkside (San Francisco) has 1616 observed responses in the processed dataset. The average total response time is 10.4 minutes, with 52% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.4979731334561,
+              37.74542475176556
+            ],
+            [
+              -122.48522572324438,
+              37.74542475176556
+            ],
+            [
+              -122.48522572324438,
+              37.75550393286439
+            ],
+            [
+              -122.4979731334561,
+              37.75550393286439
+            ],
+            [
+              -122.4979731334561,
+              37.74542475176556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0035",
+        "neighborhood": "Tenderloin",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 52.168,
+        "current_response_minutes": 8.86,
+        "optimized_response_minutes": 8.15,
+        "probability_over_8": 0.3925,
+        "equity_risk_score": 49,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Tenderloin (San Francisco) has 5269 observed responses in the processed dataset. The average total response time is 8.9 minutes, with 39% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42064487090897,
+              37.77831586059696
+            ],
+            [
+              -122.40807985133435,
+              37.77831586059696
+            ],
+            [
+              -122.40807985133435,
+              37.788246420572136
+            ],
+            [
+              -122.42064487090897,
+              37.788246420572136
+            ],
+            [
+              -122.42064487090897,
+              37.77831586059696
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0036",
+        "neighborhood": "Treasure Island",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 3.707,
+        "current_response_minutes": 12.33,
+        "optimized_response_minutes": 11.34,
+        "probability_over_8": 0.5987,
+        "equity_risk_score": 59,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Treasure Island (San Francisco) has 152 observed responses in the processed dataset. The average total response time is 12.3 minutes, with 60% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.37982055320379,
+              37.8198967002673
+            ],
+            [
+              -122.36698487884885,
+              37.8198967002673
+            ],
+            [
+              -122.36698487884885,
+              37.83003544373269
+            ],
+            [
+              -122.37982055320379,
+              37.83003544373269
+            ],
+            [
+              -122.37982055320379,
+              37.8198967002673
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0037",
+        "neighborhood": "Twin Peaks",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 3.7,
+        "current_response_minutes": 9.16,
+        "optimized_response_minutes": 8.43,
+        "probability_over_8": 0.427,
+        "equity_risk_score": 48,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Twin Peaks (San Francisco) has 185 observed responses in the processed dataset. The average total response time is 9.2 minutes, with 43% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.45625299926037,
+              37.74442530496988
+            ],
+            [
+              -122.44343212506395,
+              37.74442530496988
+            ],
+            [
+              -122.44343212506395,
+              37.75456270584094
+            ],
+            [
+              -122.45625299926037,
+              37.75456270584094
+            ],
+            [
+              -122.45625299926037,
+              37.74442530496988
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0038",
+        "neighborhood": "Unmapped San Francisco calls",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 1.946,
+        "current_response_minutes": 0.1,
+        "optimized_response_minutes": 3.5,
+        "probability_over_8": 0.0,
+        "equity_risk_score": 35,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Unmapped San Francisco calls (San Francisco) has 72 observed responses in the processed dataset. The average total response time is 0.1 minutes, with 0% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.35284902324219,
+              37.6994847135608
+            ],
+            [
+              -122.34003011536893,
+              37.6994847135608
+            ],
+            [
+              -122.34003011536893,
+              37.70962671180032
+            ],
+            [
+              -122.35284902324219,
+              37.70962671180032
+            ],
+            [
+              -122.35284902324219,
+              37.6994847135608
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0039",
+        "neighborhood": "Visitacion Valley",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 7.221,
+        "current_response_minutes": 11.6,
+        "optimized_response_minutes": 10.67,
+        "probability_over_8": 0.6497,
+        "equity_risk_score": 59,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Visitacion Valley (San Francisco) has 491 observed responses in the processed dataset. The average total response time is 11.6 minutes, with 65% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41990283639804,
+              37.70679128195747
+            ],
+            [
+              -122.40710421451844,
+              37.70679128195747
+            ],
+            [
+              -122.40710421451844,
+              37.716916233317484
+            ],
+            [
+              -122.41990283639804,
+              37.716916233317484
+            ],
+            [
+              -122.41990283639804,
+              37.70679128195747
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0040",
+        "neighborhood": "West of Twin Peaks",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 12.127,
+        "current_response_minutes": 9.23,
+        "optimized_response_minutes": 8.49,
+        "probability_over_8": 0.4344,
+        "equity_risk_score": 49,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "West of Twin Peaks (San Francisco) has 861 observed responses in the processed dataset. The average total response time is 9.2 minutes, with 43% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.46709796963881,
+              37.731404883765656
+            ],
+            [
+              -122.45431412995237,
+              37.731404883765656
+            ],
+            [
+              -122.45431412995237,
+              37.741514781795324
+            ],
+            [
+              -122.46709796963881,
+              37.741514781795324
+            ],
+            [
+              -122.46709796963881,
+              37.731404883765656
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0041",
+        "neighborhood": "Western Addition",
+        "county": "San Francisco County",
+        "population": null,
+        "predicted_calls_daily": 17.911,
+        "current_response_minutes": 8.25,
+        "optimized_response_minutes": 7.59,
+        "probability_over_8": 0.3604,
+        "equity_risk_score": 45,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "Western Addition (San Francisco) has 1415 observed responses in the processed dataset. The average total response time is 8.2 minutes, with 36% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43594239744766,
+              37.77685187273599
+            ],
+            [
+              -122.42317922155303,
+              37.77685187273599
+            ],
+            [
+              -122.42317922155303,
+              37.786939231454824
+            ],
+            [
+              -122.43594239744766,
+              37.786939231454824
+            ],
+            [
+              -122.43594239744766,
+              37.77685187273599
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0042",
+        "neighborhood": "ADMIN",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 1.0,
+        "current_response_minutes": 24.36,
+        "optimized_response_minutes": 22.41,
+        "probability_over_8": 0.9091,
+        "equity_risk_score": 90,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "ADMIN (San Jose) has 11 observed responses in the processed dataset. The average total response time is 24.4 minutes, with 91% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.78410627210846,
+              37.30363633074192
+            ],
+            [
+              -121.76360755651356,
+              37.30363633074192
+            ],
+            [
+              -121.76360755651356,
+              37.31993995932104
+            ],
+            [
+              -121.78410627210846,
+              37.31993995932104
+            ],
+            [
+              -121.78410627210846,
+              37.30363633074192
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0043",
+        "neighborhood": "BAT1",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 37.203,
+        "current_response_minutes": 6.83,
+        "optimized_response_minutes": 6.28,
+        "probability_over_8": 0.1935,
+        "equity_risk_score": 95,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "BAT1 (San Jose) has 99742 observed responses in the processed dataset. The average total response time is 6.8 minutes, with 19% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.88535347441444,
+              37.32168111028657
+            ],
+            [
+              -121.87305128279178,
+              37.32168111028657
+            ],
+            [
+              -121.87305128279178,
+              37.33146371898223
+            ],
+            [
+              -121.88535347441444,
+              37.33146371898223
+            ],
+            [
+              -121.88535347441444,
+              37.32168111028657
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0044",
+        "neighborhood": "BAT10",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 30.225,
+        "current_response_minutes": 6.93,
+        "optimized_response_minutes": 6.38,
+        "probability_over_8": 0.1951,
+        "equity_risk_score": 85,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "BAT10 (San Jose) has 81093 observed responses in the processed dataset. The average total response time is 6.9 minutes, with 20% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.947501685879,
+              37.29478437601078
+            ],
+            [
+              -121.93367088466509,
+              37.29478437601078
+            ],
+            [
+              -121.93367088466509,
+              37.30578636985054
+            ],
+            [
+              -121.947501685879,
+              37.30578636985054
+            ],
+            [
+              -121.947501685879,
+              37.29478437601078
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0045",
+        "neighborhood": "BAT13",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 30.072,
+        "current_response_minutes": 7.22,
+        "optimized_response_minutes": 6.64,
+        "probability_over_8": 0.2297,
+        "equity_risk_score": 85,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "BAT13 (San Jose) has 80654 observed responses in the processed dataset. The average total response time is 7.2 minutes, with 23% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.84530837432872,
+              37.244850884545144
+            ],
+            [
+              -121.83145068061306,
+              37.244850884545144
+            ],
+            [
+              -121.83145068061306,
+              37.25588158287728
+            ],
+            [
+              -121.84530837432872,
+              37.25588158287728
+            ],
+            [
+              -121.84530837432872,
+              37.244850884545144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0046",
+        "neighborhood": "BAT2",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 33.272,
+        "current_response_minutes": 6.91,
+        "optimized_response_minutes": 6.36,
+        "probability_over_8": 0.186,
+        "equity_risk_score": 89,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "BAT2 (San Jose) has 89202 observed responses in the processed dataset. The average total response time is 6.9 minutes, with 19% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.8224721011449,
+              37.33326735965213
+            ],
+            [
+              -121.80930114790392,
+              37.33326735965213
+            ],
+            [
+              -121.80930114790392,
+              37.343739137709086
+            ],
+            [
+              -121.8224721011449,
+              37.343739137709086
+            ],
+            [
+              -121.8224721011449,
+              37.33326735965213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0047",
+        "neighborhood": "BAT29",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 14.983,
+        "current_response_minutes": 7.46,
+        "optimized_response_minutes": 6.86,
+        "probability_over_8": 0.2681,
+        "equity_risk_score": 51,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "BAT29 (San Jose) has 17515 observed responses in the processed dataset. The average total response time is 7.5 minutes, with 27% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.90171053882206,
+              37.373493641692384
+            ],
+            [
+              -121.88263324175476,
+              37.373493641692384
+            ],
+            [
+              -121.88263324175476,
+              37.388652752197494
+            ],
+            [
+              -121.90171053882206,
+              37.388652752197494
+            ],
+            [
+              -121.90171053882206,
+              37.373493641692384
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0048",
+        "neighborhood": "BAT5",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 19.49,
+        "current_response_minutes": 7.49,
+        "optimized_response_minutes": 6.89,
+        "probability_over_8": 0.2671,
+        "equity_risk_score": 58,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "BAT5 (San Jose) has 29508 observed responses in the processed dataset. The average total response time is 7.5 minutes, with 27% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.90273183082692,
+              37.371826463422366
+            ],
+            [
+              -121.88464189223123,
+              37.371826463422366
+            ],
+            [
+              -121.88464189223123,
+              37.386201398581164
+            ],
+            [
+              -121.90273183082692,
+              37.386201398581164
+            ],
+            [
+              -121.90273183082692,
+              37.371826463422366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0049",
+        "neighborhood": "MISC",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 1.0,
+        "current_response_minutes": 6.33,
+        "optimized_response_minutes": 5.82,
+        "probability_over_8": 0.1667,
+        "equity_risk_score": 39,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "MISC (San Jose) has 6 observed responses in the processed dataset. The average total response time is 6.3 minutes, with 17% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.88288459390151,
+              37.27853951391189
+            ],
+            [
+              -121.86239230609849,
+              37.27853951391189
+            ],
+            [
+              -121.86239230609849,
+              37.294843469421444
+            ],
+            [
+              -121.88288459390151,
+              37.294843469421444
+            ],
+            [
+              -121.88288459390151,
+              37.27853951391189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0050",
+        "neighborhood": "MUTAI",
+        "county": "Santa Clara County",
+        "population": null,
+        "predicted_calls_daily": 1.0,
+        "current_response_minutes": 26.0,
+        "optimized_response_minutes": 23.92,
+        "probability_over_8": 1.0,
+        "equity_risk_score": 96,
+        "current_ambulances": 0,
+        "optimized_ambulances": 0,
+        "recommendation": "MUTAI (San Jose) has 1 observed responses in the processed dataset. The average total response time is 26.0 minutes, with 100% exceeding 8 minutes. This layer is a standardized data view for simulation and planning, not a live operations feed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.74600476792061,
+              37.131931157532875
+            ],
+            [
+              -121.72555185145363,
+              37.131931157532875
+            ],
+            [
+              -121.72555185145363,
+              37.14823543997288
+            ],
+            [
+              -121.74600476792061,
+              37.14823543997288
+            ],
+            [
+              -121.74600476792061,
+              37.131931157532875
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

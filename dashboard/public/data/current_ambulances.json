@@ -1,0 +1,3002 @@
+[
+  {
+    "ambulance_id": "CUR-SF-1-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-CUR-SF-1-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-1-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-CUR-SF-1-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-1-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-CUR-SF-1-03",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-1-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-CUR-SF-1-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-1-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-CUR-SF-1-05",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-10-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-10",
+    "base_name": "San Francisco Fire Station 10",
+    "position": [
+      37.78561,
+      -122.446821
+    ],
+    "lat": 37.78561,
+    "lon": -122.446821,
+    "route_id": "ROUTE-CUR-SF-10-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-10-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-10",
+    "base_name": "San Francisco Fire Station 10",
+    "position": [
+      37.78561,
+      -122.446821
+    ],
+    "lat": 37.78561,
+    "lon": -122.446821,
+    "route_id": "ROUTE-CUR-SF-10-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-11-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-CUR-SF-11-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-11-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-CUR-SF-11-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-11-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-CUR-SF-11-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-11-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-CUR-SF-11-04",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-12-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-12",
+    "base_name": "San Francisco Fire Station 12",
+    "position": [
+      37.763497,
+      -122.452642
+    ],
+    "lat": 37.763497,
+    "lon": -122.452642,
+    "route_id": "ROUTE-CUR-SF-12-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-12-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-12",
+    "base_name": "San Francisco Fire Station 12",
+    "position": [
+      37.763497,
+      -122.452642
+    ],
+    "lat": 37.763497,
+    "lon": -122.452642,
+    "route_id": "ROUTE-CUR-SF-12-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-13-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-CUR-SF-13-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-13-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-CUR-SF-13-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-13-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-CUR-SF-13-03",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-13-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-CUR-SF-13-04",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-13-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-CUR-SF-13-05",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-14-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-14",
+    "base_name": "San Francisco Fire Station 14",
+    "position": [
+      37.779002,
+      -122.486039
+    ],
+    "lat": 37.779002,
+    "lon": -122.486039,
+    "route_id": "ROUTE-CUR-SF-14-01",
+    "zone_id": "san_francisco_zone_0025"
+  },
+  {
+    "ambulance_id": "CUR-SF-14-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-14",
+    "base_name": "San Francisco Fire Station 14",
+    "position": [
+      37.779002,
+      -122.486039
+    ],
+    "lat": 37.779002,
+    "lon": -122.486039,
+    "route_id": "ROUTE-CUR-SF-14-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-15-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-15",
+    "base_name": "San Francisco Fire Station 15",
+    "position": [
+      37.723452,
+      -122.452899
+    ],
+    "lat": 37.723452,
+    "lon": -122.452899,
+    "route_id": "ROUTE-CUR-SF-15-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-15-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-15",
+    "base_name": "San Francisco Fire Station 15",
+    "position": [
+      37.723452,
+      -122.452899
+    ],
+    "lat": 37.723452,
+    "lon": -122.452899,
+    "route_id": "ROUTE-CUR-SF-15-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-16-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-CUR-SF-16-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-16-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-CUR-SF-16-02",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-16-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-CUR-SF-16-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-16-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-CUR-SF-16-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-17-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-CUR-SF-17-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-17-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-CUR-SF-17-02",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "CUR-SF-17-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-CUR-SF-17-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-17-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-CUR-SF-17-04",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-18-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-18",
+    "base_name": "San Francisco Fire Station 18",
+    "position": [
+      37.750991,
+      -122.490556
+    ],
+    "lat": 37.750991,
+    "lon": -122.490556,
+    "route_id": "ROUTE-CUR-SF-18-01",
+    "zone_id": "san_francisco_zone_0034"
+  },
+  {
+    "ambulance_id": "CUR-SF-18-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-18",
+    "base_name": "San Francisco Fire Station 18",
+    "position": [
+      37.750991,
+      -122.490556
+    ],
+    "lat": 37.750991,
+    "lon": -122.490556,
+    "route_id": "ROUTE-CUR-SF-18-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-19-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-19",
+    "base_name": "San Francisco Fire Station 19",
+    "position": [
+      37.727845,
+      -122.478913
+    ],
+    "lat": 37.727845,
+    "lon": -122.478913,
+    "route_id": "ROUTE-CUR-SF-19-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-19-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-19",
+    "base_name": "San Francisco Fire Station 19",
+    "position": [
+      37.727845,
+      -122.478913
+    ],
+    "lat": 37.727845,
+    "lon": -122.478913,
+    "route_id": "ROUTE-CUR-SF-19-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-2-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-2",
+    "base_name": "San Francisco Fire Station 2",
+    "position": [
+      37.797018,
+      -122.409903
+    ],
+    "lat": 37.797018,
+    "lon": -122.409903,
+    "route_id": "ROUTE-CUR-SF-2-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-2-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-2",
+    "base_name": "San Francisco Fire Station 2",
+    "position": [
+      37.797018,
+      -122.409903
+    ],
+    "lat": 37.797018,
+    "lon": -122.409903,
+    "route_id": "ROUTE-CUR-SF-2-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-20-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-20",
+    "base_name": "San Francisco Fire Station 20",
+    "position": [
+      37.751179,
+      -122.456231
+    ],
+    "lat": 37.751179,
+    "lon": -122.456231,
+    "route_id": "ROUTE-CUR-SF-20-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-20-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-20",
+    "base_name": "San Francisco Fire Station 20",
+    "position": [
+      37.751179,
+      -122.456231
+    ],
+    "lat": 37.751179,
+    "lon": -122.456231,
+    "route_id": "ROUTE-CUR-SF-20-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-21-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-CUR-SF-21-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-21-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-CUR-SF-21-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-21-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-CUR-SF-21-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-21-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-CUR-SF-21-04",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-22-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-22",
+    "base_name": "San Francisco Fire Station 22",
+    "position": [
+      37.763984,
+      -122.47369
+    ],
+    "lat": 37.763984,
+    "lon": -122.47369,
+    "route_id": "ROUTE-CUR-SF-22-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-22-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-22",
+    "base_name": "San Francisco Fire Station 22",
+    "position": [
+      37.763984,
+      -122.47369
+    ],
+    "lat": 37.763984,
+    "lon": -122.47369,
+    "route_id": "ROUTE-CUR-SF-22-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-23-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-23",
+    "base_name": "San Francisco Fire Station 23",
+    "position": [
+      37.761419,
+      -122.504637
+    ],
+    "lat": 37.761419,
+    "lon": -122.504637,
+    "route_id": "ROUTE-CUR-SF-23-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-23-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-23",
+    "base_name": "San Francisco Fire Station 23",
+    "position": [
+      37.761419,
+      -122.504637
+    ],
+    "lat": 37.761419,
+    "lon": -122.504637,
+    "route_id": "ROUTE-CUR-SF-23-02",
+    "zone_id": "san_francisco_zone_0034"
+  },
+  {
+    "ambulance_id": "CUR-SF-24-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-24",
+    "base_name": "San Francisco Fire Station 24",
+    "position": [
+      37.753129,
+      -122.441106
+    ],
+    "lat": 37.753129,
+    "lon": -122.441106,
+    "route_id": "ROUTE-CUR-SF-24-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-24-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-24",
+    "base_name": "San Francisco Fire Station 24",
+    "position": [
+      37.753129,
+      -122.441106
+    ],
+    "lat": 37.753129,
+    "lon": -122.441106,
+    "route_id": "ROUTE-CUR-SF-24-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-25-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-25",
+    "base_name": "San Francisco Fire Station 25",
+    "position": [
+      37.747142,
+      -122.38746
+    ],
+    "lat": 37.747142,
+    "lon": -122.38746,
+    "route_id": "ROUTE-CUR-SF-25-01",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "CUR-SF-25-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-25",
+    "base_name": "San Francisco Fire Station 25",
+    "position": [
+      37.747142,
+      -122.38746
+    ],
+    "lat": 37.747142,
+    "lon": -122.38746,
+    "route_id": "ROUTE-CUR-SF-25-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-26-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-26",
+    "base_name": "San Francisco Fire Station 26",
+    "position": [
+      37.740275,
+      -122.433291
+    ],
+    "lat": 37.740275,
+    "lon": -122.433291,
+    "route_id": "ROUTE-CUR-SF-26-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-26-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-26",
+    "base_name": "San Francisco Fire Station 26",
+    "position": [
+      37.740275,
+      -122.433291
+    ],
+    "lat": 37.740275,
+    "lon": -122.433291,
+    "route_id": "ROUTE-CUR-SF-26-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-28-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-28",
+    "base_name": "San Francisco Fire Station 28",
+    "position": [
+      37.802557,
+      -122.409385
+    ],
+    "lat": 37.802557,
+    "lon": -122.409385,
+    "route_id": "ROUTE-CUR-SF-28-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-28-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-28",
+    "base_name": "San Francisco Fire Station 28",
+    "position": [
+      37.802557,
+      -122.409385
+    ],
+    "lat": 37.802557,
+    "lon": -122.409385,
+    "route_id": "ROUTE-CUR-SF-28-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-28-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-28",
+    "base_name": "San Francisco Fire Station 28",
+    "position": [
+      37.802557,
+      -122.409385
+    ],
+    "lat": 37.802557,
+    "lon": -122.409385,
+    "route_id": "ROUTE-CUR-SF-28-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-29-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-29",
+    "base_name": "San Francisco Fire Station 29",
+    "position": [
+      37.76616,
+      -122.404389
+    ],
+    "lat": 37.76616,
+    "lon": -122.404389,
+    "route_id": "ROUTE-CUR-SF-29-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-3-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-3",
+    "base_name": "San Francisco Fire Station 3",
+    "position": [
+      37.786645,
+      -122.41932
+    ],
+    "lat": 37.786645,
+    "lon": -122.41932,
+    "route_id": "ROUTE-CUR-SF-3-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-3-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-3",
+    "base_name": "San Francisco Fire Station 3",
+    "position": [
+      37.786645,
+      -122.41932
+    ],
+    "lat": 37.786645,
+    "lon": -122.41932,
+    "route_id": "ROUTE-CUR-SF-3-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-3-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-3",
+    "base_name": "San Francisco Fire Station 3",
+    "position": [
+      37.786645,
+      -122.41932
+    ],
+    "lat": 37.786645,
+    "lon": -122.41932,
+    "route_id": "ROUTE-CUR-SF-3-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-3-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-3",
+    "base_name": "San Francisco Fire Station 3",
+    "position": [
+      37.786645,
+      -122.41932
+    ],
+    "lat": 37.786645,
+    "lon": -122.41932,
+    "route_id": "ROUTE-CUR-SF-3-04",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-3-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SF-3",
+    "base_name": "San Francisco Fire Station 3",
+    "position": [
+      37.786645,
+      -122.41932
+    ],
+    "lat": 37.786645,
+    "lon": -122.41932,
+    "route_id": "ROUTE-CUR-SF-3-05",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-31-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-31",
+    "base_name": "San Francisco Fire Station 31",
+    "position": [
+      37.779851,
+      -122.471207
+    ],
+    "lat": 37.779851,
+    "lon": -122.471207,
+    "route_id": "ROUTE-CUR-SF-31-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-31-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-31",
+    "base_name": "San Francisco Fire Station 31",
+    "position": [
+      37.779851,
+      -122.471207
+    ],
+    "lat": 37.779851,
+    "lon": -122.471207,
+    "route_id": "ROUTE-CUR-SF-31-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-31-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-31",
+    "base_name": "San Francisco Fire Station 31",
+    "position": [
+      37.779851,
+      -122.471207
+    ],
+    "lat": 37.779851,
+    "lon": -122.471207,
+    "route_id": "ROUTE-CUR-SF-31-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-32-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-32",
+    "base_name": "San Francisco Fire Station 32",
+    "position": [
+      37.736298,
+      -122.421198
+    ],
+    "lat": 37.736298,
+    "lon": -122.421198,
+    "route_id": "ROUTE-CUR-SF-32-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-33-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-33",
+    "base_name": "San Francisco Fire Station 33",
+    "position": [
+      37.710862,
+      -122.458602
+    ],
+    "lat": 37.710862,
+    "lon": -122.458602,
+    "route_id": "ROUTE-CUR-SF-33-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-33-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-33",
+    "base_name": "San Francisco Fire Station 33",
+    "position": [
+      37.710862,
+      -122.458602
+    ],
+    "lat": 37.710862,
+    "lon": -122.458602,
+    "route_id": "ROUTE-CUR-SF-33-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-33-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-33",
+    "base_name": "San Francisco Fire Station 33",
+    "position": [
+      37.710862,
+      -122.458602
+    ],
+    "lat": 37.710862,
+    "lon": -122.458602,
+    "route_id": "ROUTE-CUR-SF-33-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-34-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-34",
+    "base_name": "San Francisco Fire Station 34",
+    "position": [
+      37.779443,
+      -122.502639
+    ],
+    "lat": 37.779443,
+    "lon": -122.502639,
+    "route_id": "ROUTE-CUR-SF-34-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-35-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-35",
+    "base_name": "San Francisco Fire Station 35",
+    "position": [
+      37.788536,
+      -122.39428
+    ],
+    "lat": 37.788536,
+    "lon": -122.39428,
+    "route_id": "ROUTE-CUR-SF-35-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-35-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-35",
+    "base_name": "San Francisco Fire Station 35",
+    "position": [
+      37.788536,
+      -122.39428
+    ],
+    "lat": 37.788536,
+    "lon": -122.39428,
+    "route_id": "ROUTE-CUR-SF-35-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-35-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-35",
+    "base_name": "San Francisco Fire Station 35",
+    "position": [
+      37.788536,
+      -122.39428
+    ],
+    "lat": 37.788536,
+    "lon": -122.39428,
+    "route_id": "ROUTE-CUR-SF-35-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-36-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-36",
+    "base_name": "San Francisco Fire Station 36",
+    "position": [
+      37.774982,
+      -122.421239
+    ],
+    "lat": 37.774982,
+    "lon": -122.421239,
+    "route_id": "ROUTE-CUR-SF-36-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-36-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-36",
+    "base_name": "San Francisco Fire Station 36",
+    "position": [
+      37.774982,
+      -122.421239
+    ],
+    "lat": 37.774982,
+    "lon": -122.421239,
+    "route_id": "ROUTE-CUR-SF-36-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-36-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-36",
+    "base_name": "San Francisco Fire Station 36",
+    "position": [
+      37.774982,
+      -122.421239
+    ],
+    "lat": 37.774982,
+    "lon": -122.421239,
+    "route_id": "ROUTE-CUR-SF-36-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-36-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-36",
+    "base_name": "San Francisco Fire Station 36",
+    "position": [
+      37.774982,
+      -122.421239
+    ],
+    "lat": 37.774982,
+    "lon": -122.421239,
+    "route_id": "ROUTE-CUR-SF-36-04",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-36-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SF-36",
+    "base_name": "San Francisco Fire Station 36",
+    "position": [
+      37.774982,
+      -122.421239
+    ],
+    "lat": 37.774982,
+    "lon": -122.421239,
+    "route_id": "ROUTE-CUR-SF-36-05",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-37-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-37",
+    "base_name": "San Francisco Fire Station 37",
+    "position": [
+      37.757406,
+      -122.399235
+    ],
+    "lat": 37.757406,
+    "lon": -122.399235,
+    "route_id": "ROUTE-CUR-SF-37-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-38-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-38",
+    "base_name": "San Francisco Fire Station 38",
+    "position": [
+      37.789687,
+      -122.429857
+    ],
+    "lat": 37.789687,
+    "lon": -122.429857,
+    "route_id": "ROUTE-CUR-SF-38-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-38-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-38",
+    "base_name": "San Francisco Fire Station 38",
+    "position": [
+      37.789687,
+      -122.429857
+    ],
+    "lat": 37.789687,
+    "lon": -122.429857,
+    "route_id": "ROUTE-CUR-SF-38-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-38-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-38",
+    "base_name": "San Francisco Fire Station 38",
+    "position": [
+      37.789687,
+      -122.429857
+    ],
+    "lat": 37.789687,
+    "lon": -122.429857,
+    "route_id": "ROUTE-CUR-SF-38-03",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-39-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-39",
+    "base_name": "San Francisco Fire Station 39",
+    "position": [
+      37.740022,
+      -122.458676
+    ],
+    "lat": 37.740022,
+    "lon": -122.458676,
+    "route_id": "ROUTE-CUR-SF-39-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-4-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-4",
+    "base_name": "San Francisco Fire Station 4",
+    "position": [
+      37.772802,
+      -122.389134
+    ],
+    "lat": 37.772802,
+    "lon": -122.389134,
+    "route_id": "ROUTE-CUR-SF-4-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-40-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-40",
+    "base_name": "San Francisco Fire Station 40",
+    "position": [
+      37.747622,
+      -122.47529
+    ],
+    "lat": 37.747622,
+    "lon": -122.47529,
+    "route_id": "ROUTE-CUR-SF-40-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-41-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-41",
+    "base_name": "San Francisco Fire Station 41",
+    "position": [
+      37.793382,
+      -122.41651
+    ],
+    "lat": 37.793382,
+    "lon": -122.41651,
+    "route_id": "ROUTE-CUR-SF-41-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-41-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-41",
+    "base_name": "San Francisco Fire Station 41",
+    "position": [
+      37.793382,
+      -122.41651
+    ],
+    "lat": 37.793382,
+    "lon": -122.41651,
+    "route_id": "ROUTE-CUR-SF-41-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-41-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-41",
+    "base_name": "San Francisco Fire Station 41",
+    "position": [
+      37.793382,
+      -122.41651
+    ],
+    "lat": 37.793382,
+    "lon": -122.41651,
+    "route_id": "ROUTE-CUR-SF-41-03",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-42-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-42",
+    "base_name": "San Francisco Fire Station 42",
+    "position": [
+      37.731583,
+      -122.405558
+    ],
+    "lat": 37.731583,
+    "lon": -122.405558,
+    "route_id": "ROUTE-CUR-SF-42-01",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "CUR-SF-43-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-43",
+    "base_name": "San Francisco Fire Station 43",
+    "position": [
+      37.716256,
+      -122.431529
+    ],
+    "lat": 37.716256,
+    "lon": -122.431529,
+    "route_id": "ROUTE-CUR-SF-43-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-43-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-43",
+    "base_name": "San Francisco Fire Station 43",
+    "position": [
+      37.716256,
+      -122.431529
+    ],
+    "lat": 37.716256,
+    "lon": -122.431529,
+    "route_id": "ROUTE-CUR-SF-43-02",
+    "zone_id": "san_francisco_zone_0004"
+  },
+  {
+    "ambulance_id": "CUR-SF-43-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-43",
+    "base_name": "San Francisco Fire Station 43",
+    "position": [
+      37.716256,
+      -122.431529
+    ],
+    "lat": 37.716256,
+    "lon": -122.431529,
+    "route_id": "ROUTE-CUR-SF-43-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-44-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-44",
+    "base_name": "San Francisco Fire Station 44",
+    "position": [
+      37.716653,
+      -122.40043
+    ],
+    "lat": 37.716653,
+    "lon": -122.40043,
+    "route_id": "ROUTE-CUR-SF-44-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-48-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-48",
+    "base_name": "San Francisco Fire Station 48",
+    "position": [
+      37.822568,
+      -122.374596
+    ],
+    "lat": 37.822568,
+    "lon": -122.374596,
+    "route_id": "ROUTE-CUR-SF-48-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-49-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-49",
+    "base_name": "San Francisco Fire Station 49",
+    "position": [
+      37.744611,
+      -122.401893
+    ],
+    "lat": 37.744611,
+    "lon": -122.401893,
+    "route_id": "ROUTE-CUR-SF-49-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-5-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-5",
+    "base_name": "San Francisco Fire Station 5",
+    "position": [
+      37.78044,
+      -122.430757
+    ],
+    "lat": 37.78044,
+    "lon": -122.430757,
+    "route_id": "ROUTE-CUR-SF-5-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-5-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-5",
+    "base_name": "San Francisco Fire Station 5",
+    "position": [
+      37.78044,
+      -122.430757
+    ],
+    "lat": 37.78044,
+    "lon": -122.430757,
+    "route_id": "ROUTE-CUR-SF-5-02",
+    "zone_id": "san_francisco_zone_0041"
+  },
+  {
+    "ambulance_id": "CUR-SF-5-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-5",
+    "base_name": "San Francisco Fire Station 5",
+    "position": [
+      37.78044,
+      -122.430757
+    ],
+    "lat": 37.78044,
+    "lon": -122.430757,
+    "route_id": "ROUTE-CUR-SF-5-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-5-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-5",
+    "base_name": "San Francisco Fire Station 5",
+    "position": [
+      37.78044,
+      -122.430757
+    ],
+    "lat": 37.78044,
+    "lon": -122.430757,
+    "route_id": "ROUTE-CUR-SF-5-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-5-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SF-5",
+    "base_name": "San Francisco Fire Station 5",
+    "position": [
+      37.78044,
+      -122.430757
+    ],
+    "lat": 37.78044,
+    "lon": -122.430757,
+    "route_id": "ROUTE-CUR-SF-5-05",
+    "zone_id": "san_francisco_zone_0041"
+  },
+  {
+    "ambulance_id": "CUR-SF-51-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-51",
+    "base_name": "San Francisco Fire Station 51",
+    "position": [
+      37.801557,
+      -122.455468
+    ],
+    "lat": 37.801557,
+    "lon": -122.455468,
+    "route_id": "ROUTE-CUR-SF-51-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-6-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-6",
+    "base_name": "San Francisco Fire Station 6",
+    "position": [
+      37.767133,
+      -122.430873
+    ],
+    "lat": 37.767133,
+    "lon": -122.430873,
+    "route_id": "ROUTE-CUR-SF-6-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-6-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-6",
+    "base_name": "San Francisco Fire Station 6",
+    "position": [
+      37.767133,
+      -122.430873
+    ],
+    "lat": 37.767133,
+    "lon": -122.430873,
+    "route_id": "ROUTE-CUR-SF-6-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-6-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-6",
+    "base_name": "San Francisco Fire Station 6",
+    "position": [
+      37.767133,
+      -122.430873
+    ],
+    "lat": 37.767133,
+    "lon": -122.430873,
+    "route_id": "ROUTE-CUR-SF-6-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-6-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-6",
+    "base_name": "San Francisco Fire Station 6",
+    "position": [
+      37.767133,
+      -122.430873
+    ],
+    "lat": 37.767133,
+    "lon": -122.430873,
+    "route_id": "ROUTE-CUR-SF-6-04",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-6-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SF-6",
+    "base_name": "San Francisco Fire Station 6",
+    "position": [
+      37.767133,
+      -122.430873
+    ],
+    "lat": 37.767133,
+    "lon": -122.430873,
+    "route_id": "ROUTE-CUR-SF-6-05",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-7-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-7",
+    "base_name": "San Francisco Fire Station 7",
+    "position": [
+      37.760149,
+      -122.41515
+    ],
+    "lat": 37.760149,
+    "lon": -122.41515,
+    "route_id": "ROUTE-CUR-SF-7-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-7-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-7",
+    "base_name": "San Francisco Fire Station 7",
+    "position": [
+      37.760149,
+      -122.41515
+    ],
+    "lat": 37.760149,
+    "lon": -122.41515,
+    "route_id": "ROUTE-CUR-SF-7-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-7-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-7",
+    "base_name": "San Francisco Fire Station 7",
+    "position": [
+      37.760149,
+      -122.41515
+    ],
+    "lat": 37.760149,
+    "lon": -122.41515,
+    "route_id": "ROUTE-CUR-SF-7-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-7-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SF-7",
+    "base_name": "San Francisco Fire Station 7",
+    "position": [
+      37.760149,
+      -122.41515
+    ],
+    "lat": 37.760149,
+    "lon": -122.41515,
+    "route_id": "ROUTE-CUR-SF-7-04",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "CUR-SF-7-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SF-7",
+    "base_name": "San Francisco Fire Station 7",
+    "position": [
+      37.760149,
+      -122.41515
+    ],
+    "lat": 37.760149,
+    "lon": -122.41515,
+    "route_id": "ROUTE-CUR-SF-7-05",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-8-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-8",
+    "base_name": "San Francisco Fire Station 8",
+    "position": [
+      37.777264,
+      -122.396732
+    ],
+    "lat": 37.777264,
+    "lon": -122.396732,
+    "route_id": "ROUTE-CUR-SF-8-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "CUR-SF-8-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SF-8",
+    "base_name": "San Francisco Fire Station 8",
+    "position": [
+      37.777264,
+      -122.396732
+    ],
+    "lat": 37.777264,
+    "lon": -122.396732,
+    "route_id": "ROUTE-CUR-SF-8-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SF-8-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SF-8",
+    "base_name": "San Francisco Fire Station 8",
+    "position": [
+      37.777264,
+      -122.396732
+    ],
+    "lat": 37.777264,
+    "lon": -122.396732,
+    "route_id": "ROUTE-CUR-SF-8-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "CUR-SF-9-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SF-9",
+    "base_name": "San Francisco Fire Station 9",
+    "position": [
+      37.745241,
+      -122.40126
+    ],
+    "lat": 37.745241,
+    "lon": -122.40126,
+    "route_id": "ROUTE-CUR-SF-9-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "CUR-SJ-01-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-01",
+    "base_name": "San Jose Fire Station 01",
+    "position": [
+      37.338727,
+      -121.894858
+    ],
+    "lat": 37.338727,
+    "lon": -121.894858,
+    "route_id": "ROUTE-CUR-SJ-01-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-01-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-01",
+    "base_name": "San Jose Fire Station 01",
+    "position": [
+      37.338727,
+      -121.894858
+    ],
+    "lat": 37.338727,
+    "lon": -121.894858,
+    "route_id": "ROUTE-CUR-SJ-01-02",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-01-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-01",
+    "base_name": "San Jose Fire Station 01",
+    "position": [
+      37.338727,
+      -121.894858
+    ],
+    "lat": 37.338727,
+    "lon": -121.894858,
+    "route_id": "ROUTE-CUR-SJ-01-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-01-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SJ-01",
+    "base_name": "San Jose Fire Station 01",
+    "position": [
+      37.338727,
+      -121.894858
+    ],
+    "lat": 37.338727,
+    "lon": -121.894858,
+    "route_id": "ROUTE-CUR-SJ-01-04",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-01-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SJ-01",
+    "base_name": "San Jose Fire Station 01",
+    "position": [
+      37.338727,
+      -121.894858
+    ],
+    "lat": 37.338727,
+    "lon": -121.894858,
+    "route_id": "ROUTE-CUR-SJ-01-05",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-02-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-02",
+    "base_name": "San Jose Fire Station 02",
+    "position": [
+      37.364606,
+      -121.83146
+    ],
+    "lat": 37.364606,
+    "lon": -121.83146,
+    "route_id": "ROUTE-CUR-SJ-02-01",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "CUR-SJ-02-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-02",
+    "base_name": "San Jose Fire Station 02",
+    "position": [
+      37.364606,
+      -121.83146
+    ],
+    "lat": 37.364606,
+    "lon": -121.83146,
+    "route_id": "ROUTE-CUR-SJ-02-02",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-02-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-02",
+    "base_name": "San Jose Fire Station 02",
+    "position": [
+      37.364606,
+      -121.83146
+    ],
+    "lat": 37.364606,
+    "lon": -121.83146,
+    "route_id": "ROUTE-CUR-SJ-02-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-02-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SJ-02",
+    "base_name": "San Jose Fire Station 02",
+    "position": [
+      37.364606,
+      -121.83146
+    ],
+    "lat": 37.364606,
+    "lon": -121.83146,
+    "route_id": "ROUTE-CUR-SJ-02-04",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "CUR-SJ-02-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SJ-02",
+    "base_name": "San Jose Fire Station 02",
+    "position": [
+      37.364606,
+      -121.83146
+    ],
+    "lat": 37.364606,
+    "lon": -121.83146,
+    "route_id": "ROUTE-CUR-SJ-02-05",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-03-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-03",
+    "base_name": "San Jose Fire Station 03",
+    "position": [
+      37.323269,
+      -121.878513
+    ],
+    "lat": 37.323269,
+    "lon": -121.878513,
+    "route_id": "ROUTE-CUR-SJ-03-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-03-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-03",
+    "base_name": "San Jose Fire Station 03",
+    "position": [
+      37.323269,
+      -121.878513
+    ],
+    "lat": 37.323269,
+    "lon": -121.878513,
+    "route_id": "ROUTE-CUR-SJ-03-02",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-03-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-03",
+    "base_name": "San Jose Fire Station 03",
+    "position": [
+      37.323269,
+      -121.878513
+    ],
+    "lat": 37.323269,
+    "lon": -121.878513,
+    "route_id": "ROUTE-CUR-SJ-03-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-03-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SJ-03",
+    "base_name": "San Jose Fire Station 03",
+    "position": [
+      37.323269,
+      -121.878513
+    ],
+    "lat": 37.323269,
+    "lon": -121.878513,
+    "route_id": "ROUTE-CUR-SJ-03-04",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-03-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SJ-03",
+    "base_name": "San Jose Fire Station 03",
+    "position": [
+      37.323269,
+      -121.878513
+    ],
+    "lat": 37.323269,
+    "lon": -121.878513,
+    "route_id": "ROUTE-CUR-SJ-03-05",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-04-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-04",
+    "base_name": "San Jose Fire Station 04",
+    "position": [
+      37.314565,
+      -121.923102
+    ],
+    "lat": 37.314565,
+    "lon": -121.923102,
+    "route_id": "ROUTE-CUR-SJ-04-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-04-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-04",
+    "base_name": "San Jose Fire Station 04",
+    "position": [
+      37.314565,
+      -121.923102
+    ],
+    "lat": 37.314565,
+    "lon": -121.923102,
+    "route_id": "ROUTE-CUR-SJ-04-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-04-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-04",
+    "base_name": "San Jose Fire Station 04",
+    "position": [
+      37.314565,
+      -121.923102
+    ],
+    "lat": 37.314565,
+    "lon": -121.923102,
+    "route_id": "ROUTE-CUR-SJ-04-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-04-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SJ-04",
+    "base_name": "San Jose Fire Station 04",
+    "position": [
+      37.314565,
+      -121.923102
+    ],
+    "lat": 37.314565,
+    "lon": -121.923102,
+    "route_id": "ROUTE-CUR-SJ-04-04",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-04-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SJ-04",
+    "base_name": "San Jose Fire Station 04",
+    "position": [
+      37.314565,
+      -121.923102
+    ],
+    "lat": 37.314565,
+    "lon": -121.923102,
+    "route_id": "ROUTE-CUR-SJ-04-05",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-05-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-05",
+    "base_name": "San Jose Fire Station 05",
+    "position": [
+      37.365811,
+      -121.899366
+    ],
+    "lat": 37.365811,
+    "lon": -121.899366,
+    "route_id": "ROUTE-CUR-SJ-05-01",
+    "zone_id": "san_jose_zone_0047"
+  },
+  {
+    "ambulance_id": "CUR-SJ-05-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-05",
+    "base_name": "San Jose Fire Station 05",
+    "position": [
+      37.365811,
+      -121.899366
+    ],
+    "lat": 37.365811,
+    "lon": -121.899366,
+    "route_id": "ROUTE-CUR-SJ-05-02",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "CUR-SJ-05-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-05",
+    "base_name": "San Jose Fire Station 05",
+    "position": [
+      37.365811,
+      -121.899366
+    ],
+    "lat": 37.365811,
+    "lon": -121.899366,
+    "route_id": "ROUTE-CUR-SJ-05-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-06-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-06",
+    "base_name": "San Jose Fire Station 06",
+    "position": [
+      37.30145,
+      -121.903764
+    ],
+    "lat": 37.30145,
+    "lon": -121.903764,
+    "route_id": "ROUTE-CUR-SJ-06-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-07-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-07",
+    "base_name": "San Jose Fire Station 07",
+    "position": [
+      37.341245,
+      -121.916706
+    ],
+    "lat": 37.341245,
+    "lon": -121.916706,
+    "route_id": "ROUTE-CUR-SJ-07-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-07-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-07",
+    "base_name": "San Jose Fire Station 07",
+    "position": [
+      37.341245,
+      -121.916706
+    ],
+    "lat": 37.341245,
+    "lon": -121.916706,
+    "route_id": "ROUTE-CUR-SJ-07-02",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-07-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-07",
+    "base_name": "San Jose Fire Station 07",
+    "position": [
+      37.341245,
+      -121.916706
+    ],
+    "lat": 37.341245,
+    "lon": -121.916706,
+    "route_id": "ROUTE-CUR-SJ-07-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-08-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-08",
+    "base_name": "San Jose Fire Station 08",
+    "position": [
+      37.343688,
+      -121.874034
+    ],
+    "lat": 37.343688,
+    "lon": -121.874034,
+    "route_id": "ROUTE-CUR-SJ-08-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-08-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-08",
+    "base_name": "San Jose Fire Station 08",
+    "position": [
+      37.343688,
+      -121.874034
+    ],
+    "lat": 37.343688,
+    "lon": -121.874034,
+    "route_id": "ROUTE-CUR-SJ-08-02",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-08-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-08",
+    "base_name": "San Jose Fire Station 08",
+    "position": [
+      37.343688,
+      -121.874034
+    ],
+    "lat": 37.343688,
+    "lon": -121.874034,
+    "route_id": "ROUTE-CUR-SJ-08-03",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "CUR-SJ-09-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-09",
+    "base_name": "San Jose Fire Station 09",
+    "position": [
+      37.263907,
+      -121.915599
+    ],
+    "lat": 37.263907,
+    "lon": -121.915599,
+    "route_id": "ROUTE-CUR-SJ-09-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-09-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-09",
+    "base_name": "San Jose Fire Station 09",
+    "position": [
+      37.263907,
+      -121.915599
+    ],
+    "lat": 37.263907,
+    "lon": -121.915599,
+    "route_id": "ROUTE-CUR-SJ-09-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-09-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-09",
+    "base_name": "San Jose Fire Station 09",
+    "position": [
+      37.263907,
+      -121.915599
+    ],
+    "lat": 37.263907,
+    "lon": -121.915599,
+    "route_id": "ROUTE-CUR-SJ-09-03",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-10-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-10",
+    "base_name": "San Jose Fire Station 10",
+    "position": [
+      37.318171,
+      -121.943718
+    ],
+    "lat": 37.318171,
+    "lon": -121.943718,
+    "route_id": "ROUTE-CUR-SJ-10-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-10-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-10",
+    "base_name": "San Jose Fire Station 10",
+    "position": [
+      37.318171,
+      -121.943718
+    ],
+    "lat": 37.318171,
+    "lon": -121.943718,
+    "route_id": "ROUTE-CUR-SJ-10-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-10-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-10",
+    "base_name": "San Jose Fire Station 10",
+    "position": [
+      37.318171,
+      -121.943718
+    ],
+    "lat": 37.318171,
+    "lon": -121.943718,
+    "route_id": "ROUTE-CUR-SJ-10-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-11-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-11",
+    "base_name": "San Jose Fire Station 11",
+    "position": [
+      37.290267,
+      -121.763787
+    ],
+    "lat": 37.290267,
+    "lon": -121.763787,
+    "route_id": "ROUTE-CUR-SJ-11-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-12-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-12",
+    "base_name": "San Jose Fire Station 12",
+    "position": [
+      37.242946,
+      -121.848951
+    ],
+    "lat": 37.242946,
+    "lon": -121.848951,
+    "route_id": "ROUTE-CUR-SJ-12-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-13-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-13",
+    "base_name": "San Jose Fire Station 13",
+    "position": [
+      37.267423,
+      -121.866386
+    ],
+    "lat": 37.267423,
+    "lon": -121.866386,
+    "route_id": "ROUTE-CUR-SJ-13-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-13-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-13",
+    "base_name": "San Jose Fire Station 13",
+    "position": [
+      37.267423,
+      -121.866386
+    ],
+    "lat": 37.267423,
+    "lon": -121.866386,
+    "route_id": "ROUTE-CUR-SJ-13-02",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-13-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-13",
+    "base_name": "San Jose Fire Station 13",
+    "position": [
+      37.267423,
+      -121.866386
+    ],
+    "lat": 37.267423,
+    "lon": -121.866386,
+    "route_id": "ROUTE-CUR-SJ-13-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-14-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-14",
+    "base_name": "San Jose Fire Station 14",
+    "position": [
+      37.302441,
+      -121.979842
+    ],
+    "lat": 37.302441,
+    "lon": -121.979842,
+    "route_id": "ROUTE-CUR-SJ-14-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-14-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-14",
+    "base_name": "San Jose Fire Station 14",
+    "position": [
+      37.302441,
+      -121.979842
+    ],
+    "lat": 37.302441,
+    "lon": -121.979842,
+    "route_id": "ROUTE-CUR-SJ-14-02",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-14-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-14",
+    "base_name": "San Jose Fire Station 14",
+    "position": [
+      37.302441,
+      -121.979842
+    ],
+    "lat": 37.302441,
+    "lon": -121.979842,
+    "route_id": "ROUTE-CUR-SJ-14-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-15-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-15",
+    "base_name": "San Jose Fire Station 15",
+    "position": [
+      37.301399,
+      -122.023385
+    ],
+    "lat": 37.301399,
+    "lon": -122.023385,
+    "route_id": "ROUTE-CUR-SJ-15-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-16-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-16",
+    "base_name": "San Jose Fire Station 16",
+    "position": [
+      37.327883,
+      -121.831866
+    ],
+    "lat": 37.327883,
+    "lon": -121.831866,
+    "route_id": "ROUTE-CUR-SJ-16-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-16-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-16",
+    "base_name": "San Jose Fire Station 16",
+    "position": [
+      37.327883,
+      -121.831866
+    ],
+    "lat": 37.327883,
+    "lon": -121.831866,
+    "route_id": "ROUTE-CUR-SJ-16-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-16-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-16",
+    "base_name": "San Jose Fire Station 16",
+    "position": [
+      37.327883,
+      -121.831866
+    ],
+    "lat": 37.327883,
+    "lon": -121.831866,
+    "route_id": "ROUTE-CUR-SJ-16-03",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-16-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SJ-16",
+    "base_name": "San Jose Fire Station 16",
+    "position": [
+      37.327883,
+      -121.831866
+    ],
+    "lat": 37.327883,
+    "lon": -121.831866,
+    "route_id": "ROUTE-CUR-SJ-16-04",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-16-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SJ-16",
+    "base_name": "San Jose Fire Station 16",
+    "position": [
+      37.327883,
+      -121.831866
+    ],
+    "lat": 37.327883,
+    "lon": -121.831866,
+    "route_id": "ROUTE-CUR-SJ-16-05",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-17-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-17",
+    "base_name": "San Jose Fire Station 17",
+    "position": [
+      37.247221,
+      -121.885304
+    ],
+    "lat": 37.247221,
+    "lon": -121.885304,
+    "route_id": "ROUTE-CUR-SJ-17-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-18-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-18",
+    "base_name": "San Jose Fire Station 18",
+    "position": [
+      37.272991,
+      -121.828962
+    ],
+    "lat": 37.272991,
+    "lon": -121.828962,
+    "route_id": "ROUTE-CUR-SJ-18-01",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-18-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-18",
+    "base_name": "San Jose Fire Station 18",
+    "position": [
+      37.272991,
+      -121.828962
+    ],
+    "lat": 37.272991,
+    "lon": -121.828962,
+    "route_id": "ROUTE-CUR-SJ-18-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-18-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-18",
+    "base_name": "San Jose Fire Station 18",
+    "position": [
+      37.272991,
+      -121.828962
+    ],
+    "lat": 37.272991,
+    "lon": -121.828962,
+    "route_id": "ROUTE-CUR-SJ-18-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-18-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SJ-18",
+    "base_name": "San Jose Fire Station 18",
+    "position": [
+      37.272991,
+      -121.828962
+    ],
+    "lat": 37.272991,
+    "lon": -121.828962,
+    "route_id": "ROUTE-CUR-SJ-18-04",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-18-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SJ-18",
+    "base_name": "San Jose Fire Station 18",
+    "position": [
+      37.272991,
+      -121.828962
+    ],
+    "lat": 37.272991,
+    "lon": -121.828962,
+    "route_id": "ROUTE-CUR-SJ-18-05",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-19-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-19",
+    "base_name": "San Jose Fire Station 19",
+    "position": [
+      37.399325,
+      -121.847231
+    ],
+    "lat": 37.399325,
+    "lon": -121.847231,
+    "route_id": "ROUTE-CUR-SJ-19-01",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "CUR-SJ-20-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-20",
+    "base_name": "San Jose Fire Station 20",
+    "position": [
+      37.352012,
+      -121.921806
+    ],
+    "lat": 37.352012,
+    "lon": -121.921806,
+    "route_id": "ROUTE-CUR-SJ-20-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-21-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-21",
+    "base_name": "San Jose Fire Station 21",
+    "position": [
+      37.341123,
+      -121.805108
+    ],
+    "lat": 37.341123,
+    "lon": -121.805108,
+    "route_id": "ROUTE-CUR-SJ-21-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-21-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-21",
+    "base_name": "San Jose Fire Station 21",
+    "position": [
+      37.341123,
+      -121.805108
+    ],
+    "lat": 37.341123,
+    "lon": -121.805108,
+    "route_id": "ROUTE-CUR-SJ-21-02",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-21-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-21",
+    "base_name": "San Jose Fire Station 21",
+    "position": [
+      37.341123,
+      -121.805108
+    ],
+    "lat": 37.341123,
+    "lon": -121.805108,
+    "route_id": "ROUTE-CUR-SJ-21-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-22-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-22",
+    "base_name": "San Jose Fire Station 22",
+    "position": [
+      37.222049,
+      -121.867674
+    ],
+    "lat": 37.222049,
+    "lon": -121.867674,
+    "route_id": "ROUTE-CUR-SJ-22-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-23-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-23",
+    "base_name": "San Jose Fire Station 23",
+    "position": [
+      37.401731,
+      -121.879101
+    ],
+    "lat": 37.401731,
+    "lon": -121.879101,
+    "route_id": "ROUTE-CUR-SJ-23-01",
+    "zone_id": "san_jose_zone_0047"
+  },
+  {
+    "ambulance_id": "CUR-SJ-24-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-24",
+    "base_name": "San Jose Fire Station 24",
+    "position": [
+      37.299553,
+      -121.801935
+    ],
+    "lat": 37.299553,
+    "lon": -121.801935,
+    "route_id": "ROUTE-CUR-SJ-24-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-24-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-24",
+    "base_name": "San Jose Fire Station 24",
+    "position": [
+      37.299553,
+      -121.801935
+    ],
+    "lat": 37.299553,
+    "lon": -121.801935,
+    "route_id": "ROUTE-CUR-SJ-24-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-24-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-24",
+    "base_name": "San Jose Fire Station 24",
+    "position": [
+      37.299553,
+      -121.801935
+    ],
+    "lat": 37.299553,
+    "lon": -121.801935,
+    "route_id": "ROUTE-CUR-SJ-24-03",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-25-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-25",
+    "base_name": "San Jose Fire Station 25",
+    "position": [
+      37.427217,
+      -121.968316
+    ],
+    "lat": 37.427217,
+    "lon": -121.968316,
+    "route_id": "ROUTE-CUR-SJ-25-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-26-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-26",
+    "base_name": "San Jose Fire Station 26",
+    "position": [
+      37.30663,
+      -121.84904
+    ],
+    "lat": 37.30663,
+    "lon": -121.84904,
+    "route_id": "ROUTE-CUR-SJ-26-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-26-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-26",
+    "base_name": "San Jose Fire Station 26",
+    "position": [
+      37.30663,
+      -121.84904
+    ],
+    "lat": 37.30663,
+    "lon": -121.84904,
+    "route_id": "ROUTE-CUR-SJ-26-02",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-26-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-26",
+    "base_name": "San Jose Fire Station 26",
+    "position": [
+      37.30663,
+      -121.84904
+    ],
+    "lat": 37.30663,
+    "lon": -121.84904,
+    "route_id": "ROUTE-CUR-SJ-26-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-26-04",
+    "label": "Medic 04",
+    "allocation": "current",
+    "base_id": "SJ-26",
+    "base_name": "San Jose Fire Station 26",
+    "position": [
+      37.30663,
+      -121.84904
+    ],
+    "lat": 37.30663,
+    "lon": -121.84904,
+    "route_id": "ROUTE-CUR-SJ-26-04",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-26-05",
+    "label": "Medic 05",
+    "allocation": "current",
+    "base_id": "SJ-26",
+    "base_name": "San Jose Fire Station 26",
+    "position": [
+      37.30663,
+      -121.84904
+    ],
+    "lat": 37.30663,
+    "lon": -121.84904,
+    "route_id": "ROUTE-CUR-SJ-26-05",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-27-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-27",
+    "base_name": "San Jose Fire Station 27",
+    "position": [
+      37.232744,
+      -121.771793
+    ],
+    "lat": 37.232744,
+    "lon": -121.771793,
+    "route_id": "ROUTE-CUR-SJ-27-01",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-28-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-28",
+    "base_name": "San Jose Fire Station 28",
+    "position": [
+      37.199521,
+      -121.824732
+    ],
+    "lat": 37.199521,
+    "lon": -121.824732,
+    "route_id": "ROUTE-CUR-SJ-28-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-29-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-29",
+    "base_name": "San Jose Fire Station 29",
+    "position": [
+      37.401108,
+      -121.933865
+    ],
+    "lat": 37.401108,
+    "lon": -121.933865,
+    "route_id": "ROUTE-CUR-SJ-29-01",
+    "zone_id": "san_jose_zone_0047"
+  },
+  {
+    "ambulance_id": "CUR-SJ-30-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-30",
+    "base_name": "San Jose Fire Station 30",
+    "position": [
+      37.325183,
+      -121.895491
+    ],
+    "lat": 37.325183,
+    "lon": -121.895491,
+    "route_id": "ROUTE-CUR-SJ-30-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-30-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-30",
+    "base_name": "San Jose Fire Station 30",
+    "position": [
+      37.325183,
+      -121.895491
+    ],
+    "lat": 37.325183,
+    "lon": -121.895491,
+    "route_id": "ROUTE-CUR-SJ-30-02",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "CUR-SJ-30-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-30",
+    "base_name": "San Jose Fire Station 30",
+    "position": [
+      37.325183,
+      -121.895491
+    ],
+    "lat": 37.325183,
+    "lon": -121.895491,
+    "route_id": "ROUTE-CUR-SJ-30-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-31-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-31",
+    "base_name": "San Jose Fire Station 31",
+    "position": [
+      37.315229,
+      -121.774461
+    ],
+    "lat": 37.315229,
+    "lon": -121.774461,
+    "route_id": "ROUTE-CUR-SJ-31-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-34-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-34",
+    "base_name": "San Jose Fire Station 34",
+    "position": [
+      37.360498,
+      -121.867537
+    ],
+    "lat": 37.360498,
+    "lon": -121.867537,
+    "route_id": "ROUTE-CUR-SJ-34-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-34-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-34",
+    "base_name": "San Jose Fire Station 34",
+    "position": [
+      37.360498,
+      -121.867537
+    ],
+    "lat": 37.360498,
+    "lon": -121.867537,
+    "route_id": "ROUTE-CUR-SJ-34-02",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "CUR-SJ-34-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-34",
+    "base_name": "San Jose Fire Station 34",
+    "position": [
+      37.360498,
+      -121.867537
+    ],
+    "lat": 37.360498,
+    "lon": -121.867537,
+    "route_id": "ROUTE-CUR-SJ-34-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-35-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-35",
+    "base_name": "San Jose Fire Station 35",
+    "position": [
+      37.25181,
+      -121.805498
+    ],
+    "lat": 37.25181,
+    "lon": -121.805498,
+    "route_id": "ROUTE-CUR-SJ-35-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "CUR-SJ-35-02",
+    "label": "Medic 02",
+    "allocation": "current",
+    "base_id": "SJ-35",
+    "base_name": "San Jose Fire Station 35",
+    "position": [
+      37.25181,
+      -121.805498
+    ],
+    "lat": 37.25181,
+    "lon": -121.805498,
+    "route_id": "ROUTE-CUR-SJ-35-02",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "CUR-SJ-35-03",
+    "label": "Medic 03",
+    "allocation": "current",
+    "base_id": "SJ-35",
+    "base_name": "San Jose Fire Station 35",
+    "position": [
+      37.25181,
+      -121.805498
+    ],
+    "lat": 37.25181,
+    "lon": -121.805498,
+    "route_id": "ROUTE-CUR-SJ-35-03",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "CUR-SJ-37-01",
+    "label": "Medic 01",
+    "allocation": "current",
+    "base_id": "SJ-37",
+    "base_name": "San Jose Fire Station 37",
+    "position": [
+      37.290625,
+      -121.888657
+    ],
+    "lat": 37.290625,
+    "lon": -121.888657,
+    "route_id": "ROUTE-CUR-SJ-37-01",
+    "zone_id": "san_jose_zone_0044"
+  }
+]

@@ -1,0 +1,359 @@
+[
+  {
+    "zone_id": "san_francisco_zone_0000",
+    "lat": 37.73327621232055,
+    "lon": -122.38998121031628,
+    "weight": 2112,
+    "predicted_calls_daily": 26.074
+  },
+  {
+    "zone_id": "san_francisco_zone_0001",
+    "lat": 37.74100527585234,
+    "lon": -122.41683715367544,
+    "weight": 684,
+    "predicted_calls_daily": 9.634
+  },
+  {
+    "zone_id": "san_francisco_zone_0002",
+    "lat": 37.76388660346585,
+    "lon": -122.43279963506626,
+    "weight": 981,
+    "predicted_calls_daily": 14.426
+  },
+  {
+    "zone_id": "san_francisco_zone_0003",
+    "lat": 37.79630422079192,
+    "lon": -122.40736208335434,
+    "weight": 841,
+    "predicted_calls_daily": 11.066
+  },
+  {
+    "zone_id": "san_francisco_zone_0004",
+    "lat": 37.71996264864865,
+    "lon": -122.43314222837837,
+    "weight": 740,
+    "predicted_calls_daily": 9.867
+  },
+  {
+    "zone_id": "san_francisco_zone_0005",
+    "lat": 37.789196803451496,
+    "lon": -122.39996874021638,
+    "weight": 3041,
+    "predicted_calls_daily": 37.085
+  },
+  {
+    "zone_id": "san_francisco_zone_0006",
+    "lat": 37.73824306701031,
+    "lon": -122.43262715979382,
+    "weight": 194,
+    "predicted_calls_daily": 3.593
+  },
+  {
+    "zone_id": "san_francisco_zone_0007",
+    "lat": 37.769847013178484,
+    "lon": -122.46906576922983,
+    "weight": 409,
+    "predicted_calls_daily": 6.104
+  },
+  {
+    "zone_id": "san_francisco_zone_0008",
+    "lat": 37.7695052206655,
+    "lon": -122.44406550262698,
+    "weight": 571,
+    "predicted_calls_daily": 8.522
+  },
+  {
+    "zone_id": "san_francisco_zone_0009",
+    "lat": 37.774981118831974,
+    "lon": -122.42742666959043,
+    "weight": 857,
+    "predicted_calls_daily": 11.903
+  },
+  {
+    "zone_id": "san_francisco_zone_0010",
+    "lat": 37.780569285714286,
+    "lon": -122.46537775452715,
+    "weight": 497,
+    "predicted_calls_daily": 7.309
+  },
+  {
+    "zone_id": "san_francisco_zone_0011",
+    "lat": 37.760701058419244,
+    "lon": -122.46464649312716,
+    "weight": 582,
+    "predicted_calls_daily": 8.954
+  },
+  {
+    "zone_id": "san_francisco_zone_0012",
+    "lat": 37.7853479178744,
+    "lon": -122.43283597101448,
+    "weight": 414,
+    "predicted_calls_daily": 5.914
+  },
+  {
+    "zone_id": "san_francisco_zone_0013",
+    "lat": 37.720385115103895,
+    "lon": -122.47998582891883,
+    "weight": 616,
+    "predicted_calls_daily": 8.928
+  },
+  {
+    "zone_id": "san_francisco_zone_0014",
+    "lat": 37.78259750886364,
+    "lon": -122.49698517977272,
+    "weight": 22,
+    "predicted_calls_daily": 2.0
+  },
+  {
+    "zone_id": "san_francisco_zone_0015",
+    "lat": 37.77786700917431,
+    "lon": -122.44922411009173,
+    "weight": 545,
+    "predicted_calls_daily": 7.899
+  },
+  {
+    "zone_id": "san_francisco_zone_0016",
+    "lat": 37.800603945002585,
+    "lon": -122.43640465043799,
+    "weight": 774,
+    "predicted_calls_daily": 10.75
+  },
+  {
+    "zone_id": "san_francisco_zone_0017",
+    "lat": 37.72100185714286,
+    "lon": -122.41371178571428,
+    "weight": 28,
+    "predicted_calls_daily": 2.8
+  },
+  {
+    "zone_id": "san_francisco_zone_0018",
+    "lat": 37.76120230599028,
+    "lon": -122.4169986732326,
+    "weight": 3706,
+    "predicted_calls_daily": 37.434
+  },
+  {
+    "zone_id": "san_francisco_zone_0019",
+    "lat": 37.77287281793714,
+    "lon": -122.39392418847238,
+    "weight": 525,
+    "predicted_calls_daily": 7.5
+  },
+  {
+    "zone_id": "san_francisco_zone_0020",
+    "lat": 37.79018942729659,
+    "lon": -122.41575826911975,
+    "weight": 1261,
+    "predicted_calls_daily": 16.167
+  },
+  {
+    "zone_id": "san_francisco_zone_0021",
+    "lat": 37.749832504504504,
+    "lon": -122.43296426126126,
+    "weight": 444,
+    "predicted_calls_daily": 6.727
+  },
+  {
+    "zone_id": "san_francisco_zone_0022",
+    "lat": 37.804421184615386,
+    "lon": -122.41011628351649,
+    "weight": 910,
+    "predicted_calls_daily": 12.639
+  },
+  {
+    "zone_id": "san_francisco_zone_0023",
+    "lat": 37.71791218707861,
+    "lon": -122.46080690222668,
+    "weight": 547,
+    "predicted_calls_daily": 8.044
+  },
+  {
+    "zone_id": "san_francisco_zone_0024",
+    "lat": 37.71941766749913,
+    "lon": -122.44346829608028,
+    "weight": 573,
+    "predicted_calls_daily": 8.07
+  },
+  {
+    "zone_id": "san_francisco_zone_0025",
+    "lat": 37.77805021679588,
+    "lon": -122.49325584076902,
+    "weight": 1117,
+    "predicted_calls_daily": 13.79
+  },
+  {
+    "zone_id": "san_francisco_zone_0026",
+    "lat": 37.790239046242775,
+    "lon": -122.43303564739884,
+    "weight": 692,
+    "predicted_calls_daily": 9.479
+  },
+  {
+    "zone_id": "san_francisco_zone_0027",
+    "lat": 37.726734325023806,
+    "lon": -122.40753337380953,
+    "weight": 336,
+    "predicted_calls_daily": 4.941
+  },
+  {
+    "zone_id": "san_francisco_zone_0028",
+    "lat": 37.759073626023984,
+    "lon": -122.39554546702878,
+    "weight": 417,
+    "predicted_calls_daily": 6.318
+  },
+  {
+    "zone_id": "san_francisco_zone_0029",
+    "lat": 37.80340513483817,
+    "lon": -122.46714961569296,
+    "weight": 241,
+    "predicted_calls_daily": 4.463
+  },
+  {
+    "zone_id": "san_francisco_zone_0030",
+    "lat": 37.7856772733564,
+    "lon": -122.45200414186851,
+    "weight": 289,
+    "predicted_calls_daily": 4.661
+  },
+  {
+    "zone_id": "san_francisco_zone_0031",
+    "lat": 37.80058967768349,
+    "lon": -122.42013069806268,
+    "weight": 654,
+    "predicted_calls_daily": 9.761
+  },
+  {
+    "zone_id": "san_francisco_zone_0032",
+    "lat": 37.78640637288136,
+    "lon": -122.48714022033899,
+    "weight": 59,
+    "predicted_calls_daily": 2.682
+  },
+  {
+    "zone_id": "san_francisco_zone_0033",
+    "lat": 37.77904428541396,
+    "lon": -122.40738491947522,
+    "weight": 3853,
+    "predicted_calls_daily": 45.329
+  },
+  {
+    "zone_id": "san_francisco_zone_0034",
+    "lat": 37.75046434231498,
+    "lon": -122.49159942835024,
+    "weight": 1616,
+    "predicted_calls_daily": 20.2
+  },
+  {
+    "zone_id": "san_francisco_zone_0035",
+    "lat": 37.78328114058455,
+    "lon": -122.41436236112166,
+    "weight": 5269,
+    "predicted_calls_daily": 52.168
+  },
+  {
+    "zone_id": "san_francisco_zone_0036",
+    "lat": 37.824966071999995,
+    "lon": -122.37340271602632,
+    "weight": 152,
+    "predicted_calls_daily": 3.707
+  },
+  {
+    "zone_id": "san_francisco_zone_0037",
+    "lat": 37.74949400540541,
+    "lon": -122.44984256216216,
+    "weight": 185,
+    "predicted_calls_daily": 3.7
+  },
+  {
+    "zone_id": "san_francisco_zone_0038",
+    "lat": 37.70455571268056,
+    "lon": -122.34643956930556,
+    "weight": 72,
+    "predicted_calls_daily": 1.946
+  },
+  {
+    "zone_id": "san_francisco_zone_0039",
+    "lat": 37.71185375763748,
+    "lon": -122.41350352545824,
+    "weight": 491,
+    "predicted_calls_daily": 7.221
+  },
+  {
+    "zone_id": "san_francisco_zone_0040",
+    "lat": 37.73645983278049,
+    "lon": -122.46070604979559,
+    "weight": 861,
+    "predicted_calls_daily": 12.127
+  },
+  {
+    "zone_id": "san_francisco_zone_0041",
+    "lat": 37.781895552095406,
+    "lon": -122.42956080950034,
+    "weight": 1415,
+    "predicted_calls_daily": 17.911
+  },
+  {
+    "zone_id": "san_jose_zone_0042",
+    "lat": 37.31178814503148,
+    "lon": -121.77385691431101,
+    "weight": 11,
+    "predicted_calls_daily": 1.0
+  },
+  {
+    "zone_id": "san_jose_zone_0043",
+    "lat": 37.3265724146344,
+    "lon": -121.87920237860311,
+    "weight": 99742,
+    "predicted_calls_daily": 37.203
+  },
+  {
+    "zone_id": "san_jose_zone_0044",
+    "lat": 37.30028537293066,
+    "lon": -121.94058628527205,
+    "weight": 81093,
+    "predicted_calls_daily": 30.225
+  },
+  {
+    "zone_id": "san_jose_zone_0045",
+    "lat": 37.25036623371121,
+    "lon": -121.83837952747089,
+    "weight": 80654,
+    "predicted_calls_daily": 30.072
+  },
+  {
+    "zone_id": "san_jose_zone_0046",
+    "lat": 37.33850324868061,
+    "lon": -121.81588662452441,
+    "weight": 89202,
+    "predicted_calls_daily": 33.272
+  },
+  {
+    "zone_id": "san_jose_zone_0047",
+    "lat": 37.38107319694494,
+    "lon": -121.89217189028841,
+    "weight": 17515,
+    "predicted_calls_daily": 14.983
+  },
+  {
+    "zone_id": "san_jose_zone_0048",
+    "lat": 37.379013931001765,
+    "lon": -121.89368686152908,
+    "weight": 29508,
+    "predicted_calls_daily": 19.49
+  },
+  {
+    "zone_id": "san_jose_zone_0049",
+    "lat": 37.286691491666666,
+    "lon": -121.87263845,
+    "weight": 6,
+    "predicted_calls_daily": 1.0
+  },
+  {
+    "zone_id": "san_jose_zone_0050",
+    "lat": 37.14008329875288,
+    "lon": -121.73577830968712,
+    "weight": 1,
+    "predicted_calls_daily": 1.0
+  }
+]

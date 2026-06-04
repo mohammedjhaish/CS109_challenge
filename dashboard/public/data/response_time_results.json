@@ -1,0 +1,1572 @@
+{
+  "metadata": {
+    "warning": "Demand zones are derived from real public EMS/fire incident records from San Francisco and San Jose. Baseline station addresses come from official city fire-department directories, but ambulance counts, staffing, station capacities, and costs are modeled planning estimates rather than verified operational data. Ambulance placement, travel times, and response outcomes are simulated planning estimates only. Other Bay Area cities do not yet have real incident demand coverage in this dashboard. Not for real emergency operations.",
+    "model": "Hourly Gamma-Poisson negative-binomial demand with Bayesian rate uncertainty and surge scenarios",
+    "optimization": "Capacity- and cost-aware additive greedy placement with one-unit relocation refinement",
+    "ambulances": 200,
+    "max_ambulances_per_base": 10,
+    "response_time_plateau_after_ambulances": 159,
+    "response_threshold_minutes": 8.0,
+    "gamma_poisson_shape": 14.0,
+    "surge_probability_daily": 0.1,
+    "surge_duration_hours": 4,
+    "surge_multiplier_mean": 1.65,
+    "candidate_search_mode": "up_to",
+    "candidate_stations_evaluated": 50,
+    "selected_new_stations": 49,
+    "selected_new_station_units": 124,
+    "new_station_fixed_cost": 0.0
+  },
+  "system_metrics": {
+    "current": {
+      "ambulances": 200,
+      "total_simulated_calls": 2081,
+      "mean_simulated_calls_per_day": 693.6666666666666,
+      "surge_replications": 0,
+      "average_response_time": 1.7322517703856803,
+      "average_response_time_ci_low": 1.6382786408307801,
+      "average_response_time_ci_high": 1.8262248999405806,
+      "median_response_time": 1.5627638688947159,
+      "median_response_time_ci_low": 1.5058244710316817,
+      "median_response_time_ci_high": 1.61970326675775,
+      "p90_response_time": 2.7325892198975534,
+      "p90_response_time_ci_low": 2.556377611247408,
+      "p90_response_time_ci_high": 2.9088008285476987,
+      "probability_over_8": 0.0004901960784313725,
+      "probability_over_8_ci_low": -0.001618947416543854,
+      "probability_over_8_ci_high": 0.002599339573406599
+    },
+    "optimized": {
+      "ambulances": 200,
+      "total_simulated_calls": 2081,
+      "mean_simulated_calls_per_day": 693.6666666666666,
+      "surge_replications": 0,
+      "average_response_time": 0.9553140283375736,
+      "average_response_time_ci_low": 0.8469516937826462,
+      "average_response_time_ci_high": 1.063676362892501,
+      "median_response_time": 0.9209092133261203,
+      "median_response_time_ci_low": 0.8895197484122788,
+      "median_response_time_ci_high": 0.9522986782399618,
+      "p90_response_time": 1.2785701084003958,
+      "p90_response_time_ci_low": 1.1886033197614583,
+      "p90_response_time_ci_high": 1.3685368970393332,
+      "probability_over_8": 0.0009840232389251996,
+      "probability_over_8_ci_low": -0.0011329751360564864,
+      "probability_over_8_ci_high": 0.0031010216139068856
+    }
+  },
+  "response_histogram": [
+    {
+      "range": "0-2",
+      "current_percent": 74.291,
+      "optimized_percent": 99.135
+    },
+    {
+      "range": "2-4",
+      "current_percent": 24.652,
+      "optimized_percent": 0.577
+    },
+    {
+      "range": "4-6",
+      "current_percent": 0.913,
+      "optimized_percent": 0.048
+    },
+    {
+      "range": "6-8",
+      "current_percent": 0.096,
+      "optimized_percent": 0.144
+    },
+    {
+      "range": "8-10",
+      "current_percent": 0.048,
+      "optimized_percent": 0.0
+    },
+    {
+      "range": "10-12",
+      "current_percent": 0.0,
+      "optimized_percent": 0.048
+    },
+    {
+      "range": "12+",
+      "current_percent": 0.0,
+      "optimized_percent": 0.048
+    }
+  ],
+  "improvement_curve": [
+    {
+      "ambulances": 1,
+      "average_response_time": 25593.1953,
+      "p_over_8": 1.0,
+      "opened_new_stations": 1,
+      "new_station_units": 1
+    },
+    {
+      "ambulances": 2,
+      "average_response_time": 10000.2859,
+      "p_over_8": 1.0,
+      "opened_new_stations": 1,
+      "new_station_units": 1
+    },
+    {
+      "ambulances": 3,
+      "average_response_time": 5469.6549,
+      "p_over_8": 0.9986,
+      "opened_new_stations": 1,
+      "new_station_units": 1
+    },
+    {
+      "ambulances": 4,
+      "average_response_time": 3581.4157,
+      "p_over_8": 0.9986,
+      "opened_new_stations": 1,
+      "new_station_units": 1
+    },
+    {
+      "ambulances": 5,
+      "average_response_time": 2626.7763,
+      "p_over_8": 0.9959,
+      "opened_new_stations": 1,
+      "new_station_units": 1
+    },
+    {
+      "ambulances": 6,
+      "average_response_time": 1975.4265,
+      "p_over_8": 0.9959,
+      "opened_new_stations": 2,
+      "new_station_units": 2
+    },
+    {
+      "ambulances": 7,
+      "average_response_time": 1491.4812,
+      "p_over_8": 0.9945,
+      "opened_new_stations": 3,
+      "new_station_units": 3
+    },
+    {
+      "ambulances": 8,
+      "average_response_time": 1213.3058,
+      "p_over_8": 0.9904,
+      "opened_new_stations": 4,
+      "new_station_units": 4
+    },
+    {
+      "ambulances": 9,
+      "average_response_time": 984.7437,
+      "p_over_8": 0.9876,
+      "opened_new_stations": 4,
+      "new_station_units": 4
+    },
+    {
+      "ambulances": 10,
+      "average_response_time": 792.8418,
+      "p_over_8": 0.9848,
+      "opened_new_stations": 4,
+      "new_station_units": 4
+    },
+    {
+      "ambulances": 11,
+      "average_response_time": 659.8194,
+      "p_over_8": 0.9807,
+      "opened_new_stations": 4,
+      "new_station_units": 4
+    },
+    {
+      "ambulances": 12,
+      "average_response_time": 560.2933,
+      "p_over_8": 0.9725,
+      "opened_new_stations": 5,
+      "new_station_units": 5
+    },
+    {
+      "ambulances": 13,
+      "average_response_time": 484.2462,
+      "p_over_8": 0.9449,
+      "opened_new_stations": 6,
+      "new_station_units": 6
+    },
+    {
+      "ambulances": 14,
+      "average_response_time": 417.8496,
+      "p_over_8": 0.9229,
+      "opened_new_stations": 6,
+      "new_station_units": 6
+    },
+    {
+      "ambulances": 15,
+      "average_response_time": 362.5239,
+      "p_over_8": 0.8705,
+      "opened_new_stations": 7,
+      "new_station_units": 7
+    },
+    {
+      "ambulances": 16,
+      "average_response_time": 308.5278,
+      "p_over_8": 0.8485,
+      "opened_new_stations": 8,
+      "new_station_units": 8
+    },
+    {
+      "ambulances": 17,
+      "average_response_time": 262.6234,
+      "p_over_8": 0.8388,
+      "opened_new_stations": 9,
+      "new_station_units": 9
+    },
+    {
+      "ambulances": 18,
+      "average_response_time": 224.2153,
+      "p_over_8": 0.8361,
+      "opened_new_stations": 9,
+      "new_station_units": 9
+    },
+    {
+      "ambulances": 19,
+      "average_response_time": 196.2211,
+      "p_over_8": 0.8264,
+      "opened_new_stations": 10,
+      "new_station_units": 10
+    },
+    {
+      "ambulances": 20,
+      "average_response_time": 166.74,
+      "p_over_8": 0.8278,
+      "opened_new_stations": 11,
+      "new_station_units": 11
+    },
+    {
+      "ambulances": 21,
+      "average_response_time": 142.5952,
+      "p_over_8": 0.8251,
+      "opened_new_stations": 12,
+      "new_station_units": 12
+    },
+    {
+      "ambulances": 22,
+      "average_response_time": 114.9172,
+      "p_over_8": 0.8196,
+      "opened_new_stations": 13,
+      "new_station_units": 13
+    },
+    {
+      "ambulances": 23,
+      "average_response_time": 99.1497,
+      "p_over_8": 0.7948,
+      "opened_new_stations": 13,
+      "new_station_units": 13
+    },
+    {
+      "ambulances": 24,
+      "average_response_time": 77.7516,
+      "p_over_8": 0.7755,
+      "opened_new_stations": 14,
+      "new_station_units": 14
+    },
+    {
+      "ambulances": 25,
+      "average_response_time": 67.5175,
+      "p_over_8": 0.7603,
+      "opened_new_stations": 15,
+      "new_station_units": 15
+    },
+    {
+      "ambulances": 26,
+      "average_response_time": 57.6174,
+      "p_over_8": 0.7548,
+      "opened_new_stations": 16,
+      "new_station_units": 16
+    },
+    {
+      "ambulances": 27,
+      "average_response_time": 39.743,
+      "p_over_8": 0.7466,
+      "opened_new_stations": 16,
+      "new_station_units": 16
+    },
+    {
+      "ambulances": 28,
+      "average_response_time": 29.8256,
+      "p_over_8": 0.7121,
+      "opened_new_stations": 16,
+      "new_station_units": 16
+    },
+    {
+      "ambulances": 29,
+      "average_response_time": 25.3856,
+      "p_over_8": 0.6928,
+      "opened_new_stations": 16,
+      "new_station_units": 16
+    },
+    {
+      "ambulances": 30,
+      "average_response_time": 24.6625,
+      "p_over_8": 0.6777,
+      "opened_new_stations": 16,
+      "new_station_units": 16
+    },
+    {
+      "ambulances": 31,
+      "average_response_time": 23.8631,
+      "p_over_8": 0.6791,
+      "opened_new_stations": 16,
+      "new_station_units": 16
+    },
+    {
+      "ambulances": 32,
+      "average_response_time": 18.1684,
+      "p_over_8": 0.5882,
+      "opened_new_stations": 16,
+      "new_station_units": 17
+    },
+    {
+      "ambulances": 33,
+      "average_response_time": 16.3628,
+      "p_over_8": 0.5248,
+      "opened_new_stations": 16,
+      "new_station_units": 17
+    },
+    {
+      "ambulances": 34,
+      "average_response_time": 16.4823,
+      "p_over_8": 0.5689,
+      "opened_new_stations": 17,
+      "new_station_units": 18
+    },
+    {
+      "ambulances": 35,
+      "average_response_time": 16.4728,
+      "p_over_8": 0.5441,
+      "opened_new_stations": 17,
+      "new_station_units": 19
+    },
+    {
+      "ambulances": 36,
+      "average_response_time": 10.4798,
+      "p_over_8": 0.3554,
+      "opened_new_stations": 17,
+      "new_station_units": 19
+    },
+    {
+      "ambulances": 37,
+      "average_response_time": 10.0396,
+      "p_over_8": 0.3182,
+      "opened_new_stations": 18,
+      "new_station_units": 20
+    },
+    {
+      "ambulances": 38,
+      "average_response_time": 8.3968,
+      "p_over_8": 0.1956,
+      "opened_new_stations": 19,
+      "new_station_units": 21
+    },
+    {
+      "ambulances": 39,
+      "average_response_time": 5.4193,
+      "p_over_8": 0.0909,
+      "opened_new_stations": 20,
+      "new_station_units": 22
+    },
+    {
+      "ambulances": 40,
+      "average_response_time": 3.6914,
+      "p_over_8": 0.0523,
+      "opened_new_stations": 20,
+      "new_station_units": 22
+    },
+    {
+      "ambulances": 41,
+      "average_response_time": 3.1808,
+      "p_over_8": 0.0344,
+      "opened_new_stations": 20,
+      "new_station_units": 23
+    },
+    {
+      "ambulances": 42,
+      "average_response_time": 2.8701,
+      "p_over_8": 0.0289,
+      "opened_new_stations": 20,
+      "new_station_units": 23
+    },
+    {
+      "ambulances": 43,
+      "average_response_time": 2.7369,
+      "p_over_8": 0.0275,
+      "opened_new_stations": 21,
+      "new_station_units": 24
+    },
+    {
+      "ambulances": 44,
+      "average_response_time": 2.5863,
+      "p_over_8": 0.0165,
+      "opened_new_stations": 22,
+      "new_station_units": 25
+    },
+    {
+      "ambulances": 45,
+      "average_response_time": 2.3913,
+      "p_over_8": 0.0124,
+      "opened_new_stations": 23,
+      "new_station_units": 26
+    },
+    {
+      "ambulances": 46,
+      "average_response_time": 2.3129,
+      "p_over_8": 0.0083,
+      "opened_new_stations": 23,
+      "new_station_units": 27
+    },
+    {
+      "ambulances": 47,
+      "average_response_time": 2.2562,
+      "p_over_8": 0.0041,
+      "opened_new_stations": 23,
+      "new_station_units": 28
+    },
+    {
+      "ambulances": 48,
+      "average_response_time": 2.1778,
+      "p_over_8": 0.0028,
+      "opened_new_stations": 24,
+      "new_station_units": 29
+    },
+    {
+      "ambulances": 49,
+      "average_response_time": 2.0997,
+      "p_over_8": 0.0014,
+      "opened_new_stations": 25,
+      "new_station_units": 30
+    },
+    {
+      "ambulances": 50,
+      "average_response_time": 2.0305,
+      "p_over_8": 0.0014,
+      "opened_new_stations": 26,
+      "new_station_units": 31
+    },
+    {
+      "ambulances": 51,
+      "average_response_time": 1.9963,
+      "p_over_8": 0.0,
+      "opened_new_stations": 26,
+      "new_station_units": 32
+    },
+    {
+      "ambulances": 52,
+      "average_response_time": 1.9463,
+      "p_over_8": 0.0,
+      "opened_new_stations": 26,
+      "new_station_units": 33
+    },
+    {
+      "ambulances": 53,
+      "average_response_time": 1.8977,
+      "p_over_8": 0.0,
+      "opened_new_stations": 27,
+      "new_station_units": 34
+    },
+    {
+      "ambulances": 54,
+      "average_response_time": 1.8466,
+      "p_over_8": 0.0,
+      "opened_new_stations": 27,
+      "new_station_units": 35
+    },
+    {
+      "ambulances": 55,
+      "average_response_time": 1.7726,
+      "p_over_8": 0.0,
+      "opened_new_stations": 28,
+      "new_station_units": 36
+    },
+    {
+      "ambulances": 56,
+      "average_response_time": 1.7212,
+      "p_over_8": 0.0,
+      "opened_new_stations": 28,
+      "new_station_units": 36
+    },
+    {
+      "ambulances": 57,
+      "average_response_time": 1.6716,
+      "p_over_8": 0.0,
+      "opened_new_stations": 28,
+      "new_station_units": 37
+    },
+    {
+      "ambulances": 58,
+      "average_response_time": 1.6356,
+      "p_over_8": 0.0,
+      "opened_new_stations": 28,
+      "new_station_units": 37
+    },
+    {
+      "ambulances": 59,
+      "average_response_time": 1.6048,
+      "p_over_8": 0.0,
+      "opened_new_stations": 28,
+      "new_station_units": 38
+    },
+    {
+      "ambulances": 60,
+      "average_response_time": 1.5779,
+      "p_over_8": 0.0,
+      "opened_new_stations": 28,
+      "new_station_units": 39
+    },
+    {
+      "ambulances": 61,
+      "average_response_time": 1.5531,
+      "p_over_8": 0.0,
+      "opened_new_stations": 29,
+      "new_station_units": 40
+    },
+    {
+      "ambulances": 62,
+      "average_response_time": 1.5299,
+      "p_over_8": 0.0,
+      "opened_new_stations": 30,
+      "new_station_units": 41
+    },
+    {
+      "ambulances": 63,
+      "average_response_time": 1.4978,
+      "p_over_8": 0.0,
+      "opened_new_stations": 31,
+      "new_station_units": 42
+    },
+    {
+      "ambulances": 64,
+      "average_response_time": 1.4756,
+      "p_over_8": 0.0,
+      "opened_new_stations": 31,
+      "new_station_units": 43
+    },
+    {
+      "ambulances": 65,
+      "average_response_time": 1.4537,
+      "p_over_8": 0.0,
+      "opened_new_stations": 32,
+      "new_station_units": 44
+    },
+    {
+      "ambulances": 66,
+      "average_response_time": 1.4317,
+      "p_over_8": 0.0,
+      "opened_new_stations": 32,
+      "new_station_units": 45
+    },
+    {
+      "ambulances": 67,
+      "average_response_time": 1.4126,
+      "p_over_8": 0.0,
+      "opened_new_stations": 33,
+      "new_station_units": 46
+    },
+    {
+      "ambulances": 68,
+      "average_response_time": 1.3934,
+      "p_over_8": 0.0,
+      "opened_new_stations": 33,
+      "new_station_units": 47
+    },
+    {
+      "ambulances": 69,
+      "average_response_time": 1.3751,
+      "p_over_8": 0.0,
+      "opened_new_stations": 33,
+      "new_station_units": 48
+    },
+    {
+      "ambulances": 70,
+      "average_response_time": 1.3575,
+      "p_over_8": 0.0,
+      "opened_new_stations": 33,
+      "new_station_units": 49
+    },
+    {
+      "ambulances": 71,
+      "average_response_time": 1.3397,
+      "p_over_8": 0.0,
+      "opened_new_stations": 33,
+      "new_station_units": 49
+    },
+    {
+      "ambulances": 72,
+      "average_response_time": 1.3222,
+      "p_over_8": 0.0,
+      "opened_new_stations": 34,
+      "new_station_units": 50
+    },
+    {
+      "ambulances": 73,
+      "average_response_time": 1.3051,
+      "p_over_8": 0.0,
+      "opened_new_stations": 35,
+      "new_station_units": 51
+    },
+    {
+      "ambulances": 74,
+      "average_response_time": 1.2904,
+      "p_over_8": 0.0,
+      "opened_new_stations": 36,
+      "new_station_units": 52
+    },
+    {
+      "ambulances": 75,
+      "average_response_time": 1.276,
+      "p_over_8": 0.0,
+      "opened_new_stations": 36,
+      "new_station_units": 53
+    },
+    {
+      "ambulances": 76,
+      "average_response_time": 1.2623,
+      "p_over_8": 0.0,
+      "opened_new_stations": 37,
+      "new_station_units": 54
+    },
+    {
+      "ambulances": 77,
+      "average_response_time": 1.2488,
+      "p_over_8": 0.0,
+      "opened_new_stations": 38,
+      "new_station_units": 55
+    },
+    {
+      "ambulances": 78,
+      "average_response_time": 1.2351,
+      "p_over_8": 0.0,
+      "opened_new_stations": 38,
+      "new_station_units": 55
+    },
+    {
+      "ambulances": 79,
+      "average_response_time": 1.2217,
+      "p_over_8": 0.0,
+      "opened_new_stations": 39,
+      "new_station_units": 56
+    },
+    {
+      "ambulances": 80,
+      "average_response_time": 1.2092,
+      "p_over_8": 0.0,
+      "opened_new_stations": 39,
+      "new_station_units": 57
+    },
+    {
+      "ambulances": 81,
+      "average_response_time": 1.1902,
+      "p_over_8": 0.0,
+      "opened_new_stations": 40,
+      "new_station_units": 58
+    },
+    {
+      "ambulances": 82,
+      "average_response_time": 1.1778,
+      "p_over_8": 0.0,
+      "opened_new_stations": 40,
+      "new_station_units": 59
+    },
+    {
+      "ambulances": 83,
+      "average_response_time": 1.1672,
+      "p_over_8": 0.0,
+      "opened_new_stations": 41,
+      "new_station_units": 60
+    },
+    {
+      "ambulances": 84,
+      "average_response_time": 1.1569,
+      "p_over_8": 0.0,
+      "opened_new_stations": 41,
+      "new_station_units": 61
+    },
+    {
+      "ambulances": 85,
+      "average_response_time": 1.1465,
+      "p_over_8": 0.0,
+      "opened_new_stations": 41,
+      "new_station_units": 62
+    },
+    {
+      "ambulances": 86,
+      "average_response_time": 1.1365,
+      "p_over_8": 0.0,
+      "opened_new_stations": 41,
+      "new_station_units": 63
+    },
+    {
+      "ambulances": 87,
+      "average_response_time": 1.1266,
+      "p_over_8": 0.0,
+      "opened_new_stations": 41,
+      "new_station_units": 64
+    },
+    {
+      "ambulances": 88,
+      "average_response_time": 1.1168,
+      "p_over_8": 0.0,
+      "opened_new_stations": 41,
+      "new_station_units": 65
+    },
+    {
+      "ambulances": 89,
+      "average_response_time": 1.108,
+      "p_over_8": 0.0,
+      "opened_new_stations": 42,
+      "new_station_units": 66
+    },
+    {
+      "ambulances": 90,
+      "average_response_time": 1.0998,
+      "p_over_8": 0.0,
+      "opened_new_stations": 42,
+      "new_station_units": 67
+    },
+    {
+      "ambulances": 91,
+      "average_response_time": 1.0917,
+      "p_over_8": 0.0,
+      "opened_new_stations": 42,
+      "new_station_units": 68
+    },
+    {
+      "ambulances": 92,
+      "average_response_time": 1.0777,
+      "p_over_8": 0.0,
+      "opened_new_stations": 42,
+      "new_station_units": 69
+    },
+    {
+      "ambulances": 93,
+      "average_response_time": 1.0675,
+      "p_over_8": 0.0,
+      "opened_new_stations": 42,
+      "new_station_units": 70
+    },
+    {
+      "ambulances": 94,
+      "average_response_time": 1.0596,
+      "p_over_8": 0.0,
+      "opened_new_stations": 42,
+      "new_station_units": 71
+    },
+    {
+      "ambulances": 95,
+      "average_response_time": 1.0523,
+      "p_over_8": 0.0,
+      "opened_new_stations": 43,
+      "new_station_units": 72
+    },
+    {
+      "ambulances": 96,
+      "average_response_time": 1.0452,
+      "p_over_8": 0.0,
+      "opened_new_stations": 43,
+      "new_station_units": 73
+    },
+    {
+      "ambulances": 97,
+      "average_response_time": 1.0383,
+      "p_over_8": 0.0,
+      "opened_new_stations": 44,
+      "new_station_units": 74
+    },
+    {
+      "ambulances": 98,
+      "average_response_time": 1.0315,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 75
+    },
+    {
+      "ambulances": 99,
+      "average_response_time": 1.0248,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 76
+    },
+    {
+      "ambulances": 100,
+      "average_response_time": 1.0188,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 77
+    },
+    {
+      "ambulances": 101,
+      "average_response_time": 1.0129,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 78
+    },
+    {
+      "ambulances": 102,
+      "average_response_time": 1.0072,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 78
+    },
+    {
+      "ambulances": 103,
+      "average_response_time": 1.002,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 79
+    },
+    {
+      "ambulances": 104,
+      "average_response_time": 0.9968,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 80
+    },
+    {
+      "ambulances": 105,
+      "average_response_time": 0.9927,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 81
+    },
+    {
+      "ambulances": 106,
+      "average_response_time": 0.9885,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 82
+    },
+    {
+      "ambulances": 107,
+      "average_response_time": 0.9845,
+      "p_over_8": 0.0,
+      "opened_new_stations": 45,
+      "new_station_units": 83
+    },
+    {
+      "ambulances": 108,
+      "average_response_time": 0.9801,
+      "p_over_8": 0.0,
+      "opened_new_stations": 46,
+      "new_station_units": 84
+    },
+    {
+      "ambulances": 109,
+      "average_response_time": 0.9766,
+      "p_over_8": 0.0,
+      "opened_new_stations": 46,
+      "new_station_units": 85
+    },
+    {
+      "ambulances": 110,
+      "average_response_time": 0.9733,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 86
+    },
+    {
+      "ambulances": 111,
+      "average_response_time": 0.9702,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 87
+    },
+    {
+      "ambulances": 112,
+      "average_response_time": 0.9671,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 88
+    },
+    {
+      "ambulances": 113,
+      "average_response_time": 0.9642,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 89
+    },
+    {
+      "ambulances": 114,
+      "average_response_time": 0.9613,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 89
+    },
+    {
+      "ambulances": 115,
+      "average_response_time": 0.9586,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 90
+    },
+    {
+      "ambulances": 116,
+      "average_response_time": 0.9561,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 91
+    },
+    {
+      "ambulances": 117,
+      "average_response_time": 0.9535,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 91
+    },
+    {
+      "ambulances": 118,
+      "average_response_time": 0.951,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 91
+    },
+    {
+      "ambulances": 119,
+      "average_response_time": 0.9487,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 92
+    },
+    {
+      "ambulances": 120,
+      "average_response_time": 0.9466,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 93
+    },
+    {
+      "ambulances": 121,
+      "average_response_time": 0.9445,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 94
+    },
+    {
+      "ambulances": 122,
+      "average_response_time": 0.9426,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 95
+    },
+    {
+      "ambulances": 123,
+      "average_response_time": 0.9408,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 95
+    },
+    {
+      "ambulances": 124,
+      "average_response_time": 0.939,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 96
+    },
+    {
+      "ambulances": 125,
+      "average_response_time": 0.9373,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 96
+    },
+    {
+      "ambulances": 126,
+      "average_response_time": 0.9356,
+      "p_over_8": 0.0,
+      "opened_new_stations": 47,
+      "new_station_units": 97
+    },
+    {
+      "ambulances": 127,
+      "average_response_time": 0.9339,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 98
+    },
+    {
+      "ambulances": 128,
+      "average_response_time": 0.9322,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 99
+    },
+    {
+      "ambulances": 129,
+      "average_response_time": 0.9307,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 99
+    },
+    {
+      "ambulances": 130,
+      "average_response_time": 0.9293,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 99
+    },
+    {
+      "ambulances": 131,
+      "average_response_time": 0.928,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 100
+    },
+    {
+      "ambulances": 132,
+      "average_response_time": 0.9267,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 101
+    },
+    {
+      "ambulances": 133,
+      "average_response_time": 0.9254,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 102
+    },
+    {
+      "ambulances": 134,
+      "average_response_time": 0.9242,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 103
+    },
+    {
+      "ambulances": 135,
+      "average_response_time": 0.923,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 103
+    },
+    {
+      "ambulances": 136,
+      "average_response_time": 0.922,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 104
+    },
+    {
+      "ambulances": 137,
+      "average_response_time": 0.921,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 105
+    },
+    {
+      "ambulances": 138,
+      "average_response_time": 0.9201,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 106
+    },
+    {
+      "ambulances": 139,
+      "average_response_time": 0.9193,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 107
+    },
+    {
+      "ambulances": 140,
+      "average_response_time": 0.9181,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 108
+    },
+    {
+      "ambulances": 141,
+      "average_response_time": 0.9173,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 109
+    },
+    {
+      "ambulances": 142,
+      "average_response_time": 0.9165,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 110
+    },
+    {
+      "ambulances": 143,
+      "average_response_time": 0.9158,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 110
+    },
+    {
+      "ambulances": 144,
+      "average_response_time": 0.915,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 111
+    },
+    {
+      "ambulances": 145,
+      "average_response_time": 0.9143,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 112
+    },
+    {
+      "ambulances": 146,
+      "average_response_time": 0.9137,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 113
+    },
+    {
+      "ambulances": 147,
+      "average_response_time": 0.9131,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 114
+    },
+    {
+      "ambulances": 148,
+      "average_response_time": 0.9125,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 115
+    },
+    {
+      "ambulances": 149,
+      "average_response_time": 0.9109,
+      "p_over_8": 0.0,
+      "opened_new_stations": 48,
+      "new_station_units": 116
+    },
+    {
+      "ambulances": 150,
+      "average_response_time": 0.9104,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 117
+    },
+    {
+      "ambulances": 151,
+      "average_response_time": 0.9099,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 118
+    },
+    {
+      "ambulances": 152,
+      "average_response_time": 0.9095,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 119
+    },
+    {
+      "ambulances": 153,
+      "average_response_time": 0.9091,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 120
+    },
+    {
+      "ambulances": 154,
+      "average_response_time": 0.9087,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 121
+    },
+    {
+      "ambulances": 155,
+      "average_response_time": 0.9084,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 121
+    },
+    {
+      "ambulances": 156,
+      "average_response_time": 0.9082,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 121
+    },
+    {
+      "ambulances": 157,
+      "average_response_time": 0.908,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 122
+    },
+    {
+      "ambulances": 158,
+      "average_response_time": 0.908,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 122
+    },
+    {
+      "ambulances": 159,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 160,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 161,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 162,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 163,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 164,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 165,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 166,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 167,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 168,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 169,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 170,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 171,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 172,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 173,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 174,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 175,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 176,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 177,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 123
+    },
+    {
+      "ambulances": 178,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 179,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 180,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 181,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 182,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 183,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 184,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 185,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 186,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 187,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 188,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 189,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 190,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 191,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 192,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 193,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 194,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 195,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 196,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 197,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 198,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 199,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    },
+    {
+      "ambulances": 200,
+      "average_response_time": 0.9079,
+      "p_over_8": 0.0,
+      "opened_new_stations": 49,
+      "new_station_units": 124
+    }
+  ],
+  "refinement_moves": [],
+  "underserved_zones_after_optimization": [
+    {
+      "zone_id": "san_jose_zone_0050",
+      "name": "San Jose: MUTAI",
+      "response_time_before": 8.204,
+      "response_time_after": 13.986,
+      "p_over_8_before": 0.5,
+      "p_over_8_after": 1.0,
+      "equity_score": 47
+    },
+    {
+      "zone_id": "san_jose_zone_0042",
+      "name": "San Jose: ADMIN",
+      "response_time_before": 1.434,
+      "response_time_after": 1.434,
+      "p_over_8_before": 0.0,
+      "p_over_8_after": 0.0,
+      "equity_score": 46
+    },
+    {
+      "zone_id": "san_jose_zone_0049",
+      "name": "San Jose: MISC",
+      "response_time_before": 2.536,
+      "response_time_after": 1.373,
+      "p_over_8_before": 0.0,
+      "p_over_8_after": 0.0,
+      "equity_score": 46
+    },
+    {
+      "zone_id": "san_francisco_zone_0029",
+      "name": "San Francisco: Presidio",
+      "response_time_before": 2.306,
+      "response_time_after": 1.296,
+      "p_over_8_before": 0.0,
+      "p_over_8_after": 0.0,
+      "equity_score": 47
+    },
+    {
+      "zone_id": "san_francisco_zone_0001",
+      "name": "San Francisco: Bernal Heights",
+      "response_time_before": 1.704,
+      "response_time_after": 1.233,
+      "p_over_8_before": 0.0,
+      "p_over_8_after": 0.0,
+      "equity_score": 47
+    },
+    {
+      "zone_id": "san_jose_zone_0045",
+      "name": "San Jose: BAT13",
+      "response_time_before": 2.765,
+      "response_time_after": 1.141,
+      "p_over_8_before": 0.0,
+      "p_over_8_after": 0.0,
+      "equity_score": 50
+    },
+    {
+      "zone_id": "san_francisco_zone_0004",
+      "name": "San Francisco: Excelsior",
+      "response_time_before": 1.492,
+      "response_time_after": 1.128,
+      "p_over_8_before": 0.0,
+      "p_over_8_after": 0.0,
+      "equity_score": 47
+    },
+    {
+      "zone_id": "san_francisco_zone_0023",
+      "name": "San Francisco: Oceanview/Merced/Ingleside",
+      "response_time_before": 1.819,
+      "response_time_after": 1.094,
+      "p_over_8_before": 0.0,
+      "p_over_8_after": 0.0,
+      "equity_score": 47
+    }
+  ]
+}

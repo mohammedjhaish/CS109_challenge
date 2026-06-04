@@ -1,0 +1,461 @@
+[
+  {
+    "zone_id": "san_francisco_zone_0000",
+    "lat": 37.73327621232055,
+    "lon": -122.38998121031628,
+    "demand_intensity": 0.4998,
+    "response_time_intensity": 0.0803,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 26.074
+  },
+  {
+    "zone_id": "san_francisco_zone_0001",
+    "lat": 37.74100527585234,
+    "lon": -122.41683715367544,
+    "demand_intensity": 0.1847,
+    "response_time_intensity": 0.1028,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 9.634
+  },
+  {
+    "zone_id": "san_francisco_zone_0002",
+    "lat": 37.76388660346585,
+    "lon": -122.43279963506626,
+    "demand_intensity": 0.2765,
+    "response_time_intensity": 0.0701,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 14.426
+  },
+  {
+    "zone_id": "san_francisco_zone_0003",
+    "lat": 37.79630422079192,
+    "lon": -122.40736208335434,
+    "demand_intensity": 0.2121,
+    "response_time_intensity": 0.0687,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 11.066
+  },
+  {
+    "zone_id": "san_francisco_zone_0004",
+    "lat": 37.71996264864865,
+    "lon": -122.43314222837836,
+    "demand_intensity": 0.1891,
+    "response_time_intensity": 0.094,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 9.867
+  },
+  {
+    "zone_id": "san_francisco_zone_0005",
+    "lat": 37.789196803451496,
+    "lon": -122.39996874021638,
+    "demand_intensity": 0.7109,
+    "response_time_intensity": 0.0752,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 37.085
+  },
+  {
+    "zone_id": "san_francisco_zone_0006",
+    "lat": 37.73824306701031,
+    "lon": -122.43262715979382,
+    "demand_intensity": 0.0689,
+    "response_time_intensity": 0.0858,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 3.593
+  },
+  {
+    "zone_id": "san_francisco_zone_0007",
+    "lat": 37.76984701317848,
+    "lon": -122.46906576922984,
+    "demand_intensity": 0.117,
+    "response_time_intensity": 0.0842,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 6.104
+  },
+  {
+    "zone_id": "san_francisco_zone_0008",
+    "lat": 37.7695052206655,
+    "lon": -122.44406550262698,
+    "demand_intensity": 0.1634,
+    "response_time_intensity": 0.0846,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 8.522
+  },
+  {
+    "zone_id": "san_francisco_zone_0009",
+    "lat": 37.774981118831974,
+    "lon": -122.42742666959045,
+    "demand_intensity": 0.2282,
+    "response_time_intensity": 0.0777,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 11.903
+  },
+  {
+    "zone_id": "san_francisco_zone_0010",
+    "lat": 37.780569285714286,
+    "lon": -122.46537775452715,
+    "demand_intensity": 0.1401,
+    "response_time_intensity": 0.0772,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 7.309
+  },
+  {
+    "zone_id": "san_francisco_zone_0011",
+    "lat": 37.76070105841925,
+    "lon": -122.46464649312716,
+    "demand_intensity": 0.1716,
+    "response_time_intensity": 0.0777,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 8.954
+  },
+  {
+    "zone_id": "san_francisco_zone_0012",
+    "lat": 37.7853479178744,
+    "lon": -122.43283597101448,
+    "demand_intensity": 0.1134,
+    "response_time_intensity": 0.0706,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 5.914
+  },
+  {
+    "zone_id": "san_francisco_zone_0013",
+    "lat": 37.720385115103895,
+    "lon": -122.47998582891884,
+    "demand_intensity": 0.1711,
+    "response_time_intensity": 0.0779,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 8.928
+  },
+  {
+    "zone_id": "san_francisco_zone_0014",
+    "lat": 37.78259750886364,
+    "lon": -122.49698517977272,
+    "demand_intensity": 0.0383,
+    "response_time_intensity": 0.0793,
+    "equity_intensity": 0.46,
+    "predicted_calls_per_day": 2.0
+  },
+  {
+    "zone_id": "san_francisco_zone_0015",
+    "lat": 37.77786700917431,
+    "lon": -122.44922411009172,
+    "demand_intensity": 0.1514,
+    "response_time_intensity": 0.0762,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 7.899
+  },
+  {
+    "zone_id": "san_francisco_zone_0016",
+    "lat": 37.800603945002585,
+    "lon": -122.436404650438,
+    "demand_intensity": 0.2061,
+    "response_time_intensity": 0.0764,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 10.75
+  },
+  {
+    "zone_id": "san_francisco_zone_0017",
+    "lat": 37.72100185714286,
+    "lon": -122.41371178571428,
+    "demand_intensity": 0.0537,
+    "response_time_intensity": 0.0728,
+    "equity_intensity": 0.46,
+    "predicted_calls_per_day": 2.8
+  },
+  {
+    "zone_id": "san_francisco_zone_0018",
+    "lat": 37.76120230599028,
+    "lon": -122.4169986732326,
+    "demand_intensity": 0.7176,
+    "response_time_intensity": 0.0751,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 37.434
+  },
+  {
+    "zone_id": "san_francisco_zone_0019",
+    "lat": 37.77287281793714,
+    "lon": -122.39392418847238,
+    "demand_intensity": 0.1438,
+    "response_time_intensity": 0.0768,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 7.5
+  },
+  {
+    "zone_id": "san_francisco_zone_0020",
+    "lat": 37.79018942729659,
+    "lon": -122.41575826911976,
+    "demand_intensity": 0.3099,
+    "response_time_intensity": 0.0792,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 16.167
+  },
+  {
+    "zone_id": "san_francisco_zone_0021",
+    "lat": 37.749832504504504,
+    "lon": -122.43296426126126,
+    "demand_intensity": 0.1289,
+    "response_time_intensity": 0.075,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 6.727
+  },
+  {
+    "zone_id": "san_francisco_zone_0022",
+    "lat": 37.804421184615386,
+    "lon": -122.41011628351649,
+    "demand_intensity": 0.2423,
+    "response_time_intensity": 0.0763,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 12.639
+  },
+  {
+    "zone_id": "san_francisco_zone_0023",
+    "lat": 37.71791218707861,
+    "lon": -122.46080690222668,
+    "demand_intensity": 0.1542,
+    "response_time_intensity": 0.0912,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 8.044
+  },
+  {
+    "zone_id": "san_francisco_zone_0024",
+    "lat": 37.71941766749913,
+    "lon": -122.44346829608028,
+    "demand_intensity": 0.1547,
+    "response_time_intensity": 0.081,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 8.07
+  },
+  {
+    "zone_id": "san_francisco_zone_0025",
+    "lat": 37.77805021679588,
+    "lon": -122.49325584076902,
+    "demand_intensity": 0.2643,
+    "response_time_intensity": 0.075,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 13.79
+  },
+  {
+    "zone_id": "san_francisco_zone_0026",
+    "lat": 37.790239046242775,
+    "lon": -122.43303564739884,
+    "demand_intensity": 0.1817,
+    "response_time_intensity": 0.0757,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 9.479
+  },
+  {
+    "zone_id": "san_francisco_zone_0027",
+    "lat": 37.726734325023806,
+    "lon": -122.40753337380951,
+    "demand_intensity": 0.0947,
+    "response_time_intensity": 0.081,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 4.941
+  },
+  {
+    "zone_id": "san_francisco_zone_0028",
+    "lat": 37.759073626023984,
+    "lon": -122.39554546702878,
+    "demand_intensity": 0.1211,
+    "response_time_intensity": 0.0759,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 6.318
+  },
+  {
+    "zone_id": "san_francisco_zone_0029",
+    "lat": 37.80340513483817,
+    "lon": -122.46714961569296,
+    "demand_intensity": 0.0856,
+    "response_time_intensity": 0.108,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 4.463
+  },
+  {
+    "zone_id": "san_francisco_zone_0030",
+    "lat": 37.7856772733564,
+    "lon": -122.45200414186851,
+    "demand_intensity": 0.0893,
+    "response_time_intensity": 0.0697,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 4.661
+  },
+  {
+    "zone_id": "san_francisco_zone_0031",
+    "lat": 37.80058967768349,
+    "lon": -122.42013069806268,
+    "demand_intensity": 0.1871,
+    "response_time_intensity": 0.075,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 9.761
+  },
+  {
+    "zone_id": "san_francisco_zone_0032",
+    "lat": 37.78640637288136,
+    "lon": -122.487140220339,
+    "demand_intensity": 0.0514,
+    "response_time_intensity": 0.0808,
+    "equity_intensity": 0.46,
+    "predicted_calls_per_day": 2.682
+  },
+  {
+    "zone_id": "san_francisco_zone_0033",
+    "lat": 37.77904428541396,
+    "lon": -122.40738491947522,
+    "demand_intensity": 0.8689,
+    "response_time_intensity": 0.0747,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 45.329
+  },
+  {
+    "zone_id": "san_francisco_zone_0034",
+    "lat": 37.75046434231498,
+    "lon": -122.49159942835024,
+    "demand_intensity": 0.3872,
+    "response_time_intensity": 0.0724,
+    "equity_intensity": 0.49,
+    "predicted_calls_per_day": 20.2
+  },
+  {
+    "zone_id": "san_francisco_zone_0035",
+    "lat": 37.78328114058455,
+    "lon": -122.41436236112166,
+    "demand_intensity": 1.0,
+    "response_time_intensity": 0.0746,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 52.168
+  },
+  {
+    "zone_id": "san_francisco_zone_0036",
+    "lat": 37.824966071999995,
+    "lon": -122.37340271602632,
+    "demand_intensity": 0.0711,
+    "response_time_intensity": 0.0761,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 3.707
+  },
+  {
+    "zone_id": "san_francisco_zone_0037",
+    "lat": 37.74949400540541,
+    "lon": -122.44984256216216,
+    "demand_intensity": 0.0709,
+    "response_time_intensity": 0.0887,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 3.7
+  },
+  {
+    "zone_id": "san_francisco_zone_0038",
+    "lat": 37.70455571268056,
+    "lon": -122.34643956930556,
+    "demand_intensity": 0.0373,
+    "response_time_intensity": 0.0774,
+    "equity_intensity": 0.46,
+    "predicted_calls_per_day": 1.946
+  },
+  {
+    "zone_id": "san_francisco_zone_0039",
+    "lat": 37.71185375763748,
+    "lon": -122.41350352545824,
+    "demand_intensity": 0.1384,
+    "response_time_intensity": 0.0813,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 7.221
+  },
+  {
+    "zone_id": "san_francisco_zone_0040",
+    "lat": 37.73645983278049,
+    "lon": -122.4607060497956,
+    "demand_intensity": 0.2325,
+    "response_time_intensity": 0.073,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 12.127
+  },
+  {
+    "zone_id": "san_francisco_zone_0041",
+    "lat": 37.781895552095406,
+    "lon": -122.42956080950034,
+    "demand_intensity": 0.3433,
+    "response_time_intensity": 0.0752,
+    "equity_intensity": 0.49,
+    "predicted_calls_per_day": 17.911
+  },
+  {
+    "zone_id": "san_jose_zone_0042",
+    "lat": 37.31178814503148,
+    "lon": -121.773856914311,
+    "demand_intensity": 0.0192,
+    "response_time_intensity": 0.1195,
+    "equity_intensity": 0.46,
+    "predicted_calls_per_day": 1.0
+  },
+  {
+    "zone_id": "san_jose_zone_0043",
+    "lat": 37.3265724146344,
+    "lon": -121.87920237860313,
+    "demand_intensity": 0.7131,
+    "response_time_intensity": 0.0799,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 37.203
+  },
+  {
+    "zone_id": "san_jose_zone_0044",
+    "lat": 37.30028537293066,
+    "lon": -121.94058628527203,
+    "demand_intensity": 0.5794,
+    "response_time_intensity": 0.0788,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 30.225
+  },
+  {
+    "zone_id": "san_jose_zone_0045",
+    "lat": 37.25036623371121,
+    "lon": -121.83837952747088,
+    "demand_intensity": 0.5764,
+    "response_time_intensity": 0.0951,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 30.072
+  },
+  {
+    "zone_id": "san_jose_zone_0046",
+    "lat": 37.33850324868061,
+    "lon": -121.8158866245244,
+    "demand_intensity": 0.6378,
+    "response_time_intensity": 0.083,
+    "equity_intensity": 0.5,
+    "predicted_calls_per_day": 33.272
+  },
+  {
+    "zone_id": "san_jose_zone_0047",
+    "lat": 37.38107319694494,
+    "lon": -121.8921718902884,
+    "demand_intensity": 0.2872,
+    "response_time_intensity": 0.0734,
+    "equity_intensity": 0.48,
+    "predicted_calls_per_day": 14.983
+  },
+  {
+    "zone_id": "san_jose_zone_0048",
+    "lat": 37.379013931001765,
+    "lon": -121.89368686152908,
+    "demand_intensity": 0.3736,
+    "response_time_intensity": 0.0747,
+    "equity_intensity": 0.49,
+    "predicted_calls_per_day": 19.49
+  },
+  {
+    "zone_id": "san_jose_zone_0049",
+    "lat": 37.286691491666666,
+    "lon": -121.87263845,
+    "demand_intensity": 0.0192,
+    "response_time_intensity": 0.1144,
+    "equity_intensity": 0.46,
+    "predicted_calls_per_day": 1.0
+  },
+  {
+    "zone_id": "san_jose_zone_0050",
+    "lat": 37.14008329875288,
+    "lon": -121.73577830968712,
+    "demand_intensity": 0.0192,
+    "response_time_intensity": 1.0,
+    "equity_intensity": 0.47,
+    "predicted_calls_per_day": 1.0
+  }
+]

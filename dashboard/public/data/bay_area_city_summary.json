@@ -1,0 +1,18 @@
+[
+  {
+    "source_city": "San Francisco",
+    "num_calls": 39593,
+    "avg_response_time": 9.244,
+    "start_time": "2001-01-24",
+    "end_time": "2025-01-15",
+    "zones": 42
+  },
+  {
+    "source_city": "San Jose",
+    "num_calls": 397732,
+    "avg_response_time": 7.024,
+    "start_time": "2015-01-01",
+    "end_time": "2022-12-29",
+    "zones": 9
+  }
+]

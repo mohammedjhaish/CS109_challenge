@@ -1,0 +1,523 @@
+{
+  "metadata": {
+    "description": "Synthetic Bay Area EMS data for CS 109 ambulance optimization project.",
+    "warning": "All data is synthetic and should not be used for real emergency planning.",
+    "num_zones": 20,
+    "num_bases": 12,
+    "num_calls": 26965
+  },
+  "zones": [
+    {
+      "zone_id": "Z000",
+      "zone_name": "San Francisco",
+      "center": [
+        37.7749,
+        -122.4194
+      ],
+      "population": 808000,
+      "predicted_calls_per_day": 171.93,
+      "base_daily_lambda": 176.548,
+      "current_avg_response_time_min": 2.25,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.95,
+      "traffic_factor": 1.216
+    },
+    {
+      "zone_id": "Z001",
+      "zone_name": "Oakland",
+      "center": [
+        37.8044,
+        -122.2712
+      ],
+      "population": 440000,
+      "predicted_calls_per_day": 112.93,
+      "base_daily_lambda": 111.32,
+      "current_avg_response_time_min": 2.8,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 1.1,
+      "traffic_factor": 0.879
+    },
+    {
+      "zone_id": "Z002",
+      "zone_name": "Berkeley",
+      "center": [
+        37.8715,
+        -122.273
+      ],
+      "population": 125000,
+      "predicted_calls_per_day": 25.43,
+      "base_daily_lambda": 25.875,
+      "current_avg_response_time_min": 3.5,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.9,
+      "traffic_factor": 0.86
+    },
+    {
+      "zone_id": "Z003",
+      "zone_name": "Richmond",
+      "center": [
+        37.9358,
+        -122.3477
+      ],
+      "population": 116000,
+      "predicted_calls_per_day": 31.3,
+      "base_daily_lambda": 30.682,
+      "current_avg_response_time_min": 12.01,
+      "current_p_over_8_min": 0.987,
+      "risk_multiplier": 1.15,
+      "traffic_factor": 0.941
+    },
+    {
+      "zone_id": "Z004",
+      "zone_name": "Hayward",
+      "center": [
+        37.6688,
+        -122.0808
+      ],
+      "population": 163000,
+      "predicted_calls_per_day": 39.13,
+      "base_daily_lambda": 39.365,
+      "current_avg_response_time_min": 2.58,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 1.05,
+      "traffic_factor": 1.066
+    },
+    {
+      "zone_id": "Z005",
+      "zone_name": "Fremont",
+      "center": [
+        37.5485,
+        -121.9886
+      ],
+      "population": 230000,
+      "predicted_calls_per_day": 46.03,
+      "base_daily_lambda": 44.965,
+      "current_avg_response_time_min": 2.21,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.85,
+      "traffic_factor": 0.996
+    },
+    {
+      "zone_id": "Z006",
+      "zone_name": "San Jose",
+      "center": [
+        37.3382,
+        -121.8863
+      ],
+      "population": 970000,
+      "predicted_calls_per_day": 210.57,
+      "base_daily_lambda": 211.945,
+      "current_avg_response_time_min": 3.41,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.95,
+      "traffic_factor": 0.95
+    },
+    {
+      "zone_id": "Z007",
+      "zone_name": "Santa Clara",
+      "center": [
+        37.3541,
+        -121.9552
+      ],
+      "population": 130000,
+      "predicted_calls_per_day": 23.73,
+      "base_daily_lambda": 23.92,
+      "current_avg_response_time_min": 12.64,
+      "current_p_over_8_min": 0.99,
+      "risk_multiplier": 0.8,
+      "traffic_factor": 1.154
+    },
+    {
+      "zone_id": "Z008",
+      "zone_name": "Sunnyvale",
+      "center": [
+        37.3688,
+        -122.0363
+      ],
+      "population": 155000,
+      "predicted_calls_per_day": 28.43,
+      "base_daily_lambda": 27.807,
+      "current_avg_response_time_min": 20.92,
+      "current_p_over_8_min": 1.0,
+      "risk_multiplier": 0.78,
+      "traffic_factor": 1.192
+    },
+    {
+      "zone_id": "Z009",
+      "zone_name": "Palo Alto",
+      "center": [
+        37.4419,
+        -122.143
+      ],
+      "population": 68000,
+      "predicted_calls_per_day": 11.5,
+      "base_daily_lambda": 10.948,
+      "current_avg_response_time_min": 2.74,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.7,
+      "traffic_factor": 0.867
+    },
+    {
+      "zone_id": "Z010",
+      "zone_name": "Mountain View",
+      "center": [
+        37.3861,
+        -122.0839
+      ],
+      "population": 82000,
+      "predicted_calls_per_day": 13.5,
+      "base_daily_lambda": 14.145,
+      "current_avg_response_time_min": 12.81,
+      "current_p_over_8_min": 0.993,
+      "risk_multiplier": 0.75,
+      "traffic_factor": 1.006
+    },
+    {
+      "zone_id": "Z011",
+      "zone_name": "Redwood City",
+      "center": [
+        37.4852,
+        -122.2364
+      ],
+      "population": 86000,
+      "predicted_calls_per_day": 15.77,
+      "base_daily_lambda": 16.22,
+      "current_avg_response_time_min": 16.96,
+      "current_p_over_8_min": 1.0,
+      "risk_multiplier": 0.82,
+      "traffic_factor": 1.335
+    },
+    {
+      "zone_id": "Z012",
+      "zone_name": "San Mateo",
+      "center": [
+        37.563,
+        -122.3255
+      ],
+      "population": 105000,
+      "predicted_calls_per_day": 20.77,
+      "base_daily_lambda": 20.044,
+      "current_avg_response_time_min": 3.34,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.83,
+      "traffic_factor": 0.894
+    },
+    {
+      "zone_id": "Z013",
+      "zone_name": "Daly City",
+      "center": [
+        37.6879,
+        -122.4702
+      ],
+      "population": 103000,
+      "predicted_calls_per_day": 24.07,
+      "base_daily_lambda": 23.69,
+      "current_avg_response_time_min": 15.15,
+      "current_p_over_8_min": 1.0,
+      "risk_multiplier": 1.0,
+      "traffic_factor": 1.044
+    },
+    {
+      "zone_id": "Z014",
+      "zone_name": "San Rafael",
+      "center": [
+        37.9735,
+        -122.5311
+      ],
+      "population": 61000,
+      "predicted_calls_per_day": 11.4,
+      "base_daily_lambda": 11.926,
+      "current_avg_response_time_min": 3.68,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.85,
+      "traffic_factor": 0.99
+    },
+    {
+      "zone_id": "Z015",
+      "zone_name": "Vallejo",
+      "center": [
+        38.1041,
+        -122.2566
+      ],
+      "population": 126000,
+      "predicted_calls_per_day": 30.83,
+      "base_daily_lambda": 31.298,
+      "current_avg_response_time_min": 1.97,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 1.08,
+      "traffic_factor": 0.887
+    },
+    {
+      "zone_id": "Z016",
+      "zone_name": "Concord",
+      "center": [
+        37.978,
+        -122.0311
+      ],
+      "population": 125000,
+      "predicted_calls_per_day": 25.47,
+      "base_daily_lambda": 26.45,
+      "current_avg_response_time_min": 3.48,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.92,
+      "traffic_factor": 0.853
+    },
+    {
+      "zone_id": "Z017",
+      "zone_name": "Walnut Creek",
+      "center": [
+        37.9101,
+        -122.0652
+      ],
+      "population": 70000,
+      "predicted_calls_per_day": 13.13,
+      "base_daily_lambda": 12.558,
+      "current_avg_response_time_min": 14.44,
+      "current_p_over_8_min": 1.0,
+      "risk_multiplier": 0.78,
+      "traffic_factor": 1.236
+    },
+    {
+      "zone_id": "Z018",
+      "zone_name": "Livermore",
+      "center": [
+        37.6819,
+        -121.768
+      ],
+      "population": 87000,
+      "predicted_calls_per_day": 16.07,
+      "base_daily_lambda": 16.008,
+      "current_avg_response_time_min": 3.05,
+      "current_p_over_8_min": 0.0,
+      "risk_multiplier": 0.8,
+      "traffic_factor": 1.282
+    },
+    {
+      "zone_id": "Z019",
+      "zone_name": "Antioch",
+      "center": [
+        38.0049,
+        -121.8058
+      ],
+      "population": 115000,
+      "predicted_calls_per_day": 26.83,
+      "base_daily_lambda": 27.773,
+      "current_avg_response_time_min": 28.81,
+      "current_p_over_8_min": 1.0,
+      "risk_multiplier": 1.05,
+      "traffic_factor": 1.005
+    }
+  ],
+  "ambulance_bases": [
+    {
+      "base_id": "B000",
+      "base_name": "San Francisco EMS Base",
+      "location": [
+        37.773139,
+        -122.422073
+      ],
+      "current_ambulances": 4
+    },
+    {
+      "base_id": "B001",
+      "base_name": "Oakland EMS Base",
+      "location": [
+        37.803113,
+        -122.260929
+      ],
+      "current_ambulances": 3
+    },
+    {
+      "base_id": "B002",
+      "base_name": "Berkeley EMS Base",
+      "location": [
+        37.870285,
+        -122.291058
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B003",
+      "base_name": "Hayward EMS Base",
+      "location": [
+        37.672796,
+        -122.084861
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B004",
+      "base_name": "Fremont EMS Base",
+      "location": [
+        37.545852,
+        -121.986816
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B005",
+      "base_name": "San Jose EMS Base",
+      "location": [
+        37.34062,
+        -121.871051
+      ],
+      "current_ambulances": 5
+    },
+    {
+      "base_id": "B006",
+      "base_name": "Palo Alto EMS Base",
+      "location": [
+        37.449547,
+        -122.141379
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B007",
+      "base_name": "San Mateo EMS Base",
+      "location": [
+        37.555446,
+        -122.338596
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B008",
+      "base_name": "San Rafael EMS Base",
+      "location": [
+        37.975965,
+        -122.514456
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B009",
+      "base_name": "Vallejo EMS Base",
+      "location": [
+        38.104611,
+        -122.258259
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B010",
+      "base_name": "Concord EMS Base",
+      "location": [
+        37.982993,
+        -122.048413
+      ],
+      "current_ambulances": 1
+    },
+    {
+      "base_id": "B011",
+      "base_name": "Livermore EMS Base",
+      "location": [
+        37.678216,
+        -121.760691
+      ],
+      "current_ambulances": 1
+    }
+  ],
+  "heatmap_points": [
+    [
+      37.7749,
+      -122.4194,
+      176.548
+    ],
+    [
+      37.8044,
+      -122.2712,
+      111.32
+    ],
+    [
+      37.8715,
+      -122.273,
+      25.875
+    ],
+    [
+      37.9358,
+      -122.3477,
+      30.682
+    ],
+    [
+      37.6688,
+      -122.0808,
+      39.365
+    ],
+    [
+      37.5485,
+      -121.9886,
+      44.965
+    ],
+    [
+      37.3382,
+      -121.8863,
+      211.945
+    ],
+    [
+      37.3541,
+      -121.9552,
+      23.92
+    ],
+    [
+      37.3688,
+      -122.0363,
+      27.807
+    ],
+    [
+      37.4419,
+      -122.143,
+      10.948
+    ],
+    [
+      37.3861,
+      -122.0839,
+      14.145
+    ],
+    [
+      37.4852,
+      -122.2364,
+      16.22
+    ],
+    [
+      37.563,
+      -122.3255,
+      20.044
+    ],
+    [
+      37.6879,
+      -122.4702,
+      23.69
+    ],
+    [
+      37.9735,
+      -122.5311,
+      11.926
+    ],
+    [
+      38.1041,
+      -122.2566,
+      31.298
+    ],
+    [
+      37.978,
+      -122.0311,
+      26.45
+    ],
+    [
+      37.9101,
+      -122.0652,
+      12.558
+    ],
+    [
+      37.6819,
+      -121.768,
+      16.008
+    ],
+    [
+      38.0049,
+      -121.8058,
+      27.773
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {"id":"CUR-01","label":"Medic 01","allocation":"current","zone_id":"SF-MIS","position":[37.760,-122.421],"route":[[37.760,-122.421],[37.769,-122.412],[37.783,-122.405]]},
+  {"id":"CUR-02","label":"Medic 02","allocation":"current","zone_id":"SF-RIC","position":[37.783,-122.480],"route":[[37.783,-122.480],[37.781,-122.454],[37.775,-122.432]]},
+  {"id":"CUR-03","label":"Medic 03","allocation":"current","zone_id":"OAK-DTW","position":[37.800,-122.266],"route":[[37.800,-122.266],[37.790,-122.247],[37.770,-122.217]]},
+  {"id":"CUR-04","label":"Medic 04","allocation":"current","zone_id":"BER-CEN","position":[37.870,-122.263],"route":[[37.870,-122.263],[37.846,-122.266],[37.812,-122.265]]},
+  {"id":"CUR-05","label":"Medic 05","allocation":"current","zone_id":"SM-DTW","position":[37.565,-122.325],"route":[[37.565,-122.325],[37.540,-122.305],[37.498,-122.248]]},
+  {"id":"CUR-06","label":"Medic 06","allocation":"current","zone_id":"PA-CEN","position":[37.445,-122.145],"route":[[37.445,-122.145],[37.470,-122.175],[37.488,-122.235]]},
+  {"id":"CUR-07","label":"Medic 07","allocation":"current","zone_id":"SC-CEN","position":[37.355,-121.960],"route":[[37.355,-121.960],[37.343,-121.928],[37.336,-121.892]]},
+  {"id":"CUR-08","label":"Medic 08","allocation":"current","zone_id":"SJC-DTW","position":[37.335,-121.890],"route":[[37.335,-121.890],[37.350,-121.910],[37.370,-121.930]]},
+  {"id":"OPT-01","label":"Unit A","allocation":"optimized","zone_id":"SF-MIS","position":[37.760,-122.420],"route":[]},
+  {"id":"OPT-02","label":"Unit B","allocation":"optimized","zone_id":"SF-BAY","position":[37.732,-122.384],"route":[]},
+  {"id":"OPT-03","label":"Unit C","allocation":"optimized","zone_id":"OAK-DTW","position":[37.801,-122.265],"route":[]},
+  {"id":"OPT-04","label":"Unit D","allocation":"optimized","zone_id":"OAK-FRU","position":[37.770,-122.214],"route":[]},
+  {"id":"OPT-05","label":"Unit E","allocation":"optimized","zone_id":"HAY-CEN","position":[37.664,-122.094],"route":[]},
+  {"id":"OPT-06","label":"Unit F","allocation":"optimized","zone_id":"RWC-DTW","position":[37.485,-122.236],"route":[]},
+  {"id":"OPT-07","label":"Unit G","allocation":"optimized","zone_id":"FRE-CEN","position":[37.550,-121.980],"route":[]},
+  {"id":"OPT-08","label":"Unit H","allocation":"optimized","zone_id":"SJC-DTW","position":[37.335,-121.890],"route":[]}
+]

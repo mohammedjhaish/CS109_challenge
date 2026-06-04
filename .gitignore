@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+dashboard/node_modules/
+dashboard/dist/
+dashboard/*.tsbuildinfo
+
+# Keep only the project README in Git.
+*.md
+!README.md
+
+# Generated reports and papers.
+*.pdf
+baseline_results.json
+monte_carlo_results.json
+monte_carlo_runs.csv
+optimization_method_comparison.csv
+optimization_results.json
+optimized_allocation.csv
+greedy_optimization_history.csv
+underserved_zones.csv
+outputs/
+outputs_ml/
+results/
+
+# Large/raw public datasets can be regenerated or downloaded by the pipeline.
+dashboard/real_ems_data/
+real_ems_data/raw/
+real_ems_data/processed/sf_ems_standardized.csv
+real_bay_area_processed/standardized_calls.csv
+dashboard/public/data/bay_area_calls.json
+dashboard/public/data/sf_calls.json
+public/data/sf_calls.json

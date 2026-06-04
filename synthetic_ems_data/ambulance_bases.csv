@@ -1,0 +1,13 @@
+base_id,base_name,lat,lon,current_ambulances,candidate_base
+B000,San Francisco EMS Base,37.773139,-122.422073,4,True
+B001,Oakland EMS Base,37.803113,-122.260929,3,True
+B002,Berkeley EMS Base,37.870285,-122.291058,1,True
+B003,Hayward EMS Base,37.672796,-122.084861,1,True
+B004,Fremont EMS Base,37.545852,-121.986816,1,True
+B005,San Jose EMS Base,37.34062,-121.871051,5,True
+B006,Palo Alto EMS Base,37.449547,-122.141379,1,True
+B007,San Mateo EMS Base,37.555446,-122.338596,1,True
+B008,San Rafael EMS Base,37.975965,-122.514456,1,True
+B009,Vallejo EMS Base,38.104611,-122.258259,1,True
+B010,Concord EMS Base,37.982993,-122.048413,1,True
+B011,Livermore EMS Base,37.678216,-121.760691,1,True

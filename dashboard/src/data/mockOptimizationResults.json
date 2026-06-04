@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-05-31T12:00:00-07:00",
+  "model": {
+    "name": "Poisson regression + Monte Carlo dispatch",
+    "forecastWindow": "Next 24 hours",
+    "mae": 0.103,
+    "rmse": 0.237
+  },
+  "systemMetrics": {
+    "current": {
+      "averageResponse": 8.43,
+      "medianResponse": 7.81,
+      "p90Response": 13.62,
+      "overEightProbability": 0.42
+    },
+    "optimized": {
+      "averageResponse": 5.78,
+      "medianResponse": 5.31,
+      "p90Response": 8.72,
+      "overEightProbability": 0.14
+    }
+  },
+  "responseHistogram": [
+    {"range":"0–2","current":5,"optimized":13},
+    {"range":"2–4","current":14,"optimized":25},
+    {"range":"4–6","current":22,"optimized":31},
+    {"range":"6–8","current":17,"optimized":17},
+    {"range":"8–10","current":16,"optimized":9},
+    {"range":"10–12","current":11,"optimized":4},
+    {"range":"12+","current":15,"optimized":1}
+  ],
+  "improvementCurve": [
+    {"ambulances":1,"averageResponse":18.4},
+    {"ambulances":2,"averageResponse":13.2},
+    {"ambulances":3,"averageResponse":10.4},
+    {"ambulances":4,"averageResponse":8.9},
+    {"ambulances":5,"averageResponse":7.7},
+    {"ambulances":6,"averageResponse":6.9},
+    {"ambulances":7,"averageResponse":6.2},
+    {"ambulances":8,"averageResponse":5.78}
+  ]
+}

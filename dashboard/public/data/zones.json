@@ -1,0 +1,3630 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "warning": "Demand zones are derived from real public EMS/fire incident records from San Francisco and San Jose. Baseline station addresses come from official city fire-department directories, but ambulance counts, staffing, station capacities, and costs are modeled planning estimates rather than verified operational data. Ambulance placement, travel times, and response outcomes are simulated planning estimates only. Other Bay Area cities do not yet have real incident demand coverage in this dashboard. Not for real emergency operations.",
+    "zone_count": 51
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0000",
+        "name": "San Francisco: Bayview Hunters Point",
+        "polygon_coordinates": [
+          [
+            -122.39405480516767,
+            37.73005453554138
+          ],
+          [
+            -122.38590761546489,
+            37.73005453554138
+          ],
+          [
+            -122.38590761546489,
+            37.73649788909972
+          ],
+          [
+            -122.39405480516767,
+            37.73649788909972
+          ],
+          [
+            -122.39405480516767,
+            37.73005453554138
+          ]
+        ],
+        "centroid": [
+          37.73327621232055,
+          -122.38998121031628
+        ],
+        "population": 474073,
+        "predicted_calls_per_day": 26.074,
+        "response_time_before": 1.738,
+        "response_time_after": 0.963,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Francisco: Bayview Hunters Point receives more nearby ambulance capacity because the model forecasts 26.1 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.8 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N008",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.39405480516767,
+              37.73005453554138
+            ],
+            [
+              -122.38590761546489,
+              37.73005453554138
+            ],
+            [
+              -122.38590761546489,
+              37.73649788909972
+            ],
+            [
+              -122.39405480516767,
+              37.73649788909972
+            ],
+            [
+              -122.39405480516767,
+              37.73005453554138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0001",
+        "name": "San Francisco: Bernal Heights",
+        "polygon_coordinates": [
+          [
+            -122.42136046426366,
+            37.73742830663791
+          ],
+          [
+            -122.41231384308723,
+            37.73742830663791
+          ],
+          [
+            -122.41231384308723,
+            37.744582245066766
+          ],
+          [
+            -122.42136046426366,
+            37.744582245066766
+          ],
+          [
+            -122.42136046426366,
+            37.73742830663791
+          ]
+        ],
+        "centroid": [
+          37.74100527585234,
+          -122.41683715367544
+        ],
+        "population": 175164,
+        "predicted_calls_per_day": 9.634,
+        "response_time_before": 1.704,
+        "response_time_after": 1.233,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Bernal Heights receives more nearby ambulance capacity because the model forecasts 9.6 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.5 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N023",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42136046426366,
+              37.73742830663791
+            ],
+            [
+              -122.41231384308723,
+              37.73742830663791
+            ],
+            [
+              -122.41231384308723,
+              37.744582245066766
+            ],
+            [
+              -122.42136046426366,
+              37.744582245066766
+            ],
+            [
+              -122.42136046426366,
+              37.73742830663791
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0002",
+        "name": "San Francisco: Castro/Upper Market",
+        "polygon_coordinates": [
+          [
+            -122.43712530178811,
+            37.76046698583761
+          ],
+          [
+            -122.4284739683444,
+            37.76046698583761
+          ],
+          [
+            -122.4284739683444,
+            37.76730622109409
+          ],
+          [
+            -122.43712530178811,
+            37.76730622109409
+          ],
+          [
+            -122.43712530178811,
+            37.76046698583761
+          ]
+        ],
+        "centroid": [
+          37.76388660346585,
+          -122.43279963506626
+        ],
+        "population": 262291,
+        "predicted_calls_per_day": 14.426,
+        "response_time_before": 1.42,
+        "response_time_after": 0.841,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: Castro/Upper Market receives more nearby ambulance capacity because the model forecasts 14.4 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.6 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N014",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43712530178811,
+              37.76046698583761
+            ],
+            [
+              -122.4284739683444,
+              37.76046698583761
+            ],
+            [
+              -122.4284739683444,
+              37.76730622109409
+            ],
+            [
+              -122.43712530178811,
+              37.76730622109409
+            ],
+            [
+              -122.43712530178811,
+              37.76046698583761
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0003",
+        "name": "San Francisco: Chinatown",
+        "polygon_coordinates": [
+          [
+            -122.41181878533628,
+            37.79278255919536
+          ],
+          [
+            -122.4029053813724,
+            37.79278255919536
+          ],
+          [
+            -122.4029053813724,
+            37.799825882388475
+          ],
+          [
+            -122.41181878533628,
+            37.799825882388475
+          ],
+          [
+            -122.41181878533628,
+            37.79278255919536
+          ]
+        ],
+        "centroid": [
+          37.79630422079192,
+          -122.40736208335434
+        ],
+        "population": 201200,
+        "predicted_calls_per_day": 11.066,
+        "response_time_before": 1.125,
+        "response_time_after": 0.825,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: Chinatown receives more nearby ambulance capacity because the model forecasts 11.1 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.3 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N019",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41181878533628,
+              37.79278255919536
+            ],
+            [
+              -122.4029053813724,
+              37.79278255919536
+            ],
+            [
+              -122.4029053813724,
+              37.799825882388475
+            ],
+            [
+              -122.41181878533628,
+              37.799825882388475
+            ],
+            [
+              -122.41181878533628,
+              37.79278255919536
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0004",
+        "name": "San Francisco: Excelsior",
+        "polygon_coordinates": [
+          [
+            -122.43765211451564,
+            37.71639528171925
+          ],
+          [
+            -122.42863234224107,
+            37.71639528171925
+          ],
+          [
+            -122.42863234224107,
+            37.72353001557804
+          ],
+          [
+            -122.43765211451564,
+            37.72353001557804
+          ],
+          [
+            -122.43765211451564,
+            37.71639528171925
+          ]
+        ],
+        "centroid": [
+          37.71996264864865,
+          -122.43314222837836
+        ],
+        "population": 179400,
+        "predicted_calls_per_day": 9.867,
+        "response_time_before": 1.492,
+        "response_time_after": 1.128,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Excelsior receives more nearby ambulance capacity because the model forecasts 9.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.4 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N021",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43765211451564,
+              37.71639528171925
+            ],
+            [
+              -122.42863234224107,
+              37.71639528171925
+            ],
+            [
+              -122.42863234224107,
+              37.72353001557804
+            ],
+            [
+              -122.43765211451564,
+              37.72353001557804
+            ],
+            [
+              -122.43765211451564,
+              37.71639528171925
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0005",
+        "name": "San Francisco: Financial District/South Beach",
+        "polygon_coordinates": [
+          [
+            -122.40392764055548,
+            37.786068201052515
+          ],
+          [
+            -122.39600983987728,
+            37.786068201052515
+          ],
+          [
+            -122.39600983987728,
+            37.79232540585048
+          ],
+          [
+            -122.40392764055548,
+            37.79232540585048
+          ],
+          [
+            -122.40392764055548,
+            37.786068201052515
+          ]
+        ],
+        "centroid": [
+          37.789196803451496,
+          -122.39996874021638
+        ],
+        "population": 674273,
+        "predicted_calls_per_day": 37.085,
+        "response_time_before": 1.418,
+        "response_time_after": 0.902,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Francisco: Financial District/South Beach receives more nearby ambulance capacity because the model forecasts 37.1 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.5 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N004",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.40392764055548,
+              37.786068201052515
+            ],
+            [
+              -122.39600983987728,
+              37.786068201052515
+            ],
+            [
+              -122.39600983987728,
+              37.79232540585048
+            ],
+            [
+              -122.40392764055548,
+              37.79232540585048
+            ],
+            [
+              -122.40392764055548,
+              37.786068201052515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0006",
+        "name": "San Francisco: Glen Park",
+        "polygon_coordinates": [
+          [
+            -122.43763553274852,
+            37.734282369638805
+          ],
+          [
+            -122.42761878683913,
+            37.734282369638805
+          ],
+          [
+            -122.42761878683913,
+            37.74220376438181
+          ],
+          [
+            -122.43763553274852,
+            37.74220376438181
+          ],
+          [
+            -122.43763553274852,
+            37.734282369638805
+          ]
+        ],
+        "centroid": [
+          37.73824306701031,
+          -122.43262715979382
+        ],
+        "population": 65327,
+        "predicted_calls_per_day": 3.593,
+        "response_time_before": 1.2,
+        "response_time_after": 1.03,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Glen Park receives more nearby ambulance capacity because the model forecasts 3.6 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.2 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N043",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43763553274852,
+              37.734282369638805
+            ],
+            [
+              -122.42761878683913,
+              37.734282369638805
+            ],
+            [
+              -122.42761878683913,
+              37.74220376438181
+            ],
+            [
+              -122.43763553274852,
+              37.74220376438181
+            ],
+            [
+              -122.43763553274852,
+              37.734282369638805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0007",
+        "name": "San Francisco: Golden Gate Park",
+        "polygon_coordinates": [
+          [
+            -122.47382400211158,
+            37.76608573735096
+          ],
+          [
+            -122.4643075363481,
+            37.76608573735096
+          ],
+          [
+            -122.4643075363481,
+            37.77360828900599
+          ],
+          [
+            -122.47382400211158,
+            37.77360828900599
+          ],
+          [
+            -122.47382400211158,
+            37.76608573735096
+          ]
+        ],
+        "centroid": [
+          37.76984701317848,
+          -122.46906576922984
+        ],
+        "population": 110982,
+        "predicted_calls_per_day": 6.104,
+        "response_time_before": 1.629,
+        "response_time_after": 1.01,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Golden Gate Park receives more nearby ambulance capacity because the model forecasts 6.1 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.6 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N036",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47382400211158,
+              37.76608573735096
+            ],
+            [
+              -122.4643075363481,
+              37.76608573735096
+            ],
+            [
+              -122.4643075363481,
+              37.77360828900599
+            ],
+            [
+              -122.47382400211158,
+              37.77360828900599
+            ],
+            [
+              -122.47382400211158,
+              37.76608573735096
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0008",
+        "name": "San Francisco: Haight Ashbury",
+        "polygon_coordinates": [
+          [
+            -122.44865325729089,
+            37.7658786872636
+          ],
+          [
+            -122.43947774796308,
+            37.7658786872636
+          ],
+          [
+            -122.43947774796308,
+            37.7731317540674
+          ],
+          [
+            -122.44865325729089,
+            37.7731317540674
+          ],
+          [
+            -122.44865325729089,
+            37.7658786872636
+          ]
+        ],
+        "centroid": [
+          37.7695052206655,
+          -122.44406550262698
+        ],
+        "population": 154945,
+        "predicted_calls_per_day": 8.522,
+        "response_time_before": 1.555,
+        "response_time_after": 1.015,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Haight Ashbury receives more nearby ambulance capacity because the model forecasts 8.5 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.5 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N027",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.44865325729089,
+              37.7658786872636
+            ],
+            [
+              -122.43947774796308,
+              37.7658786872636
+            ],
+            [
+              -122.43947774796308,
+              37.7731317540674
+            ],
+            [
+              -122.44865325729089,
+              37.7731317540674
+            ],
+            [
+              -122.44865325729089,
+              37.7658786872636
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0009",
+        "name": "San Francisco: Hayes Valley",
+        "polygon_coordinates": [
+          [
+            -122.43184584974121,
+            37.77148809909918
+          ],
+          [
+            -122.42300748943968,
+            37.77148809909918
+          ],
+          [
+            -122.42300748943968,
+            37.77847413856477
+          ],
+          [
+            -122.43184584974121,
+            37.77847413856477
+          ],
+          [
+            -122.43184584974121,
+            37.77148809909918
+          ]
+        ],
+        "centroid": [
+          37.774981118831974,
+          -122.42742666959045
+        ],
+        "population": 216418,
+        "predicted_calls_per_day": 11.903,
+        "response_time_before": 1.425,
+        "response_time_after": 0.932,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: Hayes Valley receives more nearby ambulance capacity because the model forecasts 11.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.5 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N018",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43184584974121,
+              37.77148809909918
+            ],
+            [
+              -122.42300748943968,
+              37.77148809909918
+            ],
+            [
+              -122.42300748943968,
+              37.77847413856477
+            ],
+            [
+              -122.43184584974121,
+              37.77847413856477
+            ],
+            [
+              -122.43184584974121,
+              37.77148809909918
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0010",
+        "name": "San Francisco: Inner Richmond",
+        "polygon_coordinates": [
+          [
+            -122.47004498625526,
+            37.776880479274425
+          ],
+          [
+            -122.46071052279905,
+            37.776880479274425
+          ],
+          [
+            -122.46071052279905,
+            37.78425809215415
+          ],
+          [
+            -122.47004498625526,
+            37.78425809215415
+          ],
+          [
+            -122.47004498625526,
+            37.776880479274425
+          ]
+        ],
+        "centroid": [
+          37.780569285714286,
+          -122.46537775452715
+        ],
+        "population": 132891,
+        "predicted_calls_per_day": 7.309,
+        "response_time_before": 1.564,
+        "response_time_after": 0.926,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Inner Richmond receives more nearby ambulance capacity because the model forecasts 7.3 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.6 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N032",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47004498625526,
+              37.776880479274425
+            ],
+            [
+              -122.46071052279905,
+              37.776880479274425
+            ],
+            [
+              -122.46071052279905,
+              37.78425809215415
+            ],
+            [
+              -122.47004498625526,
+              37.78425809215415
+            ],
+            [
+              -122.47004498625526,
+              37.776880479274425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0011",
+        "name": "San Francisco: Inner Sunset",
+        "polygon_coordinates": [
+          [
+            -122.46920836846257,
+            37.75709455283637
+          ],
+          [
+            -122.46008461779175,
+            37.75709455283637
+          ],
+          [
+            -122.46008461779175,
+            37.76430756400213
+          ],
+          [
+            -122.46920836846257,
+            37.76430756400213
+          ],
+          [
+            -122.46920836846257,
+            37.75709455283637
+          ]
+        ],
+        "centroid": [
+          37.76070105841925,
+          -122.46464649312716
+        ],
+        "population": 162800,
+        "predicted_calls_per_day": 8.954,
+        "response_time_before": 1.888,
+        "response_time_after": 0.932,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Inner Sunset receives more nearby ambulance capacity because the model forecasts 9.0 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.0 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N025",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.46920836846257,
+              37.75709455283637
+            ],
+            [
+              -122.46008461779175,
+              37.75709455283637
+            ],
+            [
+              -122.46008461779175,
+              37.76430756400213
+            ],
+            [
+              -122.46920836846257,
+              37.76430756400213
+            ],
+            [
+              -122.46920836846257,
+              37.75709455283637
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0012",
+        "name": "San Francisco: Japantown",
+        "polygon_coordinates": [
+          [
+            -122.43761111198137,
+            37.78157406798706
+          ],
+          [
+            -122.4280608300476,
+            37.78157406798706
+          ],
+          [
+            -122.4280608300476,
+            37.789121767761735
+          ],
+          [
+            -122.43761111198137,
+            37.789121767761735
+          ],
+          [
+            -122.43761111198137,
+            37.78157406798706
+          ]
+        ],
+        "centroid": [
+          37.7853479178744,
+          -122.43283597101448
+        ],
+        "population": 107527,
+        "predicted_calls_per_day": 5.914,
+        "response_time_before": 1.334,
+        "response_time_after": 0.847,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Japantown receives more nearby ambulance capacity because the model forecasts 5.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.5 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N037",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43761111198137,
+              37.78157406798706
+            ],
+            [
+              -122.4280608300476,
+              37.78157406798706
+            ],
+            [
+              -122.4280608300476,
+              37.789121767761735
+            ],
+            [
+              -122.43761111198137,
+              37.789121767761735
+            ],
+            [
+              -122.43761111198137,
+              37.78157406798706
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0013",
+        "name": "San Francisco: Lakeshore",
+        "polygon_coordinates": [
+          [
+            -122.48454670845042,
+            37.716777432442846
+          ],
+          [
+            -122.47542494938726,
+            37.716777432442846
+          ],
+          [
+            -122.47542494938726,
+            37.72399279776494
+          ],
+          [
+            -122.48454670845042,
+            37.72399279776494
+          ],
+          [
+            -122.48454670845042,
+            37.716777432442846
+          ]
+        ],
+        "centroid": [
+          37.720385115103895,
+          -122.47998582891884
+        ],
+        "population": 162327,
+        "predicted_calls_per_day": 8.928,
+        "response_time_before": 2.096,
+        "response_time_after": 0.935,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Lakeshore receives more nearby ambulance capacity because the model forecasts 8.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.2 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N026",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.48454670845042,
+              37.716777432442846
+            ],
+            [
+              -122.47542494938726,
+              37.716777432442846
+            ],
+            [
+              -122.47542494938726,
+              37.72399279776494
+            ],
+            [
+              -122.48454670845042,
+              37.72399279776494
+            ],
+            [
+              -122.48454670845042,
+              37.716777432442846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0014",
+        "name": "San Francisco: Lincoln Park",
+        "polygon_coordinates": [
+          [
+            -122.50222232061759,
+            37.77845838102595
+          ],
+          [
+            -122.49174803892785,
+            37.77845838102595
+          ],
+          [
+            -122.49174803892785,
+            37.78673663670133
+          ],
+          [
+            -122.50222232061759,
+            37.78673663670133
+          ],
+          [
+            -122.50222232061759,
+            37.77845838102595
+          ]
+        ],
+        "centroid": [
+          37.78259750886364,
+          -122.49698517977272
+        ],
+        "population": 36364,
+        "predicted_calls_per_day": 2.0,
+        "response_time_before": 1.731,
+        "response_time_after": 0.952,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 46,
+        "explanation": "San Francisco: Lincoln Park receives more nearby ambulance capacity because the model forecasts 2.0 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.8 minutes while prioritizing an equity-risk score of 46/100.",
+        "nearest_base_id": "N046",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.50222232061759,
+              37.77845838102595
+            ],
+            [
+              -122.49174803892785,
+              37.77845838102595
+            ],
+            [
+              -122.49174803892785,
+              37.78673663670133
+            ],
+            [
+              -122.50222232061759,
+              37.78673663670133
+            ],
+            [
+              -122.50222232061759,
+              37.77845838102595
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0015",
+        "name": "San Francisco: Lone Mountain/USF",
+        "polygon_coordinates": [
+          [
+            -122.4538513475604,
+            37.77420967901357
+          ],
+          [
+            -122.44459687262304,
+            37.77420967901357
+          ],
+          [
+            -122.44459687262304,
+            37.78152433933504
+          ],
+          [
+            -122.4538513475604,
+            37.78152433933504
+          ],
+          [
+            -122.4538513475604,
+            37.77420967901357
+          ]
+        ],
+        "centroid": [
+          37.77786700917431,
+          -122.44922411009172
+        ],
+        "population": 143618,
+        "predicted_calls_per_day": 7.899,
+        "response_time_before": 1.762,
+        "response_time_after": 0.915,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Lone Mountain/USF receives more nearby ambulance capacity because the model forecasts 7.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.8 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N030",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.4538513475604,
+              37.77420967901357
+            ],
+            [
+              -122.44459687262304,
+              37.77420967901357
+            ],
+            [
+              -122.44459687262304,
+              37.78152433933504
+            ],
+            [
+              -122.4538513475604,
+              37.78152433933504
+            ],
+            [
+              -122.4538513475604,
+              37.77420967901357
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0016",
+        "name": "San Francisco: Marina",
+        "polygon_coordinates": [
+          [
+            -122.44087613768586,
+            37.79707080582938
+          ],
+          [
+            -122.43193316319015,
+            37.79707080582938
+          ],
+          [
+            -122.43193316319015,
+            37.80413708417579
+          ],
+          [
+            -122.44087613768586,
+            37.80413708417579
+          ],
+          [
+            -122.44087613768586,
+            37.79707080582938
+          ]
+        ],
+        "centroid": [
+          37.800603945002585,
+          -122.436404650438
+        ],
+        "population": 195455,
+        "predicted_calls_per_day": 10.75,
+        "response_time_before": 1.145,
+        "response_time_after": 0.917,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: Marina receives more nearby ambulance capacity because the model forecasts 10.8 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.2 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N020",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.44087613768586,
+              37.79707080582938
+            ],
+            [
+              -122.43193316319015,
+              37.79707080582938
+            ],
+            [
+              -122.43193316319015,
+              37.80413708417579
+            ],
+            [
+              -122.44087613768586,
+              37.80413708417579
+            ],
+            [
+              -122.44087613768586,
+              37.79707080582938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0017",
+        "name": "San Francisco: McLaren Park",
+        "polygon_coordinates": [
+          [
+            -122.41882296840191,
+            37.71695891509399
+          ],
+          [
+            -122.40860060302666,
+            37.71695891509399
+          ],
+          [
+            -122.40860060302666,
+            37.72504479919173
+          ],
+          [
+            -122.41882296840191,
+            37.72504479919173
+          ],
+          [
+            -122.41882296840191,
+            37.71695891509399
+          ]
+        ],
+        "centroid": [
+          37.72100185714286,
+          -122.41371178571428
+        ],
+        "population": 50909,
+        "predicted_calls_per_day": 2.8,
+        "response_time_before": 2.431,
+        "response_time_after": 0.874,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 46,
+        "explanation": "San Francisco: McLaren Park receives more nearby ambulance capacity because the model forecasts 2.8 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.6 minutes while prioritizing an equity-risk score of 46/100.",
+        "nearest_base_id": "N044",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41882296840191,
+              37.71695891509399
+            ],
+            [
+              -122.40860060302666,
+              37.71695891509399
+            ],
+            [
+              -122.40860060302666,
+              37.72504479919173
+            ],
+            [
+              -122.41882296840191,
+              37.72504479919173
+            ],
+            [
+              -122.41882296840191,
+              37.71695891509399
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0018",
+        "name": "San Francisco: Mission",
+        "polygon_coordinates": [
+          [
+            -122.42095327646027,
+            37.75807591587153
+          ],
+          [
+            -122.41304407000493,
+            37.75807591587153
+          ],
+          [
+            -122.41304407000493,
+            37.76432869610903
+          ],
+          [
+            -122.42095327646027,
+            37.76432869610903
+          ],
+          [
+            -122.42095327646027,
+            37.75807591587153
+          ]
+        ],
+        "centroid": [
+          37.76120230599028,
+          -122.4169986732326
+        ],
+        "population": 680618,
+        "predicted_calls_per_day": 37.434,
+        "response_time_before": 1.175,
+        "response_time_after": 0.901,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Francisco: Mission receives more nearby ambulance capacity because the model forecasts 37.4 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.3 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N002",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42095327646027,
+              37.75807591587153
+            ],
+            [
+              -122.41304407000493,
+              37.75807591587153
+            ],
+            [
+              -122.41304407000493,
+              37.76432869610903
+            ],
+            [
+              -122.42095327646027,
+              37.76432869610903
+            ],
+            [
+              -122.42095327646027,
+              37.75807591587153
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0019",
+        "name": "San Francisco: Mission Bay",
+        "polygon_coordinates": [
+          [
+            -122.39857770994266,
+            37.76919446464694
+          ],
+          [
+            -122.38927066700211,
+            37.76919446464694
+          ],
+          [
+            -122.38927066700211,
+            37.77655117122735
+          ],
+          [
+            -122.39857770994266,
+            37.77655117122735
+          ],
+          [
+            -122.39857770994266,
+            37.76919446464694
+          ]
+        ],
+        "centroid": [
+          37.77287281793714,
+          -122.39392418847238
+        ],
+        "population": 136364,
+        "predicted_calls_per_day": 7.5,
+        "response_time_before": 1.364,
+        "response_time_after": 0.922,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Mission Bay receives more nearby ambulance capacity because the model forecasts 7.5 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.4 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N031",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.39857770994266,
+              37.76919446464694
+            ],
+            [
+              -122.38927066700211,
+              37.76919446464694
+            ],
+            [
+              -122.38927066700211,
+              37.77655117122735
+            ],
+            [
+              -122.39857770994266,
+              37.77655117122735
+            ],
+            [
+              -122.39857770994266,
+              37.76919446464694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0020",
+        "name": "San Francisco: Nob Hill",
+        "polygon_coordinates": [
+          [
+            -122.42003269072268,
+            37.78681152310763
+          ],
+          [
+            -122.41148384751685,
+            37.78681152310763
+          ],
+          [
+            -122.41148384751685,
+            37.79356733148555
+          ],
+          [
+            -122.42003269072268,
+            37.79356733148555
+          ],
+          [
+            -122.42003269072268,
+            37.78681152310763
+          ]
+        ],
+        "centroid": [
+          37.79018942729659,
+          -122.41575826911976
+        ],
+        "population": 293945,
+        "predicted_calls_per_day": 16.167,
+        "response_time_before": 1.26,
+        "response_time_after": 0.95,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: Nob Hill receives more nearby ambulance capacity because the model forecasts 16.2 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.3 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N012",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42003269072268,
+              37.78681152310763
+            ],
+            [
+              -122.41148384751685,
+              37.78681152310763
+            ],
+            [
+              -122.41148384751685,
+              37.79356733148555
+            ],
+            [
+              -122.42003269072268,
+              37.79356733148555
+            ],
+            [
+              -122.42003269072268,
+              37.78681152310763
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0021",
+        "name": "San Francisco: Noe Valley",
+        "polygon_coordinates": [
+          [
+            -122.43767194934753,
+            37.7461101761928
+          ],
+          [
+            -122.42825657317499,
+            37.7461101761928
+          ],
+          [
+            -122.42825657317499,
+            37.75355483281621
+          ],
+          [
+            -122.43767194934753,
+            37.75355483281621
+          ],
+          [
+            -122.43767194934753,
+            37.7461101761928
+          ]
+        ],
+        "centroid": [
+          37.749832504504504,
+          -122.43296426126126
+        ],
+        "population": 122309,
+        "predicted_calls_per_day": 6.727,
+        "response_time_before": 1.545,
+        "response_time_after": 0.9,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Noe Valley receives more nearby ambulance capacity because the model forecasts 6.7 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.6 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N034",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43767194934753,
+              37.7461101761928
+            ],
+            [
+              -122.42825657317499,
+              37.7461101761928
+            ],
+            [
+              -122.42825657317499,
+              37.75355483281621
+            ],
+            [
+              -122.43767194934753,
+              37.75355483281621
+            ],
+            [
+              -122.43767194934753,
+              37.7461101761928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0022",
+        "name": "San Francisco: North Beach",
+        "polygon_coordinates": [
+          [
+            -122.41450777712947,
+            37.800951431629095
+          ],
+          [
+            -122.4057247899035,
+            37.800951431629095
+          ],
+          [
+            -122.4057247899035,
+            37.80789093760168
+          ],
+          [
+            -122.41450777712947,
+            37.80789093760168
+          ],
+          [
+            -122.41450777712947,
+            37.800951431629095
+          ]
+        ],
+        "centroid": [
+          37.804421184615386,
+          -122.41011628351649
+        ],
+        "population": 229800,
+        "predicted_calls_per_day": 12.639,
+        "response_time_before": 1.242,
+        "response_time_after": 0.916,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: North Beach receives more nearby ambulance capacity because the model forecasts 12.6 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.3 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N016",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41450777712947,
+              37.800951431629095
+            ],
+            [
+              -122.4057247899035,
+              37.800951431629095
+            ],
+            [
+              -122.4057247899035,
+              37.80789093760168
+            ],
+            [
+              -122.41450777712947,
+              37.80789093760168
+            ],
+            [
+              -122.41450777712947,
+              37.800951431629095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0023",
+        "name": "San Francisco: Oceanview/Merced/Ingleside",
+        "polygon_coordinates": [
+          [
+            -122.4654210587169,
+            37.714262240189946
+          ],
+          [
+            -122.45619274573646,
+            37.714262240189946
+          ],
+          [
+            -122.45619274573646,
+            37.721562133967275
+          ],
+          [
+            -122.4654210587169,
+            37.721562133967275
+          ],
+          [
+            -122.4654210587169,
+            37.714262240189946
+          ]
+        ],
+        "centroid": [
+          37.71791218707861,
+          -122.46080690222668
+        ],
+        "population": 146255,
+        "predicted_calls_per_day": 8.044,
+        "response_time_before": 1.819,
+        "response_time_after": 1.094,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Oceanview/Merced/Ingleside receives more nearby ambulance capacity because the model forecasts 8.0 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.7 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N029",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.4654210587169,
+              37.714262240189946
+            ],
+            [
+              -122.45619274573646,
+              37.714262240189946
+            ],
+            [
+              -122.45619274573646,
+              37.721562133967275
+            ],
+            [
+              -122.4654210587169,
+              37.721562133967275
+            ],
+            [
+              -122.4654210587169,
+              37.714262240189946
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0024",
+        "name": "San Francisco: Outer Mission",
+        "polygon_coordinates": [
+          [
+            -122.44808089342848,
+            37.71576902808972
+          ],
+          [
+            -122.43885569873208,
+            37.71576902808972
+          ],
+          [
+            -122.43885569873208,
+            37.72306630690854
+          ],
+          [
+            -122.44808089342848,
+            37.72306630690854
+          ],
+          [
+            -122.44808089342848,
+            37.71576902808972
+          ]
+        ],
+        "centroid": [
+          37.71941766749913,
+          -122.44346829608028
+        ],
+        "population": 146727,
+        "predicted_calls_per_day": 8.07,
+        "response_time_before": 2.014,
+        "response_time_after": 0.972,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Outer Mission receives more nearby ambulance capacity because the model forecasts 8.1 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.0 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N028",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.44808089342848,
+              37.71576902808972
+            ],
+            [
+              -122.43885569873208,
+              37.71576902808972
+            ],
+            [
+              -122.43885569873208,
+              37.72306630690854
+            ],
+            [
+              -122.44808089342848,
+              37.72306630690854
+            ],
+            [
+              -122.44808089342848,
+              37.71576902808972
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0025",
+        "name": "San Francisco: Outer Richmond",
+        "polygon_coordinates": [
+          [
+            -122.49760371968327,
+            37.774613697839044
+          ],
+          [
+            -122.48890796185478,
+            37.774613697839044
+          ],
+          [
+            -122.48890796185478,
+            37.78148673575272
+          ],
+          [
+            -122.49760371968327,
+            37.78148673575272
+          ],
+          [
+            -122.49760371968327,
+            37.774613697839044
+          ]
+        ],
+        "centroid": [
+          37.77805021679588,
+          -122.49325584076902
+        ],
+        "population": 250727,
+        "predicted_calls_per_day": 13.79,
+        "response_time_before": 1.835,
+        "response_time_after": 0.9,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: Outer Richmond receives more nearby ambulance capacity because the model forecasts 13.8 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.9 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N015",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.49760371968327,
+              37.774613697839044
+            ],
+            [
+              -122.48890796185478,
+              37.774613697839044
+            ],
+            [
+              -122.48890796185478,
+              37.78148673575272
+            ],
+            [
+              -122.49760371968327,
+              37.78148673575272
+            ],
+            [
+              -122.49760371968327,
+              37.774613697839044
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0026",
+        "name": "San Francisco: Pacific Heights",
+        "polygon_coordinates": [
+          [
+            -122.43757023590132,
+            37.78665554497994
+          ],
+          [
+            -122.42850105889636,
+            37.78665554497994
+          ],
+          [
+            -122.42850105889636,
+            37.793822547505606
+          ],
+          [
+            -122.43757023590132,
+            37.793822547505606
+          ],
+          [
+            -122.43757023590132,
+            37.78665554497994
+          ]
+        ],
+        "centroid": [
+          37.790239046242775,
+          -122.43303564739884
+        ],
+        "population": 172345,
+        "predicted_calls_per_day": 9.479,
+        "response_time_before": 1.225,
+        "response_time_after": 0.908,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Pacific Heights receives more nearby ambulance capacity because the model forecasts 9.5 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.3 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N024",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43757023590132,
+              37.78665554497994
+            ],
+            [
+              -122.42850105889636,
+              37.78665554497994
+            ],
+            [
+              -122.42850105889636,
+              37.793822547505606
+            ],
+            [
+              -122.43757023590132,
+              37.793822547505606
+            ],
+            [
+              -122.43757023590132,
+              37.78665554497994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0027",
+        "name": "San Francisco: Portola",
+        "polygon_coordinates": [
+          [
+            -122.41239345131696,
+            37.72289030451966
+          ],
+          [
+            -122.40267329630207,
+            37.72289030451966
+          ],
+          [
+            -122.40267329630207,
+            37.73057834552795
+          ],
+          [
+            -122.41239345131696,
+            37.73057834552795
+          ],
+          [
+            -122.41239345131696,
+            37.72289030451966
+          ]
+        ],
+        "centroid": [
+          37.726734325023806,
+          -122.40753337380951
+        ],
+        "population": 89836,
+        "predicted_calls_per_day": 4.941,
+        "response_time_before": 1.923,
+        "response_time_after": 0.972,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Portola receives more nearby ambulance capacity because the model forecasts 4.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.0 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N038",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41239345131696,
+              37.72289030451966
+            ],
+            [
+              -122.40267329630207,
+              37.72289030451966
+            ],
+            [
+              -122.40267329630207,
+              37.73057834552795
+            ],
+            [
+              -122.41239345131696,
+              37.73057834552795
+            ],
+            [
+              -122.41239345131696,
+              37.72289030451966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0028",
+        "name": "San Francisco: Potrero Hill",
+        "polygon_coordinates": [
+          [
+            -122.40028560062436,
+            37.75532611143171
+          ],
+          [
+            -122.3908053334332,
+            37.75532611143171
+          ],
+          [
+            -122.3908053334332,
+            37.76282114061626
+          ],
+          [
+            -122.40028560062436,
+            37.76282114061626
+          ],
+          [
+            -122.40028560062436,
+            37.75532611143171
+          ]
+        ],
+        "centroid": [
+          37.759073626023984,
+          -122.39554546702878
+        ],
+        "population": 114873,
+        "predicted_calls_per_day": 6.318,
+        "response_time_before": 1.484,
+        "response_time_after": 0.911,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Potrero Hill receives more nearby ambulance capacity because the model forecasts 6.3 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.6 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N035",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.40028560062436,
+              37.75532611143171
+            ],
+            [
+              -122.3908053334332,
+              37.75532611143171
+            ],
+            [
+              -122.3908053334332,
+              37.76282114061626
+            ],
+            [
+              -122.40028560062436,
+              37.76282114061626
+            ],
+            [
+              -122.40028560062436,
+              37.75532611143171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0029",
+        "name": "San Francisco: Presidio",
+        "polygon_coordinates": [
+          [
+            -122.47206344324823,
+            37.79952262836123
+          ],
+          [
+            -122.46223578813769,
+            37.79952262836123
+          ],
+          [
+            -122.46223578813769,
+            37.80728764131511
+          ],
+          [
+            -122.47206344324823,
+            37.80728764131511
+          ],
+          [
+            -122.47206344324823,
+            37.79952262836123
+          ]
+        ],
+        "centroid": [
+          37.80340513483817,
+          -122.46714961569296
+        ],
+        "population": 81145,
+        "predicted_calls_per_day": 4.463,
+        "response_time_before": 2.306,
+        "response_time_after": 1.296,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Presidio receives more nearby ambulance capacity because the model forecasts 4.5 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.0 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N040",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47206344324823,
+              37.79952262836123
+            ],
+            [
+              -122.46223578813769,
+              37.79952262836123
+            ],
+            [
+              -122.46223578813769,
+              37.80728764131511
+            ],
+            [
+              -122.47206344324823,
+              37.80728764131511
+            ],
+            [
+              -122.47206344324823,
+              37.79952262836123
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0030",
+        "name": "San Francisco: Presidio Heights",
+        "polygon_coordinates": [
+          [
+            -122.4568961728354,
+            37.78181106116168
+          ],
+          [
+            -122.44711211090163,
+            37.78181106116168
+          ],
+          [
+            -122.44711211090163,
+            37.789543485551114
+          ],
+          [
+            -122.4568961728354,
+            37.789543485551114
+          ],
+          [
+            -122.4568961728354,
+            37.78181106116168
+          ]
+        ],
+        "centroid": [
+          37.7856772733564,
+          -122.45200414186851
+        ],
+        "population": 84745,
+        "predicted_calls_per_day": 4.661,
+        "response_time_before": 1.411,
+        "response_time_after": 0.836,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Presidio Heights receives more nearby ambulance capacity because the model forecasts 4.7 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.6 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N039",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.4568961728354,
+              37.78181106116168
+            ],
+            [
+              -122.44711211090163,
+              37.78181106116168
+            ],
+            [
+              -122.44711211090163,
+              37.789543485551114
+            ],
+            [
+              -122.4568961728354,
+              37.789543485551114
+            ],
+            [
+              -122.4568961728354,
+              37.78181106116168
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0031",
+        "name": "San Francisco: Russian Hill",
+        "polygon_coordinates": [
+          [
+            -122.42465099133707,
+            37.79701797380919
+          ],
+          [
+            -122.41561040478828,
+            37.79701797380919
+          ],
+          [
+            -122.41561040478828,
+            37.80416138155779
+          ],
+          [
+            -122.42465099133707,
+            37.80416138155779
+          ],
+          [
+            -122.42465099133707,
+            37.79701797380919
+          ]
+        ],
+        "centroid": [
+          37.80058967768349,
+          -122.42013069806268
+        ],
+        "population": 177473,
+        "predicted_calls_per_day": 9.761,
+        "response_time_before": 1.691,
+        "response_time_after": 0.9,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Russian Hill receives more nearby ambulance capacity because the model forecasts 9.8 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.8 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N022",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42465099133707,
+              37.79701797380919
+            ],
+            [
+              -122.41561040478828,
+              37.79701797380919
+            ],
+            [
+              -122.41561040478828,
+              37.80416138155779
+            ],
+            [
+              -122.42465099133707,
+              37.80416138155779
+            ],
+            [
+              -122.42465099133707,
+              37.79701797380919
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0032",
+        "name": "San Francisco: Seacliff",
+        "polygon_coordinates": [
+          [
+            -122.49227272593726,
+            37.78235015163091
+          ],
+          [
+            -122.48200771474075,
+            37.78235015163091
+          ],
+          [
+            -122.48200771474075,
+            37.79046259413181
+          ],
+          [
+            -122.49227272593726,
+            37.79046259413181
+          ],
+          [
+            -122.49227272593726,
+            37.78235015163091
+          ]
+        ],
+        "centroid": [
+          37.78640637288136,
+          -122.487140220339
+        ],
+        "population": 48764,
+        "predicted_calls_per_day": 2.682,
+        "response_time_before": 2.141,
+        "response_time_after": 0.97,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 46,
+        "explanation": "San Francisco: Seacliff receives more nearby ambulance capacity because the model forecasts 2.7 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.2 minutes while prioritizing an equity-risk score of 46/100.",
+        "nearest_base_id": "N045",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.49227272593726,
+              37.78235015163091
+            ],
+            [
+              -122.48200771474075,
+              37.78235015163091
+            ],
+            [
+              -122.48200771474075,
+              37.79046259413181
+            ],
+            [
+              -122.49227272593726,
+              37.79046259413181
+            ],
+            [
+              -122.49227272593726,
+              37.78235015163091
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0033",
+        "name": "San Francisco: South of Market",
+        "polygon_coordinates": [
+          [
+            -122.41128694263705,
+            37.775960207750046
+          ],
+          [
+            -122.40348289631339,
+            37.775960207750046
+          ],
+          [
+            -122.40348289631339,
+            37.782128363077874
+          ],
+          [
+            -122.41128694263705,
+            37.782128363077874
+          ],
+          [
+            -122.41128694263705,
+            37.775960207750046
+          ]
+        ],
+        "centroid": [
+          37.77904428541396,
+          -122.40738491947522
+        ],
+        "population": 824164,
+        "predicted_calls_per_day": 45.329,
+        "response_time_before": 1.251,
+        "response_time_after": 0.896,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Francisco: South of Market receives more nearby ambulance capacity because the model forecasts 45.3 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.4 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N001",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41128694263705,
+              37.775960207750046
+            ],
+            [
+              -122.40348289631339,
+              37.775960207750046
+            ],
+            [
+              -122.40348289631339,
+              37.782128363077874
+            ],
+            [
+              -122.41128694263705,
+              37.782128363077874
+            ],
+            [
+              -122.41128694263705,
+              37.775960207750046
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0034",
+        "name": "San Francisco: Sunset/Parkside",
+        "polygon_coordinates": [
+          [
+            -122.49577436535415,
+            37.7471632838694
+          ],
+          [
+            -122.48742449134633,
+            37.7471632838694
+          ],
+          [
+            -122.48742449134633,
+            37.75376540076056
+          ],
+          [
+            -122.49577436535415,
+            37.75376540076056
+          ],
+          [
+            -122.49577436535415,
+            37.7471632838694
+          ]
+        ],
+        "centroid": [
+          37.75046434231498,
+          -122.49159942835024
+        ],
+        "population": 367273,
+        "predicted_calls_per_day": 20.2,
+        "response_time_before": 1.313,
+        "response_time_after": 0.869,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 49,
+        "explanation": "San Francisco: Sunset/Parkside receives more nearby ambulance capacity because the model forecasts 20.2 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.4 minutes while prioritizing an equity-risk score of 49/100.",
+        "nearest_base_id": "N009",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.49577436535415,
+              37.7471632838694
+            ],
+            [
+              -122.48742449134633,
+              37.7471632838694
+            ],
+            [
+              -122.48742449134633,
+              37.75376540076056
+            ],
+            [
+              -122.49577436535415,
+              37.75376540076056
+            ],
+            [
+              -122.49577436535415,
+              37.7471632838694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0035",
+        "name": "San Francisco: Tenderloin",
+        "polygon_coordinates": [
+          [
+            -122.41822958843227,
+            37.780224740034
+          ],
+          [
+            -122.41049513381105,
+            37.780224740034
+          ],
+          [
+            -122.41049513381105,
+            37.7863375411351
+          ],
+          [
+            -122.41822958843227,
+            37.7863375411351
+          ],
+          [
+            -122.41822958843227,
+            37.780224740034
+          ]
+        ],
+        "centroid": [
+          37.78328114058455,
+          -122.41436236112166
+        ],
+        "population": 948509,
+        "predicted_calls_per_day": 52.168,
+        "response_time_before": 1.503,
+        "response_time_after": 0.895,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Francisco: Tenderloin receives more nearby ambulance capacity because the model forecasts 52.2 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.6 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N000",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41822958843227,
+              37.780224740034
+            ],
+            [
+              -122.41049513381105,
+              37.780224740034
+            ],
+            [
+              -122.41049513381105,
+              37.7863375411351
+            ],
+            [
+              -122.41822958843227,
+              37.7863375411351
+            ],
+            [
+              -122.41822958843227,
+              37.780224740034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0036",
+        "name": "San Francisco: Treasure Island",
+        "polygon_coordinates": [
+          [
+            -122.37840315805033,
+            37.82101628350482
+          ],
+          [
+            -122.3684022740023,
+            37.82101628350482
+          ],
+          [
+            -122.3684022740023,
+            37.82891586049517
+          ],
+          [
+            -122.37840315805033,
+            37.82891586049517
+          ],
+          [
+            -122.37840315805033,
+            37.82101628350482
+          ]
+        ],
+        "centroid": [
+          37.824966071999995,
+          -122.37340271602632
+        ],
+        "population": 67400,
+        "predicted_calls_per_day": 3.707,
+        "response_time_before": 1.409,
+        "response_time_after": 0.913,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Treasure Island receives more nearby ambulance capacity because the model forecasts 3.7 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.5 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N041",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.37840315805033,
+              37.82101628350482
+            ],
+            [
+              -122.3684022740023,
+              37.82101628350482
+            ],
+            [
+              -122.3684022740023,
+              37.82891586049517
+            ],
+            [
+              -122.37840315805033,
+              37.82891586049517
+            ],
+            [
+              -122.37840315805033,
+              37.82101628350482
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0037",
+        "name": "San Francisco: Twin Peaks",
+        "polygon_coordinates": [
+          [
+            -122.45483873742509,
+            37.74554355470396
+          ],
+          [
+            -122.44484638689923,
+            37.74554355470396
+          ],
+          [
+            -122.44484638689923,
+            37.75344445610686
+          ],
+          [
+            -122.45483873742509,
+            37.75344445610686
+          ],
+          [
+            -122.45483873742509,
+            37.74554355470396
+          ]
+        ],
+        "centroid": [
+          37.74949400540541,
+          -122.44984256216216
+        ],
+        "population": 67273,
+        "predicted_calls_per_day": 3.7,
+        "response_time_before": 1.589,
+        "response_time_after": 1.064,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Twin Peaks receives more nearby ambulance capacity because the model forecasts 3.7 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.5 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N042",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.45483873742509,
+              37.74554355470396
+            ],
+            [
+              -122.44484638689923,
+              37.74554355470396
+            ],
+            [
+              -122.44484638689923,
+              37.75344445610686
+            ],
+            [
+              -122.45483873742509,
+              37.75344445610686
+            ],
+            [
+              -122.45483873742509,
+              37.74554355470396
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0038",
+        "name": "San Francisco: Unmapped San Francisco calls",
+        "polygon_coordinates": [
+          [
+            -122.3516801037723,
+            37.70040953331323
+          ],
+          [
+            -122.34119903483882,
+            37.70040953331323
+          ],
+          [
+            -122.34119903483882,
+            37.70870189204789
+          ],
+          [
+            -122.3516801037723,
+            37.70870189204789
+          ],
+          [
+            -122.3516801037723,
+            37.70040953331323
+          ]
+        ],
+        "centroid": [
+          37.70455571268056,
+          -122.34643956930556
+        ],
+        "population": 35382,
+        "predicted_calls_per_day": 1.946,
+        "response_time_before": 4.701,
+        "response_time_after": 0.929,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 46,
+        "explanation": "San Francisco: Unmapped San Francisco calls receives more nearby ambulance capacity because the model forecasts 1.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 3.8 minutes while prioritizing an equity-risk score of 46/100.",
+        "nearest_base_id": "N047",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.3516801037723,
+              37.70040953331323
+            ],
+            [
+              -122.34119903483882,
+              37.70040953331323
+            ],
+            [
+              -122.34119903483882,
+              37.70870189204789
+            ],
+            [
+              -122.3516801037723,
+              37.70870189204789
+            ],
+            [
+              -122.3516801037723,
+              37.70040953331323
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0039",
+        "name": "San Francisco: Visitacion Valley",
+        "polygon_coordinates": [
+          [
+            -122.41817262476474,
+            37.70816004718817
+          ],
+          [
+            -122.40883442615174,
+            37.70816004718817
+          ],
+          [
+            -122.40883442615174,
+            37.71554746808678
+          ],
+          [
+            -122.41817262476474,
+            37.71554746808678
+          ],
+          [
+            -122.41817262476474,
+            37.70816004718817
+          ]
+        ],
+        "centroid": [
+          37.71185375763748,
+          -122.41350352545824
+        ],
+        "population": 131291,
+        "predicted_calls_per_day": 7.221,
+        "response_time_before": 2.404,
+        "response_time_after": 0.976,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 47,
+        "explanation": "San Francisco: Visitacion Valley receives more nearby ambulance capacity because the model forecasts 7.2 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.4 minutes while prioritizing an equity-risk score of 47/100.",
+        "nearest_base_id": "N033",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.41817262476474,
+              37.70816004718817
+            ],
+            [
+              -122.40883442615174,
+              37.70816004718817
+            ],
+            [
+              -122.40883442615174,
+              37.71554746808678
+            ],
+            [
+              -122.41817262476474,
+              37.71554746808678
+            ],
+            [
+              -122.41817262476474,
+              37.70816004718817
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0040",
+        "name": "San Francisco: West of Twin Peaks",
+        "polygon_coordinates": [
+          [
+            -122.46511374725168,
+            37.732974074751645
+          ],
+          [
+            -122.45629835233953,
+            37.732974074751645
+          ],
+          [
+            -122.45629835233953,
+            37.739945590809334
+          ],
+          [
+            -122.46511374725168,
+            37.739945590809334
+          ],
+          [
+            -122.46511374725168,
+            37.732974074751645
+          ]
+        ],
+        "centroid": [
+          37.73645983278049,
+          -122.4607060497956
+        ],
+        "population": 220491,
+        "predicted_calls_per_day": 12.127,
+        "response_time_before": 1.818,
+        "response_time_after": 0.876,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Francisco: West of Twin Peaks receives more nearby ambulance capacity because the model forecasts 12.1 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.9 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N017",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.46511374725168,
+              37.732974074751645
+            ],
+            [
+              -122.45629835233953,
+              37.732974074751645
+            ],
+            [
+              -122.45629835233953,
+              37.739945590809334
+            ],
+            [
+              -122.46511374725168,
+              37.739945590809334
+            ],
+            [
+              -122.46511374725168,
+              37.732974074751645
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_francisco_zone_0041",
+        "name": "San Francisco: Western Addition",
+        "polygon_coordinates": [
+          [
+            -122.43378899076589,
+            37.77855381477971
+          ],
+          [
+            -122.4253326282348,
+            37.77855381477971
+          ],
+          [
+            -122.4253326282348,
+            37.7852372894111
+          ],
+          [
+            -122.43378899076589,
+            37.7852372894111
+          ],
+          [
+            -122.43378899076589,
+            37.77855381477971
+          ]
+        ],
+        "centroid": [
+          37.781895552095406,
+          -122.42956080950034
+        ],
+        "population": 325655,
+        "predicted_calls_per_day": 17.911,
+        "response_time_before": 1.13,
+        "response_time_after": 0.902,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 49,
+        "explanation": "San Francisco: Western Addition receives more nearby ambulance capacity because the model forecasts 17.9 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.2 minutes while prioritizing an equity-risk score of 49/100.",
+        "nearest_base_id": "N011",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43378899076589,
+              37.77855381477971
+            ],
+            [
+              -122.4253326282348,
+              37.77855381477971
+            ],
+            [
+              -122.4253326282348,
+              37.7852372894111
+            ],
+            [
+              -122.43378899076589,
+              37.7852372894111
+            ],
+            [
+              -122.43378899076589,
+              37.77855381477971
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0042",
+        "name": "San Jose: ADMIN",
+        "polygon_coordinates": [
+          [
+            -121.78251230614522,
+            37.30490408963695
+          ],
+          [
+            -121.76520152247677,
+            37.30490408963695
+          ],
+          [
+            -121.76520152247677,
+            37.31867220042601
+          ],
+          [
+            -121.78251230614522,
+            37.31867220042601
+          ],
+          [
+            -121.78251230614522,
+            37.30490408963695
+          ]
+        ],
+        "centroid": [
+          37.31178814503148,
+          -121.773856914311
+        ],
+        "population": 18182,
+        "predicted_calls_per_day": 1.0,
+        "response_time_before": 1.434,
+        "response_time_after": 1.434,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 46,
+        "explanation": "San Jose: ADMIN keeps the same nearby ambulance capacity. Its forecast demand of 1.0 calls per day remains covered while the greedy search directs new capacity toward zones with larger simulated response-time and equity gaps.",
+        "nearest_base_id": "N048",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.78251230614522,
+              37.30490408963695
+            ],
+            [
+              -121.76520152247677,
+              37.30490408963695
+            ],
+            [
+              -121.76520152247677,
+              37.31867220042601
+            ],
+            [
+              -121.78251230614522,
+              37.31867220042601
+            ],
+            [
+              -121.78251230614522,
+              37.30490408963695
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0043",
+        "name": "San Jose: BAT1",
+        "polygon_coordinates": [
+          [
+            -121.88552399736655,
+            37.32154551173916
+          ],
+          [
+            -121.8728807598397,
+            37.32154551173916
+          ],
+          [
+            -121.8728807598397,
+            37.33159931752964
+          ],
+          [
+            -121.88552399736655,
+            37.33159931752964
+          ],
+          [
+            -121.88552399736655,
+            37.32154551173916
+          ]
+        ],
+        "centroid": [
+          37.3265724146344,
+          -121.87920237860313
+        ],
+        "population": 676418,
+        "predicted_calls_per_day": 37.203,
+        "response_time_before": 1.371,
+        "response_time_after": 0.959,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Jose: BAT1 receives more nearby ambulance capacity because the model forecasts 37.2 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 0.4 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N003",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.88552399736655,
+              37.32154551173916
+            ],
+            [
+              -121.8728807598397,
+              37.32154551173916
+            ],
+            [
+              -121.8728807598397,
+              37.33159931752964
+            ],
+            [
+              -121.88552399736655,
+              37.33159931752964
+            ],
+            [
+              -121.88552399736655,
+              37.32154551173916
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0044",
+        "name": "San Jose: BAT10",
+        "polygon_coordinates": [
+          [
+            -121.94701164532954,
+            37.29517418879334
+          ],
+          [
+            -121.93416092521453,
+            37.29517418879334
+          ],
+          [
+            -121.93416092521453,
+            37.30539655706798
+          ],
+          [
+            -121.94701164532954,
+            37.30539655706798
+          ],
+          [
+            -121.94701164532954,
+            37.29517418879334
+          ]
+        ],
+        "centroid": [
+          37.30028537293066,
+          -121.94058628527203
+        ],
+        "population": 549545,
+        "predicted_calls_per_day": 30.225,
+        "response_time_before": 2.922,
+        "response_time_after": 0.945,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Jose: BAT10 receives more nearby ambulance capacity because the model forecasts 30.2 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 2.0 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N006",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.94701164532954,
+              37.29517418879334
+            ],
+            [
+              -121.93416092521453,
+              37.29517418879334
+            ],
+            [
+              -121.93416092521453,
+              37.30539655706798
+            ],
+            [
+              -121.94701164532954,
+              37.30539655706798
+            ],
+            [
+              -121.94701164532954,
+              37.29517418879334
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0045",
+        "name": "San Jose: BAT13",
+        "polygon_coordinates": [
+          [
+            -121.8448033837,
+            37.245252856143026
+          ],
+          [
+            -121.83195567124176,
+            37.245252856143026
+          ],
+          [
+            -121.83195567124176,
+            37.2554796112794
+          ],
+          [
+            -121.8448033837,
+            37.2554796112794
+          ],
+          [
+            -121.8448033837,
+            37.245252856143026
+          ]
+        ],
+        "centroid": [
+          37.25036623371121,
+          -121.83837952747088
+        ],
+        "population": 546764,
+        "predicted_calls_per_day": 30.072,
+        "response_time_before": 2.765,
+        "response_time_after": 1.141,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Jose: BAT13 receives more nearby ambulance capacity because the model forecasts 30.1 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.6 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N007",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.8448033837,
+              37.245252856143026
+            ],
+            [
+              -121.83195567124176,
+              37.245252856143026
+            ],
+            [
+              -121.83195567124176,
+              37.2554796112794
+            ],
+            [
+              -121.8448033837,
+              37.2554796112794
+            ],
+            [
+              -121.8448033837,
+              37.245252856143026
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0046",
+        "name": "San Jose: BAT2",
+        "polygon_coordinates": [
+          [
+            -121.82226455592588,
+            37.33343237181414
+          ],
+          [
+            -121.80950869312291,
+            37.33343237181414
+          ],
+          [
+            -121.80950869312291,
+            37.34357412554708
+          ],
+          [
+            -121.82226455592588,
+            37.34357412554708
+          ],
+          [
+            -121.82226455592588,
+            37.33343237181414
+          ]
+        ],
+        "centroid": [
+          37.33850324868061,
+          -121.8158866245244
+        ],
+        "population": 604945,
+        "predicted_calls_per_day": 33.272,
+        "response_time_before": 2.124,
+        "response_time_after": 0.996,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 50,
+        "explanation": "San Jose: BAT2 receives more nearby ambulance capacity because the model forecasts 33.3 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.1 minutes while prioritizing an equity-risk score of 50/100.",
+        "nearest_base_id": "N005",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.82226455592588,
+              37.33343237181414
+            ],
+            [
+              -121.80950869312291,
+              37.33343237181414
+            ],
+            [
+              -121.80950869312291,
+              37.34357412554708
+            ],
+            [
+              -121.82226455592588,
+              37.34357412554708
+            ],
+            [
+              -121.82226455592588,
+              37.33343237181414
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0047",
+        "name": "San Jose: BAT29",
+        "polygon_coordinates": [
+          [
+            -121.89905982956832,
+            37.375599935595154
+          ],
+          [
+            -121.88528395100847,
+            37.375599935595154
+          ],
+          [
+            -121.88528395100847,
+            37.386546458294724
+          ],
+          [
+            -121.89905982956832,
+            37.386546458294724
+          ],
+          [
+            -121.89905982956832,
+            37.375599935595154
+          ]
+        ],
+        "centroid": [
+          37.38107319694494,
+          -121.8921718902884
+        ],
+        "population": 272418,
+        "predicted_calls_per_day": 14.983,
+        "response_time_before": 2.893,
+        "response_time_after": 0.881,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 48,
+        "explanation": "San Jose: BAT29 receives more nearby ambulance capacity because the model forecasts 15.0 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 2.0 minutes while prioritizing an equity-risk score of 48/100.",
+        "nearest_base_id": "N013",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.89905982956832,
+              37.375599935595154
+            ],
+            [
+              -121.88528395100847,
+              37.375599935595154
+            ],
+            [
+              -121.88528395100847,
+              37.386546458294724
+            ],
+            [
+              -121.89905982956832,
+              37.386546458294724
+            ],
+            [
+              -121.89905982956832,
+              37.375599935595154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0048",
+        "name": "San Jose: BAT5",
+        "polygon_coordinates": [
+          [
+            -121.90038726177531,
+            37.37368954482057
+          ],
+          [
+            -121.88698646128285,
+            37.37368954482057
+          ],
+          [
+            -121.88698646128285,
+            37.38433831718296
+          ],
+          [
+            -121.90038726177531,
+            37.38433831718296
+          ],
+          [
+            -121.90038726177531,
+            37.37368954482057
+          ]
+        ],
+        "centroid": [
+          37.379013931001765,
+          -121.89368686152908
+        ],
+        "population": 354364,
+        "predicted_calls_per_day": 19.49,
+        "response_time_before": 2.724,
+        "response_time_after": 0.896,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 49,
+        "explanation": "San Jose: BAT5 receives more nearby ambulance capacity because the model forecasts 19.5 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.8 minutes while prioritizing an equity-risk score of 49/100.",
+        "nearest_base_id": "N010",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.90038726177531,
+              37.37368954482057
+            ],
+            [
+              -121.88698646128285,
+              37.37368954482057
+            ],
+            [
+              -121.88698646128285,
+              37.38433831718296
+            ],
+            [
+              -121.90038726177531,
+              37.38433831718296
+            ],
+            [
+              -121.90038726177531,
+              37.37368954482057
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0049",
+        "name": "San Jose: MISC",
+        "polygon_coordinates": [
+          [
+            -121.88129095425357,
+            37.27980743627214
+          ],
+          [
+            -121.86398594574642,
+            37.27980743627214
+          ],
+          [
+            -121.86398594574642,
+            37.293575547061195
+          ],
+          [
+            -121.88129095425357,
+            37.293575547061195
+          ],
+          [
+            -121.88129095425357,
+            37.27980743627214
+          ]
+        ],
+        "centroid": [
+          37.286691491666666,
+          -121.87263845
+        ],
+        "population": 18182,
+        "predicted_calls_per_day": 1.0,
+        "response_time_before": 2.536,
+        "response_time_after": 1.373,
+        "p_over_8_before": 0.0,
+        "p_over_8_after": 0.0,
+        "equity_score": 46,
+        "explanation": "San Jose: MISC receives more nearby ambulance capacity because the model forecasts 1.0 calls per day and identifies a meaningful access gap. The added coverage reduces simulated average response time by 1.2 minutes while prioritizing an equity-risk score of 46/100.",
+        "nearest_base_id": "N049",
+        "current_nearby_ambulances": 0,
+        "optimized_nearby_ambulances": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.88129095425357,
+              37.27980743627214
+            ],
+            [
+              -121.86398594574642,
+              37.27980743627214
+            ],
+            [
+              -121.86398594574642,
+              37.293575547061195
+            ],
+            [
+              -121.88129095425357,
+              37.293575547061195
+            ],
+            [
+              -121.88129095425357,
+              37.27980743627214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "san_jose_zone_0050",
+        "name": "San Jose: MUTAI",
+        "polygon_coordinates": [
+          [
+            -121.74441401692886,
+            37.13319924335835
+          ],
+          [
+            -121.72714260244538,
+            37.13319924335835
+          ],
+          [
+            -121.72714260244538,
+            37.14696735414741
+          ],
+          [
+            -121.74441401692886,
+            37.14696735414741
+          ],
+          [
+            -121.74441401692886,
+            37.13319924335835
+          ]
+        ],
+        "centroid": [
+          37.14008329875288,
+          -121.73577830968712
+        ],
+        "population": 18182,
+        "predicted_calls_per_day": 1.0,
+        "response_time_before": 8.204,
+        "response_time_after": 13.986,
+        "p_over_8_before": 0.5,
+        "p_over_8_after": 1.0,
+        "equity_score": 47,
+        "explanation": "The model shifts some nearby capacity away from San Jose: MUTAI because adjacent bases can preserve acceptable coverage while additional ambulances create larger resident benefits elsewhere. Simulated response time here changes from 8.2 to 14.0 minutes.",
+        "nearest_base_id": "SJ-28",
+        "current_nearby_ambulances": 1,
+        "optimized_nearby_ambulances": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.74441401692886,
+              37.13319924335835
+            ],
+            [
+              -121.72714260244538,
+              37.13319924335835
+            ],
+            [
+              -121.72714260244538,
+              37.14696735414741
+            ],
+            [
+              -121.74441401692886,
+              37.14696735414741
+            ],
+            [
+              -121.74441401692886,
+              37.13319924335835
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

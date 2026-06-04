@@ -1,0 +1,3002 @@
+[
+  {
+    "ambulance_id": "OPT-SF-1-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-OPT-SF-1-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-1-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-OPT-SF-1-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-1-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-OPT-SF-1-03",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-1-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-OPT-SF-1-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-1-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "SF-1",
+    "base_name": "San Francisco Fire Station 1",
+    "position": [
+      37.779417,
+      -122.4041
+    ],
+    "lat": 37.779417,
+    "lon": -122.4041,
+    "route_id": "ROUTE-OPT-SF-1-05",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-10-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-10",
+    "base_name": "San Francisco Fire Station 10",
+    "position": [
+      37.78561,
+      -122.446821
+    ],
+    "lat": 37.78561,
+    "lon": -122.446821,
+    "route_id": "ROUTE-OPT-SF-10-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-10-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-10",
+    "base_name": "San Francisco Fire Station 10",
+    "position": [
+      37.78561,
+      -122.446821
+    ],
+    "lat": 37.78561,
+    "lon": -122.446821,
+    "route_id": "ROUTE-OPT-SF-10-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-10-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-10",
+    "base_name": "San Francisco Fire Station 10",
+    "position": [
+      37.78561,
+      -122.446821
+    ],
+    "lat": 37.78561,
+    "lon": -122.446821,
+    "route_id": "ROUTE-OPT-SF-10-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-11-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-OPT-SF-11-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-11-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-OPT-SF-11-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-11-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-OPT-SF-11-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-11-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "SF-11",
+    "base_name": "San Francisco Fire Station 11",
+    "position": [
+      37.74877,
+      -122.426457
+    ],
+    "lat": 37.74877,
+    "lon": -122.426457,
+    "route_id": "ROUTE-OPT-SF-11-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-12-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-12",
+    "base_name": "San Francisco Fire Station 12",
+    "position": [
+      37.763497,
+      -122.452642
+    ],
+    "lat": 37.763497,
+    "lon": -122.452642,
+    "route_id": "ROUTE-OPT-SF-12-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-12-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-12",
+    "base_name": "San Francisco Fire Station 12",
+    "position": [
+      37.763497,
+      -122.452642
+    ],
+    "lat": 37.763497,
+    "lon": -122.452642,
+    "route_id": "ROUTE-OPT-SF-12-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-12-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-12",
+    "base_name": "San Francisco Fire Station 12",
+    "position": [
+      37.763497,
+      -122.452642
+    ],
+    "lat": 37.763497,
+    "lon": -122.452642,
+    "route_id": "ROUTE-OPT-SF-12-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-13-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-OPT-SF-13-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-13-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-OPT-SF-13-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-13-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-OPT-SF-13-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-13-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-OPT-SF-13-04",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-13-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "SF-13",
+    "base_name": "San Francisco Fire Station 13",
+    "position": [
+      37.79553,
+      -122.401382
+    ],
+    "lat": 37.79553,
+    "lon": -122.401382,
+    "route_id": "ROUTE-OPT-SF-13-05",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-14-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-14",
+    "base_name": "San Francisco Fire Station 14",
+    "position": [
+      37.779002,
+      -122.486039
+    ],
+    "lat": 37.779002,
+    "lon": -122.486039,
+    "route_id": "ROUTE-OPT-SF-14-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-14-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-14",
+    "base_name": "San Francisco Fire Station 14",
+    "position": [
+      37.779002,
+      -122.486039
+    ],
+    "lat": 37.779002,
+    "lon": -122.486039,
+    "route_id": "ROUTE-OPT-SF-14-02",
+    "zone_id": "san_francisco_zone_0025"
+  },
+  {
+    "ambulance_id": "OPT-SF-14-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-14",
+    "base_name": "San Francisco Fire Station 14",
+    "position": [
+      37.779002,
+      -122.486039
+    ],
+    "lat": 37.779002,
+    "lon": -122.486039,
+    "route_id": "ROUTE-OPT-SF-14-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-15-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-15",
+    "base_name": "San Francisco Fire Station 15",
+    "position": [
+      37.723452,
+      -122.452899
+    ],
+    "lat": 37.723452,
+    "lon": -122.452899,
+    "route_id": "ROUTE-OPT-SF-15-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-15-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-15",
+    "base_name": "San Francisco Fire Station 15",
+    "position": [
+      37.723452,
+      -122.452899
+    ],
+    "lat": 37.723452,
+    "lon": -122.452899,
+    "route_id": "ROUTE-OPT-SF-15-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-15-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-15",
+    "base_name": "San Francisco Fire Station 15",
+    "position": [
+      37.723452,
+      -122.452899
+    ],
+    "lat": 37.723452,
+    "lon": -122.452899,
+    "route_id": "ROUTE-OPT-SF-15-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-16-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-OPT-SF-16-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-16-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-OPT-SF-16-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-16-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-OPT-SF-16-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-16-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "SF-16",
+    "base_name": "San Francisco Fire Station 16",
+    "position": [
+      37.798667,
+      -122.436734
+    ],
+    "lat": 37.798667,
+    "lon": -122.436734,
+    "route_id": "ROUTE-OPT-SF-16-04",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-17-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-OPT-SF-17-01",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "OPT-SF-17-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-OPT-SF-17-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-17-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-OPT-SF-17-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-17-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "SF-17",
+    "base_name": "San Francisco Fire Station 17",
+    "position": [
+      37.727513,
+      -122.385044
+    ],
+    "lat": 37.727513,
+    "lon": -122.385044,
+    "route_id": "ROUTE-OPT-SF-17-04",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "OPT-SF-18-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-18",
+    "base_name": "San Francisco Fire Station 18",
+    "position": [
+      37.750991,
+      -122.490556
+    ],
+    "lat": 37.750991,
+    "lon": -122.490556,
+    "route_id": "ROUTE-OPT-SF-18-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-18-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-18",
+    "base_name": "San Francisco Fire Station 18",
+    "position": [
+      37.750991,
+      -122.490556
+    ],
+    "lat": 37.750991,
+    "lon": -122.490556,
+    "route_id": "ROUTE-OPT-SF-18-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-18-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-18",
+    "base_name": "San Francisco Fire Station 18",
+    "position": [
+      37.750991,
+      -122.490556
+    ],
+    "lat": 37.750991,
+    "lon": -122.490556,
+    "route_id": "ROUTE-OPT-SF-18-03",
+    "zone_id": "san_francisco_zone_0034"
+  },
+  {
+    "ambulance_id": "OPT-SF-19-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-19",
+    "base_name": "San Francisco Fire Station 19",
+    "position": [
+      37.727845,
+      -122.478913
+    ],
+    "lat": 37.727845,
+    "lon": -122.478913,
+    "route_id": "ROUTE-OPT-SF-19-01",
+    "zone_id": "san_francisco_zone_0034"
+  },
+  {
+    "ambulance_id": "OPT-SF-19-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-19",
+    "base_name": "San Francisco Fire Station 19",
+    "position": [
+      37.727845,
+      -122.478913
+    ],
+    "lat": 37.727845,
+    "lon": -122.478913,
+    "route_id": "ROUTE-OPT-SF-19-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-19-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-19",
+    "base_name": "San Francisco Fire Station 19",
+    "position": [
+      37.727845,
+      -122.478913
+    ],
+    "lat": 37.727845,
+    "lon": -122.478913,
+    "route_id": "ROUTE-OPT-SF-19-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-2-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-2",
+    "base_name": "San Francisco Fire Station 2",
+    "position": [
+      37.797018,
+      -122.409903
+    ],
+    "lat": 37.797018,
+    "lon": -122.409903,
+    "route_id": "ROUTE-OPT-SF-2-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-2-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-2",
+    "base_name": "San Francisco Fire Station 2",
+    "position": [
+      37.797018,
+      -122.409903
+    ],
+    "lat": 37.797018,
+    "lon": -122.409903,
+    "route_id": "ROUTE-OPT-SF-2-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-2-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-2",
+    "base_name": "San Francisco Fire Station 2",
+    "position": [
+      37.797018,
+      -122.409903
+    ],
+    "lat": 37.797018,
+    "lon": -122.409903,
+    "route_id": "ROUTE-OPT-SF-2-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-20-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-20",
+    "base_name": "San Francisco Fire Station 20",
+    "position": [
+      37.751179,
+      -122.456231
+    ],
+    "lat": 37.751179,
+    "lon": -122.456231,
+    "route_id": "ROUTE-OPT-SF-20-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-20-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-20",
+    "base_name": "San Francisco Fire Station 20",
+    "position": [
+      37.751179,
+      -122.456231
+    ],
+    "lat": 37.751179,
+    "lon": -122.456231,
+    "route_id": "ROUTE-OPT-SF-20-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-20-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-20",
+    "base_name": "San Francisco Fire Station 20",
+    "position": [
+      37.751179,
+      -122.456231
+    ],
+    "lat": 37.751179,
+    "lon": -122.456231,
+    "route_id": "ROUTE-OPT-SF-20-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-21-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-OPT-SF-21-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-21-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-OPT-SF-21-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-21-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-OPT-SF-21-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-21-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "SF-21",
+    "base_name": "San Francisco Fire Station 21",
+    "position": [
+      37.775422,
+      -122.440311
+    ],
+    "lat": 37.775422,
+    "lon": -122.440311,
+    "route_id": "ROUTE-OPT-SF-21-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-26-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-26",
+    "base_name": "San Francisco Fire Station 26",
+    "position": [
+      37.740275,
+      -122.433291
+    ],
+    "lat": 37.740275,
+    "lon": -122.433291,
+    "route_id": "ROUTE-OPT-SF-26-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-28-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-28",
+    "base_name": "San Francisco Fire Station 28",
+    "position": [
+      37.802557,
+      -122.409385
+    ],
+    "lat": 37.802557,
+    "lon": -122.409385,
+    "route_id": "ROUTE-OPT-SF-28-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-3-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-3",
+    "base_name": "San Francisco Fire Station 3",
+    "position": [
+      37.786645,
+      -122.41932
+    ],
+    "lat": 37.786645,
+    "lon": -122.41932,
+    "route_id": "ROUTE-OPT-SF-3-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-31-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-31",
+    "base_name": "San Francisco Fire Station 31",
+    "position": [
+      37.779851,
+      -122.471207
+    ],
+    "lat": 37.779851,
+    "lon": -122.471207,
+    "route_id": "ROUTE-OPT-SF-31-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-35-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-35",
+    "base_name": "San Francisco Fire Station 35",
+    "position": [
+      37.788536,
+      -122.39428
+    ],
+    "lat": 37.788536,
+    "lon": -122.39428,
+    "route_id": "ROUTE-OPT-SF-35-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-37-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-37",
+    "base_name": "San Francisco Fire Station 37",
+    "position": [
+      37.757406,
+      -122.399235
+    ],
+    "lat": 37.757406,
+    "lon": -122.399235,
+    "route_id": "ROUTE-OPT-SF-37-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-38-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-38",
+    "base_name": "San Francisco Fire Station 38",
+    "position": [
+      37.789687,
+      -122.429857
+    ],
+    "lat": 37.789687,
+    "lon": -122.429857,
+    "route_id": "ROUTE-OPT-SF-38-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-39-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-39",
+    "base_name": "San Francisco Fire Station 39",
+    "position": [
+      37.740022,
+      -122.458676
+    ],
+    "lat": 37.740022,
+    "lon": -122.458676,
+    "route_id": "ROUTE-OPT-SF-39-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-4-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-4",
+    "base_name": "San Francisco Fire Station 4",
+    "position": [
+      37.772802,
+      -122.389134
+    ],
+    "lat": 37.772802,
+    "lon": -122.389134,
+    "route_id": "ROUTE-OPT-SF-4-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-40-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-40",
+    "base_name": "San Francisco Fire Station 40",
+    "position": [
+      37.747622,
+      -122.47529
+    ],
+    "lat": 37.747622,
+    "lon": -122.47529,
+    "route_id": "ROUTE-OPT-SF-40-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-SF-41-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-41",
+    "base_name": "San Francisco Fire Station 41",
+    "position": [
+      37.793382,
+      -122.41651
+    ],
+    "lat": 37.793382,
+    "lon": -122.41651,
+    "route_id": "ROUTE-OPT-SF-41-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-48-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-48",
+    "base_name": "San Francisco Fire Station 48",
+    "position": [
+      37.822568,
+      -122.374596
+    ],
+    "lat": 37.822568,
+    "lon": -122.374596,
+    "route_id": "ROUTE-OPT-SF-48-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-SF-5-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-5",
+    "base_name": "San Francisco Fire Station 5",
+    "position": [
+      37.78044,
+      -122.430757
+    ],
+    "lat": 37.78044,
+    "lon": -122.430757,
+    "route_id": "ROUTE-OPT-SF-5-01",
+    "zone_id": "san_francisco_zone_0041"
+  },
+  {
+    "ambulance_id": "OPT-SF-6-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-6",
+    "base_name": "San Francisco Fire Station 6",
+    "position": [
+      37.767133,
+      -122.430873
+    ],
+    "lat": 37.767133,
+    "lon": -122.430873,
+    "route_id": "ROUTE-OPT-SF-6-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-7-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-7",
+    "base_name": "San Francisco Fire Station 7",
+    "position": [
+      37.760149,
+      -122.41515
+    ],
+    "lat": 37.760149,
+    "lon": -122.41515,
+    "route_id": "ROUTE-OPT-SF-7-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-SF-7-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SF-7",
+    "base_name": "San Francisco Fire Station 7",
+    "position": [
+      37.760149,
+      -122.41515
+    ],
+    "lat": 37.760149,
+    "lon": -122.41515,
+    "route_id": "ROUTE-OPT-SF-7-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SF-8-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SF-8",
+    "base_name": "San Francisco Fire Station 8",
+    "position": [
+      37.777264,
+      -122.396732
+    ],
+    "lat": 37.777264,
+    "lon": -122.396732,
+    "route_id": "ROUTE-OPT-SF-8-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-SJ-02-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SJ-02",
+    "base_name": "San Jose Fire Station 02",
+    "position": [
+      37.364606,
+      -121.83146
+    ],
+    "lat": 37.364606,
+    "lon": -121.83146,
+    "route_id": "ROUTE-OPT-SJ-02-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-SJ-02-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SJ-02",
+    "base_name": "San Jose Fire Station 02",
+    "position": [
+      37.364606,
+      -121.83146
+    ],
+    "lat": 37.364606,
+    "lon": -121.83146,
+    "route_id": "ROUTE-OPT-SJ-02-02",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "OPT-SJ-03-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SJ-03",
+    "base_name": "San Jose Fire Station 03",
+    "position": [
+      37.323269,
+      -121.878513
+    ],
+    "lat": 37.323269,
+    "lon": -121.878513,
+    "route_id": "ROUTE-OPT-SJ-03-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-SJ-06-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SJ-06",
+    "base_name": "San Jose Fire Station 06",
+    "position": [
+      37.30145,
+      -121.903764
+    ],
+    "lat": 37.30145,
+    "lon": -121.903764,
+    "route_id": "ROUTE-OPT-SJ-06-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "OPT-SJ-10-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SJ-10",
+    "base_name": "San Jose Fire Station 10",
+    "position": [
+      37.318171,
+      -121.943718
+    ],
+    "lat": 37.318171,
+    "lon": -121.943718,
+    "route_id": "ROUTE-OPT-SJ-10-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-SJ-14-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SJ-14",
+    "base_name": "San Jose Fire Station 14",
+    "position": [
+      37.302441,
+      -121.979842
+    ],
+    "lat": 37.302441,
+    "lon": -121.979842,
+    "route_id": "ROUTE-OPT-SJ-14-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "OPT-SJ-24-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SJ-24",
+    "base_name": "San Jose Fire Station 24",
+    "position": [
+      37.299553,
+      -121.801935
+    ],
+    "lat": 37.299553,
+    "lon": -121.801935,
+    "route_id": "ROUTE-OPT-SJ-24-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-SJ-24-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "SJ-24",
+    "base_name": "San Jose Fire Station 24",
+    "position": [
+      37.299553,
+      -121.801935
+    ],
+    "lat": 37.299553,
+    "lon": -121.801935,
+    "route_id": "ROUTE-OPT-SJ-24-02",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "OPT-SJ-31-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "SJ-31",
+    "base_name": "San Jose Fire Station 31",
+    "position": [
+      37.315229,
+      -121.774461
+    ],
+    "lat": 37.315229,
+    "lon": -121.774461,
+    "route_id": "ROUTE-OPT-SJ-31-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-N000-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N000",
+    "base_name": "Candidate Station (San Francisco: Tenderloin)",
+    "position": [
+      37.783281,
+      -122.414362
+    ],
+    "lat": 37.783281,
+    "lon": -122.414362,
+    "route_id": "ROUTE-OPT-N000-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N000-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N000",
+    "base_name": "Candidate Station (San Francisco: Tenderloin)",
+    "position": [
+      37.783281,
+      -122.414362
+    ],
+    "lat": 37.783281,
+    "lon": -122.414362,
+    "route_id": "ROUTE-OPT-N000-02",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N000-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N000",
+    "base_name": "Candidate Station (San Francisco: Tenderloin)",
+    "position": [
+      37.783281,
+      -122.414362
+    ],
+    "lat": 37.783281,
+    "lon": -122.414362,
+    "route_id": "ROUTE-OPT-N000-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N000-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N000",
+    "base_name": "Candidate Station (San Francisco: Tenderloin)",
+    "position": [
+      37.783281,
+      -122.414362
+    ],
+    "lat": 37.783281,
+    "lon": -122.414362,
+    "route_id": "ROUTE-OPT-N000-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N000-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "N000",
+    "base_name": "Candidate Station (San Francisco: Tenderloin)",
+    "position": [
+      37.783281,
+      -122.414362
+    ],
+    "lat": 37.783281,
+    "lon": -122.414362,
+    "route_id": "ROUTE-OPT-N000-05",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N000-06",
+    "label": "Unit 06",
+    "allocation": "optimized",
+    "base_id": "N000",
+    "base_name": "Candidate Station (San Francisco: Tenderloin)",
+    "position": [
+      37.783281,
+      -122.414362
+    ],
+    "lat": 37.783281,
+    "lon": -122.414362,
+    "route_id": "ROUTE-OPT-N000-06",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N001-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N001",
+    "base_name": "Candidate Station (San Francisco: South of Market)",
+    "position": [
+      37.779044,
+      -122.407385
+    ],
+    "lat": 37.779044,
+    "lon": -122.407385,
+    "route_id": "ROUTE-OPT-N001-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N001-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N001",
+    "base_name": "Candidate Station (San Francisco: South of Market)",
+    "position": [
+      37.779044,
+      -122.407385
+    ],
+    "lat": 37.779044,
+    "lon": -122.407385,
+    "route_id": "ROUTE-OPT-N001-02",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N001-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N001",
+    "base_name": "Candidate Station (San Francisco: South of Market)",
+    "position": [
+      37.779044,
+      -122.407385
+    ],
+    "lat": 37.779044,
+    "lon": -122.407385,
+    "route_id": "ROUTE-OPT-N001-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N001-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N001",
+    "base_name": "Candidate Station (San Francisco: South of Market)",
+    "position": [
+      37.779044,
+      -122.407385
+    ],
+    "lat": 37.779044,
+    "lon": -122.407385,
+    "route_id": "ROUTE-OPT-N001-04",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N001-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "N001",
+    "base_name": "Candidate Station (San Francisco: South of Market)",
+    "position": [
+      37.779044,
+      -122.407385
+    ],
+    "lat": 37.779044,
+    "lon": -122.407385,
+    "route_id": "ROUTE-OPT-N001-05",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N001-06",
+    "label": "Unit 06",
+    "allocation": "optimized",
+    "base_id": "N001",
+    "base_name": "Candidate Station (San Francisco: South of Market)",
+    "position": [
+      37.779044,
+      -122.407385
+    ],
+    "lat": 37.779044,
+    "lon": -122.407385,
+    "route_id": "ROUTE-OPT-N001-06",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N002-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N002",
+    "base_name": "Candidate Station (San Francisco: Mission)",
+    "position": [
+      37.761202,
+      -122.416999
+    ],
+    "lat": 37.761202,
+    "lon": -122.416999,
+    "route_id": "ROUTE-OPT-N002-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N002-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N002",
+    "base_name": "Candidate Station (San Francisco: Mission)",
+    "position": [
+      37.761202,
+      -122.416999
+    ],
+    "lat": 37.761202,
+    "lon": -122.416999,
+    "route_id": "ROUTE-OPT-N002-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N002-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N002",
+    "base_name": "Candidate Station (San Francisco: Mission)",
+    "position": [
+      37.761202,
+      -122.416999
+    ],
+    "lat": 37.761202,
+    "lon": -122.416999,
+    "route_id": "ROUTE-OPT-N002-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N002-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N002",
+    "base_name": "Candidate Station (San Francisco: Mission)",
+    "position": [
+      37.761202,
+      -122.416999
+    ],
+    "lat": 37.761202,
+    "lon": -122.416999,
+    "route_id": "ROUTE-OPT-N002-04",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N003-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N003",
+    "base_name": "Candidate Station (San Jose: BAT1)",
+    "position": [
+      37.326572,
+      -121.879202
+    ],
+    "lat": 37.326572,
+    "lon": -121.879202,
+    "route_id": "ROUTE-OPT-N003-01",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "OPT-N003-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N003",
+    "base_name": "Candidate Station (San Jose: BAT1)",
+    "position": [
+      37.326572,
+      -121.879202
+    ],
+    "lat": 37.326572,
+    "lon": -121.879202,
+    "route_id": "ROUTE-OPT-N003-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-N003-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N003",
+    "base_name": "Candidate Station (San Jose: BAT1)",
+    "position": [
+      37.326572,
+      -121.879202
+    ],
+    "lat": 37.326572,
+    "lon": -121.879202,
+    "route_id": "ROUTE-OPT-N003-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-N003-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N003",
+    "base_name": "Candidate Station (San Jose: BAT1)",
+    "position": [
+      37.326572,
+      -121.879202
+    ],
+    "lat": 37.326572,
+    "lon": -121.879202,
+    "route_id": "ROUTE-OPT-N003-04",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "OPT-N004-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N004",
+    "base_name": "Candidate Station (San Francisco: Financial District/South Beach)",
+    "position": [
+      37.789197,
+      -122.399969
+    ],
+    "lat": 37.789197,
+    "lon": -122.399969,
+    "route_id": "ROUTE-OPT-N004-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N004-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N004",
+    "base_name": "Candidate Station (San Francisco: Financial District/South Beach)",
+    "position": [
+      37.789197,
+      -122.399969
+    ],
+    "lat": 37.789197,
+    "lon": -122.399969,
+    "route_id": "ROUTE-OPT-N004-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N004-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N004",
+    "base_name": "Candidate Station (San Francisco: Financial District/South Beach)",
+    "position": [
+      37.789197,
+      -122.399969
+    ],
+    "lat": 37.789197,
+    "lon": -122.399969,
+    "route_id": "ROUTE-OPT-N004-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N004-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N004",
+    "base_name": "Candidate Station (San Francisco: Financial District/South Beach)",
+    "position": [
+      37.789197,
+      -122.399969
+    ],
+    "lat": 37.789197,
+    "lon": -122.399969,
+    "route_id": "ROUTE-OPT-N004-04",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N004-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "N004",
+    "base_name": "Candidate Station (San Francisco: Financial District/South Beach)",
+    "position": [
+      37.789197,
+      -122.399969
+    ],
+    "lat": 37.789197,
+    "lon": -122.399969,
+    "route_id": "ROUTE-OPT-N004-05",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N004-06",
+    "label": "Unit 06",
+    "allocation": "optimized",
+    "base_id": "N004",
+    "base_name": "Candidate Station (San Francisco: Financial District/South Beach)",
+    "position": [
+      37.789197,
+      -122.399969
+    ],
+    "lat": 37.789197,
+    "lon": -122.399969,
+    "route_id": "ROUTE-OPT-N004-06",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N005-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N005",
+    "base_name": "Candidate Station (San Jose: BAT2)",
+    "position": [
+      37.338503,
+      -121.815887
+    ],
+    "lat": 37.338503,
+    "lon": -121.815887,
+    "route_id": "ROUTE-OPT-N005-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-N005-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N005",
+    "base_name": "Candidate Station (San Jose: BAT2)",
+    "position": [
+      37.338503,
+      -121.815887
+    ],
+    "lat": 37.338503,
+    "lon": -121.815887,
+    "route_id": "ROUTE-OPT-N005-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-N005-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N005",
+    "base_name": "Candidate Station (San Jose: BAT2)",
+    "position": [
+      37.338503,
+      -121.815887
+    ],
+    "lat": 37.338503,
+    "lon": -121.815887,
+    "route_id": "ROUTE-OPT-N005-03",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "OPT-N005-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N005",
+    "base_name": "Candidate Station (San Jose: BAT2)",
+    "position": [
+      37.338503,
+      -121.815887
+    ],
+    "lat": 37.338503,
+    "lon": -121.815887,
+    "route_id": "ROUTE-OPT-N005-04",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-N005-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "N005",
+    "base_name": "Candidate Station (San Jose: BAT2)",
+    "position": [
+      37.338503,
+      -121.815887
+    ],
+    "lat": 37.338503,
+    "lon": -121.815887,
+    "route_id": "ROUTE-OPT-N005-05",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-N006-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N006",
+    "base_name": "Candidate Station (San Jose: BAT10)",
+    "position": [
+      37.300285,
+      -121.940586
+    ],
+    "lat": 37.300285,
+    "lon": -121.940586,
+    "route_id": "ROUTE-OPT-N006-01",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-N006-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N006",
+    "base_name": "Candidate Station (San Jose: BAT10)",
+    "position": [
+      37.300285,
+      -121.940586
+    ],
+    "lat": 37.300285,
+    "lon": -121.940586,
+    "route_id": "ROUTE-OPT-N006-02",
+    "zone_id": "san_jose_zone_0044"
+  },
+  {
+    "ambulance_id": "OPT-N006-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N006",
+    "base_name": "Candidate Station (San Jose: BAT10)",
+    "position": [
+      37.300285,
+      -121.940586
+    ],
+    "lat": 37.300285,
+    "lon": -121.940586,
+    "route_id": "ROUTE-OPT-N006-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-N006-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N006",
+    "base_name": "Candidate Station (San Jose: BAT10)",
+    "position": [
+      37.300285,
+      -121.940586
+    ],
+    "lat": 37.300285,
+    "lon": -121.940586,
+    "route_id": "ROUTE-OPT-N006-04",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-N007-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N007",
+    "base_name": "Candidate Station (San Jose: BAT13)",
+    "position": [
+      37.250366,
+      -121.83838
+    ],
+    "lat": 37.250366,
+    "lon": -121.83838,
+    "route_id": "ROUTE-OPT-N007-01",
+    "zone_id": "san_jose_zone_0045"
+  },
+  {
+    "ambulance_id": "OPT-N007-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N007",
+    "base_name": "Candidate Station (San Jose: BAT13)",
+    "position": [
+      37.250366,
+      -121.83838
+    ],
+    "lat": 37.250366,
+    "lon": -121.83838,
+    "route_id": "ROUTE-OPT-N007-02",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-N007-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N007",
+    "base_name": "Candidate Station (San Jose: BAT13)",
+    "position": [
+      37.250366,
+      -121.83838
+    ],
+    "lat": 37.250366,
+    "lon": -121.83838,
+    "route_id": "ROUTE-OPT-N007-03",
+    "zone_id": "san_jose_zone_0046"
+  },
+  {
+    "ambulance_id": "OPT-N008-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N008",
+    "base_name": "Candidate Station (San Francisco: Bayview Hunters Point)",
+    "position": [
+      37.733276,
+      -122.389981
+    ],
+    "lat": 37.733276,
+    "lon": -122.389981,
+    "route_id": "ROUTE-OPT-N008-01",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "OPT-N008-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N008",
+    "base_name": "Candidate Station (San Francisco: Bayview Hunters Point)",
+    "position": [
+      37.733276,
+      -122.389981
+    ],
+    "lat": 37.733276,
+    "lon": -122.389981,
+    "route_id": "ROUTE-OPT-N008-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N008-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N008",
+    "base_name": "Candidate Station (San Francisco: Bayview Hunters Point)",
+    "position": [
+      37.733276,
+      -122.389981
+    ],
+    "lat": 37.733276,
+    "lon": -122.389981,
+    "route_id": "ROUTE-OPT-N008-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N009-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N009",
+    "base_name": "Candidate Station (San Francisco: Sunset/Parkside)",
+    "position": [
+      37.750464,
+      -122.491599
+    ],
+    "lat": 37.750464,
+    "lon": -122.491599,
+    "route_id": "ROUTE-OPT-N009-01",
+    "zone_id": "san_francisco_zone_0034"
+  },
+  {
+    "ambulance_id": "OPT-N009-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N009",
+    "base_name": "Candidate Station (San Francisco: Sunset/Parkside)",
+    "position": [
+      37.750464,
+      -122.491599
+    ],
+    "lat": 37.750464,
+    "lon": -122.491599,
+    "route_id": "ROUTE-OPT-N009-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N009-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N009",
+    "base_name": "Candidate Station (San Francisco: Sunset/Parkside)",
+    "position": [
+      37.750464,
+      -122.491599
+    ],
+    "lat": 37.750464,
+    "lon": -122.491599,
+    "route_id": "ROUTE-OPT-N009-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N010-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N010",
+    "base_name": "Candidate Station (San Jose: BAT5)",
+    "position": [
+      37.379014,
+      -121.893687
+    ],
+    "lat": 37.379014,
+    "lon": -121.893687,
+    "route_id": "ROUTE-OPT-N010-01",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "OPT-N010-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N010",
+    "base_name": "Candidate Station (San Jose: BAT5)",
+    "position": [
+      37.379014,
+      -121.893687
+    ],
+    "lat": 37.379014,
+    "lon": -121.893687,
+    "route_id": "ROUTE-OPT-N010-02",
+    "zone_id": "san_jose_zone_0047"
+  },
+  {
+    "ambulance_id": "OPT-N010-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N010",
+    "base_name": "Candidate Station (San Jose: BAT5)",
+    "position": [
+      37.379014,
+      -121.893687
+    ],
+    "lat": 37.379014,
+    "lon": -121.893687,
+    "route_id": "ROUTE-OPT-N010-03",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-N011-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N011",
+    "base_name": "Candidate Station (San Francisco: Western Addition)",
+    "position": [
+      37.781896,
+      -122.429561
+    ],
+    "lat": 37.781896,
+    "lon": -122.429561,
+    "route_id": "ROUTE-OPT-N011-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N011-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N011",
+    "base_name": "Candidate Station (San Francisco: Western Addition)",
+    "position": [
+      37.781896,
+      -122.429561
+    ],
+    "lat": 37.781896,
+    "lon": -122.429561,
+    "route_id": "ROUTE-OPT-N011-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N012-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N012",
+    "base_name": "Candidate Station (San Francisco: Nob Hill)",
+    "position": [
+      37.790189,
+      -122.415758
+    ],
+    "lat": 37.790189,
+    "lon": -122.415758,
+    "route_id": "ROUTE-OPT-N012-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N012-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N012",
+    "base_name": "Candidate Station (San Francisco: Nob Hill)",
+    "position": [
+      37.790189,
+      -122.415758
+    ],
+    "lat": 37.790189,
+    "lon": -122.415758,
+    "route_id": "ROUTE-OPT-N012-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N012-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N012",
+    "base_name": "Candidate Station (San Francisco: Nob Hill)",
+    "position": [
+      37.790189,
+      -122.415758
+    ],
+    "lat": 37.790189,
+    "lon": -122.415758,
+    "route_id": "ROUTE-OPT-N012-03",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N013-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N013",
+    "base_name": "Candidate Station (San Jose: BAT29)",
+    "position": [
+      37.381073,
+      -121.892172
+    ],
+    "lat": 37.381073,
+    "lon": -121.892172,
+    "route_id": "ROUTE-OPT-N013-01",
+    "zone_id": "san_jose_zone_0043"
+  },
+  {
+    "ambulance_id": "OPT-N013-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N013",
+    "base_name": "Candidate Station (San Jose: BAT29)",
+    "position": [
+      37.381073,
+      -121.892172
+    ],
+    "lat": 37.381073,
+    "lon": -121.892172,
+    "route_id": "ROUTE-OPT-N013-02",
+    "zone_id": "san_jose_zone_0048"
+  },
+  {
+    "ambulance_id": "OPT-N013-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N013",
+    "base_name": "Candidate Station (San Jose: BAT29)",
+    "position": [
+      37.381073,
+      -121.892172
+    ],
+    "lat": 37.381073,
+    "lon": -121.892172,
+    "route_id": "ROUTE-OPT-N013-03",
+    "zone_id": "san_jose_zone_0047"
+  },
+  {
+    "ambulance_id": "OPT-N014-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N014",
+    "base_name": "Candidate Station (San Francisco: Castro/Upper Market)",
+    "position": [
+      37.763887,
+      -122.4328
+    ],
+    "lat": 37.763887,
+    "lon": -122.4328,
+    "route_id": "ROUTE-OPT-N014-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N014-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N014",
+    "base_name": "Candidate Station (San Francisco: Castro/Upper Market)",
+    "position": [
+      37.763887,
+      -122.4328
+    ],
+    "lat": 37.763887,
+    "lon": -122.4328,
+    "route_id": "ROUTE-OPT-N014-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N014-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N014",
+    "base_name": "Candidate Station (San Francisco: Castro/Upper Market)",
+    "position": [
+      37.763887,
+      -122.4328
+    ],
+    "lat": 37.763887,
+    "lon": -122.4328,
+    "route_id": "ROUTE-OPT-N014-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N015-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N015",
+    "base_name": "Candidate Station (San Francisco: Outer Richmond)",
+    "position": [
+      37.77805,
+      -122.493256
+    ],
+    "lat": 37.77805,
+    "lon": -122.493256,
+    "route_id": "ROUTE-OPT-N015-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N015-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N015",
+    "base_name": "Candidate Station (San Francisco: Outer Richmond)",
+    "position": [
+      37.77805,
+      -122.493256
+    ],
+    "lat": 37.77805,
+    "lon": -122.493256,
+    "route_id": "ROUTE-OPT-N015-02",
+    "zone_id": "san_francisco_zone_0025"
+  },
+  {
+    "ambulance_id": "OPT-N015-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N015",
+    "base_name": "Candidate Station (San Francisco: Outer Richmond)",
+    "position": [
+      37.77805,
+      -122.493256
+    ],
+    "lat": 37.77805,
+    "lon": -122.493256,
+    "route_id": "ROUTE-OPT-N015-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N015-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N015",
+    "base_name": "Candidate Station (San Francisco: Outer Richmond)",
+    "position": [
+      37.77805,
+      -122.493256
+    ],
+    "lat": 37.77805,
+    "lon": -122.493256,
+    "route_id": "ROUTE-OPT-N015-04",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N015-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "N015",
+    "base_name": "Candidate Station (San Francisco: Outer Richmond)",
+    "position": [
+      37.77805,
+      -122.493256
+    ],
+    "lat": 37.77805,
+    "lon": -122.493256,
+    "route_id": "ROUTE-OPT-N015-05",
+    "zone_id": "san_francisco_zone_0025"
+  },
+  {
+    "ambulance_id": "OPT-N016-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N016",
+    "base_name": "Candidate Station (San Francisco: North Beach)",
+    "position": [
+      37.804421,
+      -122.410116
+    ],
+    "lat": 37.804421,
+    "lon": -122.410116,
+    "route_id": "ROUTE-OPT-N016-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N016-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N016",
+    "base_name": "Candidate Station (San Francisco: North Beach)",
+    "position": [
+      37.804421,
+      -122.410116
+    ],
+    "lat": 37.804421,
+    "lon": -122.410116,
+    "route_id": "ROUTE-OPT-N016-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N016-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N016",
+    "base_name": "Candidate Station (San Francisco: North Beach)",
+    "position": [
+      37.804421,
+      -122.410116
+    ],
+    "lat": 37.804421,
+    "lon": -122.410116,
+    "route_id": "ROUTE-OPT-N016-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N017-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N017",
+    "base_name": "Candidate Station (San Francisco: West of Twin Peaks)",
+    "position": [
+      37.73646,
+      -122.460706
+    ],
+    "lat": 37.73646,
+    "lon": -122.460706,
+    "route_id": "ROUTE-OPT-N017-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N017-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N017",
+    "base_name": "Candidate Station (San Francisco: West of Twin Peaks)",
+    "position": [
+      37.73646,
+      -122.460706
+    ],
+    "lat": 37.73646,
+    "lon": -122.460706,
+    "route_id": "ROUTE-OPT-N017-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N017-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N017",
+    "base_name": "Candidate Station (San Francisco: West of Twin Peaks)",
+    "position": [
+      37.73646,
+      -122.460706
+    ],
+    "lat": 37.73646,
+    "lon": -122.460706,
+    "route_id": "ROUTE-OPT-N017-03",
+    "zone_id": "san_francisco_zone_0040"
+  },
+  {
+    "ambulance_id": "OPT-N017-04",
+    "label": "Unit 04",
+    "allocation": "optimized",
+    "base_id": "N017",
+    "base_name": "Candidate Station (San Francisco: West of Twin Peaks)",
+    "position": [
+      37.73646,
+      -122.460706
+    ],
+    "lat": 37.73646,
+    "lon": -122.460706,
+    "route_id": "ROUTE-OPT-N017-04",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N017-05",
+    "label": "Unit 05",
+    "allocation": "optimized",
+    "base_id": "N017",
+    "base_name": "Candidate Station (San Francisco: West of Twin Peaks)",
+    "position": [
+      37.73646,
+      -122.460706
+    ],
+    "lat": 37.73646,
+    "lon": -122.460706,
+    "route_id": "ROUTE-OPT-N017-05",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N018-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N018",
+    "base_name": "Candidate Station (San Francisco: Hayes Valley)",
+    "position": [
+      37.774981,
+      -122.427427
+    ],
+    "lat": 37.774981,
+    "lon": -122.427427,
+    "route_id": "ROUTE-OPT-N018-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N018-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N018",
+    "base_name": "Candidate Station (San Francisco: Hayes Valley)",
+    "position": [
+      37.774981,
+      -122.427427
+    ],
+    "lat": 37.774981,
+    "lon": -122.427427,
+    "route_id": "ROUTE-OPT-N018-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N018-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N018",
+    "base_name": "Candidate Station (San Francisco: Hayes Valley)",
+    "position": [
+      37.774981,
+      -122.427427
+    ],
+    "lat": 37.774981,
+    "lon": -122.427427,
+    "route_id": "ROUTE-OPT-N018-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N019-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N019",
+    "base_name": "Candidate Station (San Francisco: Chinatown)",
+    "position": [
+      37.796304,
+      -122.407362
+    ],
+    "lat": 37.796304,
+    "lon": -122.407362,
+    "route_id": "ROUTE-OPT-N019-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N019-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N019",
+    "base_name": "Candidate Station (San Francisco: Chinatown)",
+    "position": [
+      37.796304,
+      -122.407362
+    ],
+    "lat": 37.796304,
+    "lon": -122.407362,
+    "route_id": "ROUTE-OPT-N019-02",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N020-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N020",
+    "base_name": "Candidate Station (San Francisco: Marina)",
+    "position": [
+      37.800604,
+      -122.436405
+    ],
+    "lat": 37.800604,
+    "lon": -122.436405,
+    "route_id": "ROUTE-OPT-N020-01",
+    "zone_id": "san_francisco_zone_0016"
+  },
+  {
+    "ambulance_id": "OPT-N021-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N021",
+    "base_name": "Candidate Station (San Francisco: Excelsior)",
+    "position": [
+      37.719963,
+      -122.433142
+    ],
+    "lat": 37.719963,
+    "lon": -122.433142,
+    "route_id": "ROUTE-OPT-N021-01",
+    "zone_id": "san_francisco_zone_0004"
+  },
+  {
+    "ambulance_id": "OPT-N022-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N022",
+    "base_name": "Candidate Station (San Francisco: Russian Hill)",
+    "position": [
+      37.80059,
+      -122.420131
+    ],
+    "lat": 37.80059,
+    "lon": -122.420131,
+    "route_id": "ROUTE-OPT-N022-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N022-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N022",
+    "base_name": "Candidate Station (San Francisco: Russian Hill)",
+    "position": [
+      37.80059,
+      -122.420131
+    ],
+    "lat": 37.80059,
+    "lon": -122.420131,
+    "route_id": "ROUTE-OPT-N022-02",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N022-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N022",
+    "base_name": "Candidate Station (San Francisco: Russian Hill)",
+    "position": [
+      37.80059,
+      -122.420131
+    ],
+    "lat": 37.80059,
+    "lon": -122.420131,
+    "route_id": "ROUTE-OPT-N022-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N023-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N023",
+    "base_name": "Candidate Station (San Francisco: Bernal Heights)",
+    "position": [
+      37.741005,
+      -122.416837
+    ],
+    "lat": 37.741005,
+    "lon": -122.416837,
+    "route_id": "ROUTE-OPT-N023-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N024-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N024",
+    "base_name": "Candidate Station (San Francisco: Pacific Heights)",
+    "position": [
+      37.790239,
+      -122.433036
+    ],
+    "lat": 37.790239,
+    "lon": -122.433036,
+    "route_id": "ROUTE-OPT-N024-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N024-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N024",
+    "base_name": "Candidate Station (San Francisco: Pacific Heights)",
+    "position": [
+      37.790239,
+      -122.433036
+    ],
+    "lat": 37.790239,
+    "lon": -122.433036,
+    "route_id": "ROUTE-OPT-N024-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N025-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N025",
+    "base_name": "Candidate Station (San Francisco: Inner Sunset)",
+    "position": [
+      37.760701,
+      -122.464646
+    ],
+    "lat": 37.760701,
+    "lon": -122.464646,
+    "route_id": "ROUTE-OPT-N025-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N025-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N025",
+    "base_name": "Candidate Station (San Francisco: Inner Sunset)",
+    "position": [
+      37.760701,
+      -122.464646
+    ],
+    "lat": 37.760701,
+    "lon": -122.464646,
+    "route_id": "ROUTE-OPT-N025-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N025-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N025",
+    "base_name": "Candidate Station (San Francisco: Inner Sunset)",
+    "position": [
+      37.760701,
+      -122.464646
+    ],
+    "lat": 37.760701,
+    "lon": -122.464646,
+    "route_id": "ROUTE-OPT-N025-03",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N026-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N026",
+    "base_name": "Candidate Station (San Francisco: Lakeshore)",
+    "position": [
+      37.720385,
+      -122.479986
+    ],
+    "lat": 37.720385,
+    "lon": -122.479986,
+    "route_id": "ROUTE-OPT-N026-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N026-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N026",
+    "base_name": "Candidate Station (San Francisco: Lakeshore)",
+    "position": [
+      37.720385,
+      -122.479986
+    ],
+    "lat": 37.720385,
+    "lon": -122.479986,
+    "route_id": "ROUTE-OPT-N026-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N027-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N027",
+    "base_name": "Candidate Station (San Francisco: Haight Ashbury)",
+    "position": [
+      37.769505,
+      -122.444066
+    ],
+    "lat": 37.769505,
+    "lon": -122.444066,
+    "route_id": "ROUTE-OPT-N027-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N028-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N028",
+    "base_name": "Candidate Station (San Francisco: Outer Mission)",
+    "position": [
+      37.719418,
+      -122.443468
+    ],
+    "lat": 37.719418,
+    "lon": -122.443468,
+    "route_id": "ROUTE-OPT-N028-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N028-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N028",
+    "base_name": "Candidate Station (San Francisco: Outer Mission)",
+    "position": [
+      37.719418,
+      -122.443468
+    ],
+    "lat": 37.719418,
+    "lon": -122.443468,
+    "route_id": "ROUTE-OPT-N028-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N029-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N029",
+    "base_name": "Candidate Station (San Francisco: Oceanview/Merced/Ingleside)",
+    "position": [
+      37.717912,
+      -122.460807
+    ],
+    "lat": 37.717912,
+    "lon": -122.460807,
+    "route_id": "ROUTE-OPT-N029-01",
+    "zone_id": "san_francisco_zone_0023"
+  },
+  {
+    "ambulance_id": "OPT-N030-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N030",
+    "base_name": "Candidate Station (San Francisco: Lone Mountain/USF)",
+    "position": [
+      37.777867,
+      -122.449224
+    ],
+    "lat": 37.777867,
+    "lon": -122.449224,
+    "route_id": "ROUTE-OPT-N030-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N030-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N030",
+    "base_name": "Candidate Station (San Francisco: Lone Mountain/USF)",
+    "position": [
+      37.777867,
+      -122.449224
+    ],
+    "lat": 37.777867,
+    "lon": -122.449224,
+    "route_id": "ROUTE-OPT-N030-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N031-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N031",
+    "base_name": "Candidate Station (San Francisco: Mission Bay)",
+    "position": [
+      37.772873,
+      -122.393924
+    ],
+    "lat": 37.772873,
+    "lon": -122.393924,
+    "route_id": "ROUTE-OPT-N031-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N031-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N031",
+    "base_name": "Candidate Station (San Francisco: Mission Bay)",
+    "position": [
+      37.772873,
+      -122.393924
+    ],
+    "lat": 37.772873,
+    "lon": -122.393924,
+    "route_id": "ROUTE-OPT-N031-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N032-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N032",
+    "base_name": "Candidate Station (San Francisco: Inner Richmond)",
+    "position": [
+      37.780569,
+      -122.465378
+    ],
+    "lat": 37.780569,
+    "lon": -122.465378,
+    "route_id": "ROUTE-OPT-N032-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N032-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N032",
+    "base_name": "Candidate Station (San Francisco: Inner Richmond)",
+    "position": [
+      37.780569,
+      -122.465378
+    ],
+    "lat": 37.780569,
+    "lon": -122.465378,
+    "route_id": "ROUTE-OPT-N032-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N033-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N033",
+    "base_name": "Candidate Station (San Francisco: Visitacion Valley)",
+    "position": [
+      37.711854,
+      -122.413504
+    ],
+    "lat": 37.711854,
+    "lon": -122.413504,
+    "route_id": "ROUTE-OPT-N033-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N033-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N033",
+    "base_name": "Candidate Station (San Francisco: Visitacion Valley)",
+    "position": [
+      37.711854,
+      -122.413504
+    ],
+    "lat": 37.711854,
+    "lon": -122.413504,
+    "route_id": "ROUTE-OPT-N033-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N034-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N034",
+    "base_name": "Candidate Station (San Francisco: Noe Valley)",
+    "position": [
+      37.749833,
+      -122.432964
+    ],
+    "lat": 37.749833,
+    "lon": -122.432964,
+    "route_id": "ROUTE-OPT-N034-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N034-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N034",
+    "base_name": "Candidate Station (San Francisco: Noe Valley)",
+    "position": [
+      37.749833,
+      -122.432964
+    ],
+    "lat": 37.749833,
+    "lon": -122.432964,
+    "route_id": "ROUTE-OPT-N034-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N035-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N035",
+    "base_name": "Candidate Station (San Francisco: Potrero Hill)",
+    "position": [
+      37.759074,
+      -122.395545
+    ],
+    "lat": 37.759074,
+    "lon": -122.395545,
+    "route_id": "ROUTE-OPT-N035-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N036-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N036",
+    "base_name": "Candidate Station (San Francisco: Golden Gate Park)",
+    "position": [
+      37.769847,
+      -122.469066
+    ],
+    "lat": 37.769847,
+    "lon": -122.469066,
+    "route_id": "ROUTE-OPT-N036-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N036-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N036",
+    "base_name": "Candidate Station (San Francisco: Golden Gate Park)",
+    "position": [
+      37.769847,
+      -122.469066
+    ],
+    "lat": 37.769847,
+    "lon": -122.469066,
+    "route_id": "ROUTE-OPT-N036-02",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N037-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N037",
+    "base_name": "Candidate Station (San Francisco: Japantown)",
+    "position": [
+      37.785348,
+      -122.432836
+    ],
+    "lat": 37.785348,
+    "lon": -122.432836,
+    "route_id": "ROUTE-OPT-N037-01",
+    "zone_id": "san_francisco_zone_0041"
+  },
+  {
+    "ambulance_id": "OPT-N038-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N038",
+    "base_name": "Candidate Station (San Francisco: Portola)",
+    "position": [
+      37.726734,
+      -122.407533
+    ],
+    "lat": 37.726734,
+    "lon": -122.407533,
+    "route_id": "ROUTE-OPT-N038-01",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "OPT-N038-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N038",
+    "base_name": "Candidate Station (San Francisco: Portola)",
+    "position": [
+      37.726734,
+      -122.407533
+    ],
+    "lat": 37.726734,
+    "lon": -122.407533,
+    "route_id": "ROUTE-OPT-N038-02",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N039-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N039",
+    "base_name": "Candidate Station (San Francisco: Presidio Heights)",
+    "position": [
+      37.785677,
+      -122.452004
+    ],
+    "lat": 37.785677,
+    "lon": -122.452004,
+    "route_id": "ROUTE-OPT-N039-01",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N039-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N039",
+    "base_name": "Candidate Station (San Francisco: Presidio Heights)",
+    "position": [
+      37.785677,
+      -122.452004
+    ],
+    "lat": 37.785677,
+    "lon": -122.452004,
+    "route_id": "ROUTE-OPT-N039-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N040-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N040",
+    "base_name": "Candidate Station (San Francisco: Presidio)",
+    "position": [
+      37.803405,
+      -122.46715
+    ],
+    "lat": 37.803405,
+    "lon": -122.46715,
+    "route_id": "ROUTE-OPT-N040-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N041-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N041",
+    "base_name": "Candidate Station (San Francisco: Treasure Island)",
+    "position": [
+      37.824966,
+      -122.373403
+    ],
+    "lat": 37.824966,
+    "lon": -122.373403,
+    "route_id": "ROUTE-OPT-N041-01",
+    "zone_id": "san_francisco_zone_0005"
+  },
+  {
+    "ambulance_id": "OPT-N042-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N042",
+    "base_name": "Candidate Station (San Francisco: Twin Peaks)",
+    "position": [
+      37.749494,
+      -122.449843
+    ],
+    "lat": 37.749494,
+    "lon": -122.449843,
+    "route_id": "ROUTE-OPT-N042-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N043-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N043",
+    "base_name": "Candidate Station (San Francisco: Glen Park)",
+    "position": [
+      37.738243,
+      -122.432627
+    ],
+    "lat": 37.738243,
+    "lon": -122.432627,
+    "route_id": "ROUTE-OPT-N043-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N044-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N044",
+    "base_name": "Candidate Station (San Francisco: McLaren Park)",
+    "position": [
+      37.721002,
+      -122.413712
+    ],
+    "lat": 37.721002,
+    "lon": -122.413712,
+    "route_id": "ROUTE-OPT-N044-01",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N044-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N044",
+    "base_name": "Candidate Station (San Francisco: McLaren Park)",
+    "position": [
+      37.721002,
+      -122.413712
+    ],
+    "lat": 37.721002,
+    "lon": -122.413712,
+    "route_id": "ROUTE-OPT-N044-02",
+    "zone_id": "san_francisco_zone_0000"
+  },
+  {
+    "ambulance_id": "OPT-N044-03",
+    "label": "Unit 03",
+    "allocation": "optimized",
+    "base_id": "N044",
+    "base_name": "Candidate Station (San Francisco: McLaren Park)",
+    "position": [
+      37.721002,
+      -122.413712
+    ],
+    "lat": 37.721002,
+    "lon": -122.413712,
+    "route_id": "ROUTE-OPT-N044-03",
+    "zone_id": "san_francisco_zone_0018"
+  },
+  {
+    "ambulance_id": "OPT-N045-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N045",
+    "base_name": "Candidate Station (San Francisco: Seacliff)",
+    "position": [
+      37.786406,
+      -122.48714
+    ],
+    "lat": 37.786406,
+    "lon": -122.48714,
+    "route_id": "ROUTE-OPT-N045-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N046-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N046",
+    "base_name": "Candidate Station (San Francisco: Lincoln Park)",
+    "position": [
+      37.782598,
+      -122.496985
+    ],
+    "lat": 37.782598,
+    "lon": -122.496985,
+    "route_id": "ROUTE-OPT-N046-01",
+    "zone_id": "san_francisco_zone_0025"
+  },
+  {
+    "ambulance_id": "OPT-N046-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N046",
+    "base_name": "Candidate Station (San Francisco: Lincoln Park)",
+    "position": [
+      37.782598,
+      -122.496985
+    ],
+    "lat": 37.782598,
+    "lon": -122.496985,
+    "route_id": "ROUTE-OPT-N046-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N047-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N047",
+    "base_name": "Candidate Station (San Francisco: Unmapped San Francisco calls)",
+    "position": [
+      37.704556,
+      -122.34644
+    ],
+    "lat": 37.704556,
+    "lon": -122.34644,
+    "route_id": "ROUTE-OPT-N047-01",
+    "zone_id": "san_francisco_zone_0033"
+  },
+  {
+    "ambulance_id": "OPT-N047-02",
+    "label": "Unit 02",
+    "allocation": "optimized",
+    "base_id": "N047",
+    "base_name": "Candidate Station (San Francisco: Unmapped San Francisco calls)",
+    "position": [
+      37.704556,
+      -122.34644
+    ],
+    "lat": 37.704556,
+    "lon": -122.34644,
+    "route_id": "ROUTE-OPT-N047-02",
+    "zone_id": "san_francisco_zone_0035"
+  },
+  {
+    "ambulance_id": "OPT-N049-01",
+    "label": "Unit 01",
+    "allocation": "optimized",
+    "base_id": "N049",
+    "base_name": "Candidate Station (San Jose: MISC)",
+    "position": [
+      37.286691,
+      -121.872638
+    ],
+    "lat": 37.286691,
+    "lon": -121.872638,
+    "route_id": "ROUTE-OPT-N049-01",
+    "zone_id": "san_jose_zone_0045"
+  }
+]

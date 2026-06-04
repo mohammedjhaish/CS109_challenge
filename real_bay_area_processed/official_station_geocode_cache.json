@@ -1,0 +1,387 @@
+{
+  "San Jose:01": {
+    "lat": 37.3387273,
+    "lon": -121.8948577,
+    "display_name": "San Jose Fire Station Number 1, 225, North Market Street, Saint James Square Historic District, Japantown, San Jose, Santa Clara County, California, 95110, United States"
+  },
+  "San Jose:02": {
+    "lat": 37.3646058,
+    "lon": -121.8314603,
+    "display_name": "San Jose Fire Station 2, 2949, Alum Rock Avenue, Alum Rock, San Jose, Santa Clara County, California, 95127, United States"
+  },
+  "San Jose:03": {
+    "lat": 37.3232694,
+    "lon": -121.8785129,
+    "display_name": "San Jose Fire Station 3, 98, Martha Street, Spartan Keyes, San Jose, Santa Clara County, California, 95112, United States"
+  },
+  "San Jose:04": {
+    "lat": 37.314565,
+    "lon": -121.9231015,
+    "display_name": "San Jose Fire Station 4, 710, Leigh Avenue, Buena Vista, San Jose, Santa Clara County, California, 95128, United States"
+  },
+  "San Jose:05": {
+    "lat": 37.3658113,
+    "lon": -121.899366,
+    "display_name": "San Jose Fire Station 5, 1380, North 10th Street, Japantown, San Jose, Santa Clara County, California, 95112, United States"
+  },
+  "San Jose:06": {
+    "lat": 37.3014503,
+    "lon": -121.9037637,
+    "display_name": "San Jose Fire Station 6, 1386, Cherry Avenue, Willow Glen, San Jose, Santa Clara County, California, 95125, United States"
+  },
+  "San Jose:07": {
+    "lat": 37.3412449,
+    "lon": -121.9167062,
+    "display_name": "San Jose Fire Station 7, 800, Emory Street, College Park, Rose Garden, San Jose, Santa Clara County, California, 95126, United States"
+  },
+  "San Jose:08": {
+    "lat": 37.3436877,
+    "lon": -121.8740341,
+    "display_name": "San Jose Fire Station 8, 802, East Santa Clara Street, Luna Park, San Jose, Santa Clara County, California, 95112, United States"
+  },
+  "San Jose:09": {
+    "lat": 37.2639066,
+    "lon": -121.9155986,
+    "display_name": "3410, Ross Avenue, San Jose, Santa Clara County, California, 95124, United States"
+  },
+  "San Jose:10": {
+    "lat": 37.3181706,
+    "lon": -121.9437182,
+    "display_name": "San Jose Fire Station 10, 511, South Monroe Street, Rose Garden, San Jose, Santa Clara County, California, 95128, United States"
+  },
+  "San Jose:11": {
+    "lat": 37.2902671,
+    "lon": -121.7637873,
+    "display_name": "San Jose Fire Station 11, 2840, The Villages Parkway, Silver Creek, San Jose, Santa Clara County, California, 95135, United States"
+  },
+  "San Jose:12": {
+    "lat": 37.2429462,
+    "lon": -121.8489508,
+    "display_name": "San Jose Fire Station 12, 5912, Cahalan Avenue, San Jose, Santa Clara County, California, 95123, United States"
+  },
+  "San Jose:13": {
+    "lat": 37.2674234,
+    "lon": -121.8663864,
+    "display_name": "San Jose Fire Station 13, 4380, Pearl Avenue, Branham, Robertsville, San Jose, Santa Clara County, California, 95136, United States"
+  },
+  "San Jose:14": {
+    "lat": 37.3024408,
+    "lon": -121.9798424,
+    "display_name": "San Jose Fire Station 14, 1201, San Tomas Aquino Road, San Jose, Santa Clara County, California, 95117, United States"
+  },
+  "San Jose:15": {
+    "lat": 37.3013993,
+    "lon": -122.0233854,
+    "display_name": "San Jose Fire Station 15, 1248, South Blaney Avenue, San Jose, Santa Clara County, California, 95129, United States"
+  },
+  "San Jose:16": {
+    "lat": 37.3278828,
+    "lon": -121.8318662,
+    "display_name": "San Jose Fire Station 16, 2001, South King Road, San Jose, Santa Clara County, California, 95122, United States"
+  },
+  "San Jose:17": {
+    "lat": 37.2472212,
+    "lon": -121.8853039,
+    "display_name": "San Jose Fire Station 17, 5170, Coniston Way, San Jose, Santa Clara County, California, 95118, United States"
+  },
+  "San Jose:18": {
+    "lat": 37.2729912,
+    "lon": -121.8289622,
+    "display_name": "San Jose Fire Station 18, 4430, Monterey Road, San Jose, Santa Clara County, California, 95111, United States"
+  },
+  "San Jose:19": {
+    "lat": 37.3993249,
+    "lon": -121.847231,
+    "display_name": "San Jose Fire Station 19, 3292, Sierra Road, Berryessa, San Jose, Santa Clara County, California, 95132, United States"
+  },
+  "San Jose:20": {
+    "lat": 37.3520118,
+    "lon": -121.9218061,
+    "display_name": "Aircraft Rescue and Fire Fighting Facility, 1120, Coleman Avenue, North San Jose, San Jose, Santa Clara County, California, 95110, United States"
+  },
+  "San Jose:21": {
+    "lat": 37.3411228,
+    "lon": -121.805108,
+    "display_name": "San Jose Fire Station 21, 2100, South White Road, San Jose, Santa Clara County, California, 95148, United States"
+  },
+  "San Jose:22": {
+    "lat": 37.222049,
+    "lon": -121.867674,
+    "display_name": "San Jose Fire Station 22, 6461, Bose Lane, Crossgate, Almaden Valley, San Jose, Santa Clara County, California, 95120, United States"
+  },
+  "San Jose:23": {
+    "lat": 37.4017313,
+    "lon": -121.8791009,
+    "display_name": "San Jose Fire Station 23, 1771, Via Cinco De Mayo, Berryessa, San Jose, Santa Clara County, California, 95132, United States"
+  },
+  "San Jose:24": {
+    "lat": 37.2995532,
+    "lon": -121.8019355,
+    "display_name": "San Jose Fire Station 24, 1924, Yerba Buena Road, Silver Creek, San Jose, Santa Clara County, California, 95121, United States"
+  },
+  "San Jose:25": {
+    "lat": 37.4272167,
+    "lon": -121.9683163,
+    "display_name": "San Jose Fire Station Number 25, 5125, Wilson Way, Alviso, San Jose, Santa Clara County, California, 95134, United States"
+  },
+  "San Jose:26": {
+    "lat": 37.3066302,
+    "lon": -121.8490402,
+    "display_name": "San Jose Fire Station 26, 528, Tully Road, San Jose, Santa Clara County, California, 95111, United States"
+  },
+  "San Jose:27": {
+    "lat": 37.232744,
+    "lon": -121.7717933,
+    "display_name": "San Jose Fire Station 27, 6027, San Ignacio Avenue, San Jose, Santa Clara County, California, 95119, United States"
+  },
+  "San Jose:28": {
+    "lat": 37.1995211,
+    "lon": -121.8247322,
+    "display_name": "San Jose Fire Station 28, 19911, McKean Road, San Jose, Santa Clara County, California, 95120, United States"
+  },
+  "San Jose:29": {
+    "lat": 37.4011076,
+    "lon": -121.9338651,
+    "display_name": "San Jose Fire Station 29, 199, Innovation Drive, North San Jose, San Jose, Santa Clara County, California, 95134, United States"
+  },
+  "San Jose:30": {
+    "lat": 37.325183,
+    "lon": -121.8954907,
+    "display_name": "San Jose Fire Station 30, 454, Auzerais Avenue, Buena Vista, San Jose, Santa Clara County, California, 95126, United States"
+  },
+  "San Jose:31": {
+    "lat": 37.3152292,
+    "lon": -121.7744607,
+    "display_name": "San Jose Fire Station 31, 3100, Ruby Avenue, Evergreen, San Jose, Santa Clara County, California, 95135, United States"
+  },
+  "San Jose:34": {
+    "lat": 37.3604977,
+    "lon": -121.8675374,
+    "display_name": "San Jose Fire Department, 1634, Las Plumas Avenue, Little Portugal, San Jose, Santa Clara County, California, 95133, United States"
+  },
+  "San Jose:35": {
+    "lat": 37.2518095,
+    "lon": -121.8054975,
+    "display_name": "Fire Station 35, 135, Poughkeepsie Road, San Jose, Santa Clara County, California, 95123, United States"
+  },
+  "San Jose:37": {
+    "lat": 37.2906248,
+    "lon": -121.8886574,
+    "display_name": "San Jose Fire Station 37, 2191, Lincoln Avenue, Dry Creek, San Jose, Santa Clara County, California, 95125, United States"
+  },
+  "San Francisco:1": {
+    "lat": 37.7794167,
+    "lon": -122.4041,
+    "display_name": "San Francisco Fire Station 1, 935, Folsom Street, West SoMa, Tenderloin, South of Market, San Francisco, California, 94107, United States"
+  },
+  "San Francisco:2": {
+    "lat": 37.7970177,
+    "lon": -122.409903,
+    "display_name": "San Francisco Fire Station 2, 1340, Powell Street, Chinatown, South of Market, San Francisco, California, 94133, United States"
+  },
+  "San Francisco:3": {
+    "lat": 37.7866453,
+    "lon": -122.41932,
+    "display_name": "San Francisco Fire Station 3, 1067, Post Street, Lower Nob Hill, Tenderloin, South of Market, San Francisco, California, 94109, United States"
+  },
+  "San Francisco:4": {
+    "lat": 37.7728017,
+    "lon": -122.3891338,
+    "display_name": "San Francisco Fire Station 4, 449, Mission Rock Street, Mission Bay, San Francisco, California, 94158, United States"
+  },
+  "San Francisco:5": {
+    "lat": 37.7804403,
+    "lon": -122.4307565,
+    "display_name": "San Francisco Fire Station 5, 1301, Turk Street, Fillmore District, Western Addition, San Francisco, California, 94115, United States"
+  },
+  "San Francisco:6": {
+    "lat": 37.7671333,
+    "lon": -122.4308728,
+    "display_name": "San Francisco Fire Station 6, 135, Sanchez Street, Duboce Triangle, San Francisco, California, 94114, United States"
+  },
+  "San Francisco:7": {
+    "lat": 37.7601493,
+    "lon": -122.4151498,
+    "display_name": "San Francisco Fire Station 7, 2300, Folsom Street, Mission, San Francisco, California, 94110, United States"
+  },
+  "San Francisco:8": {
+    "lat": 37.7772643,
+    "lon": -122.396732,
+    "display_name": "San Francisco Fire Station 8, 36, Bluxome Street, Mission Bay, San Francisco, California, 94107, United States"
+  },
+  "San Francisco:9": {
+    "lat": 37.7452413,
+    "lon": -122.4012604,
+    "display_name": "San Francisco Fire Station 9, 2245, Jerrold Avenue, Bayview District, San Francisco, California, 94124, United States"
+  },
+  "San Francisco:10": {
+    "lat": 37.7856096,
+    "lon": -122.4468208,
+    "display_name": "San Francisco Fire Station 10, 655, Presidio Avenue, Western Addition, San Francisco, California, 94115, United States"
+  },
+  "San Francisco:11": {
+    "lat": 37.7487702,
+    "lon": -122.4264568,
+    "display_name": "San Francisco Fire Station 11, 3880, 26th Street, Noe Valley, Mission, San Francisco, California, 94110, United States"
+  },
+  "San Francisco:12": {
+    "lat": 37.7634971,
+    "lon": -122.4526425,
+    "display_name": "San Francisco Fire Station 12, 1145, Stanyan Street, Cole Valley, Haight-Ashbury, Richmond District, San Francisco, California, 94117, United States"
+  },
+  "San Francisco:13": {
+    "lat": 37.7955302,
+    "lon": -122.4013816,
+    "display_name": "San Francisco Fire Station 13, 530, Sansome Street, Financial District, South of Market, San Francisco, California, 94111, United States"
+  },
+  "San Francisco:14": {
+    "lat": 37.7790025,
+    "lon": -122.4860393,
+    "display_name": "San Francisco Fire Station 14, 551, 26th Avenue, Richmond District, San Francisco, California, 94121, United States"
+  },
+  "San Francisco:15": {
+    "lat": 37.7234522,
+    "lon": -122.4528989,
+    "display_name": "San Francisco Fire Station 15, 1000, Ocean Avenue, Westwood Park, Ingleside, San Francisco, California, 94112, United States"
+  },
+  "San Francisco:16": {
+    "lat": 37.798667,
+    "lon": -122.4367344,
+    "display_name": "San Francisco Fire Station 16, 2251, Greenwich Street, Cow Hollow, Marina District, San Francisco, California, 94123, United States"
+  },
+  "San Francisco:17": {
+    "lat": 37.7275127,
+    "lon": -122.3850437,
+    "display_name": "San Francisco Fire Station 17, 1295, Shafter Avenue, Bayview District, San Francisco, California, 94124, United States"
+  },
+  "San Francisco:18": {
+    "lat": 37.7509913,
+    "lon": -122.4905561,
+    "display_name": "San Francisco Fire Station 18, 1935, 32nd Avenue, Parkside, Sunset District, San Francisco, California, 94166, United States"
+  },
+  "San Francisco:19": {
+    "lat": 37.7278448,
+    "lon": -122.4789131,
+    "display_name": "San Francisco Fire Station 19, 390, Buckingham Way, San Francisco, California, 94132, United States"
+  },
+  "San Francisco:20": {
+    "lat": 37.7511787,
+    "lon": -122.4562311,
+    "display_name": "San Francisco Fire Station 20, 285, Olympia Way, Midtown Terrace, San Francisco, California, 94131, United States"
+  },
+  "San Francisco:21": {
+    "lat": 37.7754221,
+    "lon": -122.4403113,
+    "display_name": "San Francisco Fire Station 21, 1443, Grove Street, Panhandle, San Francisco, California, 94117, United States"
+  },
+  "San Francisco:22": {
+    "lat": 37.7639839,
+    "lon": -122.4736896,
+    "display_name": "San Francisco Fire Station 22, 1290, 16th Avenue, Inner Sunset, Richmond District, San Francisco, California, 94122, United States"
+  },
+  "San Francisco:23": {
+    "lat": 37.7614186,
+    "lon": -122.5046368,
+    "display_name": "San Francisco Fire Station 23, 1348, 45th Avenue, Outer Sunset, Sunset District, San Francisco, California, 94121, United States"
+  },
+  "San Francisco:24": {
+    "lat": 37.753129,
+    "lon": -122.4411063,
+    "display_name": "San Francisco Fire Station 24, 100, Hoffman Avenue, Noe Valley, Mission, San Francisco, California, 94131, United States"
+  },
+  "San Francisco:25": {
+    "lat": 37.7471421,
+    "lon": -122.3874597,
+    "display_name": "3305, 3rd Street, Bayview District, San Francisco, California, 94124, United States"
+  },
+  "San Francisco:26": {
+    "lat": 37.7402754,
+    "lon": -122.4332915,
+    "display_name": "San Francisco Fire Station 26, 80, Digby Street, Glen Park, San Francisco, California, 94131, United States"
+  },
+  "San Francisco:28": {
+    "lat": 37.8025574,
+    "lon": -122.4093845,
+    "display_name": "San Francisco Fire Station 28, 1814, Stockton Street, Telegraph Hill, North Beach, San Francisco, California, 94133, United States"
+  },
+  "San Francisco:29": {
+    "lat": 37.7661604,
+    "lon": -122.4043895,
+    "display_name": "San Francisco Fire Station 29, 299, Vermont Street, Potrero Hill, South of Market, San Francisco, California, 94103, United States"
+  },
+  "San Francisco:31": {
+    "lat": 37.7798512,
+    "lon": -122.4712068,
+    "display_name": "San Francisco Fire Station 31, 441, 12th Avenue, Inner Richmond, Richmond District, San Francisco, California, 94118, United States"
+  },
+  "San Francisco:32": {
+    "lat": 37.736298,
+    "lon": -122.4211977,
+    "display_name": "San Francisco Fire Station 32, 194, Park Street, St. Mary's Park, San Francisco, California, 94110, United States"
+  },
+  "San Francisco:33": {
+    "lat": 37.710862,
+    "lon": -122.4586023,
+    "display_name": "San Francisco Fire Station 33, 8, Capitol Avenue, Ocean View, Ingleside, San Francisco, California, 94112, United States"
+  },
+  "San Francisco:34": {
+    "lat": 37.7794435,
+    "lon": -122.5026391,
+    "display_name": "499, 41st Avenue, Outer Richmond, San Francisco, California, 94121, United States"
+  },
+  "San Francisco:36": {
+    "lat": 37.7749817,
+    "lon": -122.4212385,
+    "display_name": "San Francisco Fire Station 36, 109, Oak Street, Hayes Valley, Civic Center, Mission, San Francisco, California, 94102, United States"
+  },
+  "San Francisco:37": {
+    "lat": 37.7574059,
+    "lon": -122.3992349,
+    "display_name": "San Francisco Fire Station 37, 798, Wisconsin Street, Potrero Terrace, Potrero Hill, Mission, San Francisco, California, 94107, United States"
+  },
+  "San Francisco:38": {
+    "lat": 37.7896875,
+    "lon": -122.4298575,
+    "display_name": "San Francisco Fire Station 38, 2150, California Street, Japantown, Western Addition, San Francisco, California, 95115, United States"
+  },
+  "San Francisco:39": {
+    "lat": 37.7400219,
+    "lon": -122.4586757,
+    "display_name": "San Francisco Fire Station 39, 1091, Portola Drive, San Francisco, California, 94127, United States"
+  },
+  "San Francisco:40": {
+    "lat": 37.7476219,
+    "lon": -122.4752903,
+    "display_name": "San Francisco Fire Station 40, 2155, 18th Avenue, Inner Parkside, Inner Sunset, Sunset District, San Francisco, California, 94116, United States"
+  },
+  "San Francisco:41": {
+    "lat": 37.7933823,
+    "lon": -122.4165096,
+    "display_name": "San Francisco Fire Station 41, 1325, Leavenworth Street, Polk Gulch, Nob Hill, South of Market, San Francisco, California, 94109, United States"
+  },
+  "San Francisco:42": {
+    "lat": 37.7315829,
+    "lon": -122.405558,
+    "display_name": "San Francisco Fire Station 42, 2430, San Bruno Avenue, Silver Terrace, Portola, Bayview District, San Francisco, California, 94134, United States"
+  },
+  "San Francisco:43": {
+    "lat": 37.7162557,
+    "lon": -122.4315289,
+    "display_name": "720, Moscow Street, Crocker-Amazon, San Francisco, California, 94112, United States"
+  },
+  "San Francisco:44": {
+    "lat": 37.7166527,
+    "lon": -122.4004296,
+    "display_name": "San Francisco Fire Station 44, 1298, Girard Street, Visitacion Valley, Portola, Bayview District, San Francisco, California, 94134, United States"
+  },
+  "San Francisco:49": {
+    "lat": 37.7446106,
+    "lon": -122.4018933,
+    "display_name": "San Francisco Fire Station 49, 2241, Jerrold Avenue, Bayview District, San Francisco, California, 94124, United States"
+  },
+  "San Francisco:51": {
+    "lat": 37.8015569,
+    "lon": -122.4554679,
+    "display_name": "San Francisco Fire Station 51, 218, Lincoln Boulevard, San Francisco, California, 94129, United States"
+  }
+}

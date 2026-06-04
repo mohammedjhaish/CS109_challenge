@@ -1,0 +1,241 @@
+zone_id,zone_name,base_id,base_name,straight_line_miles,estimated_road_miles
+Z000,San Francisco,B000,San Francisco EMS Base,0.19,0.243
+Z000,San Francisco,B001,Oakland EMS Base,8.87,11.353
+Z000,San Francisco,B002,Berkeley EMS Base,9.618,12.311
+Z000,San Francisco,B003,Hayward EMS Base,19.597,25.084
+Z000,San Francisco,B004,Fremont EMS Base,28.466,36.437
+Z000,San Francisco,B005,San Jose EMS Base,42.455,54.343
+Z000,San Francisco,B006,Palo Alto EMS Base,27.146,34.747
+Z000,San Francisco,B007,San Mateo EMS Base,15.794,20.216
+Z000,San Francisco,B008,San Rafael EMS Base,14.828,18.98
+Z000,San Francisco,B009,Vallejo EMS Base,24.415,31.251
+Z000,San Francisco,B010,Concord EMS Base,24.821,31.771
+Z000,San Francisco,B011,Livermore EMS Base,36.612,46.864
+Z001,Oakland,B000,San Francisco EMS Base,8.517,10.901
+Z001,Oakland,B001,Oakland EMS Base,0.568,0.727
+Z001,Oakland,B002,Berkeley EMS Base,4.679,5.99
+Z001,Oakland,B003,Hayward EMS Base,13.651,17.473
+Z001,Oakland,B004,Fremont EMS Base,23.685,30.317
+Z001,Oakland,B005,San Jose EMS Base,38.82,49.69
+Z001,Oakland,B006,Palo Alto EMS Base,25.527,32.674
+Z001,Oakland,B007,San Mateo EMS Base,17.592,22.517
+Z001,Oakland,B008,San Rafael EMS Base,17.789,22.77
+Z001,Oakland,B009,Vallejo EMS Base,20.755,26.566
+Z001,Oakland,B010,Concord EMS Base,17.316,22.164
+Z001,Oakland,B011,Livermore EMS Base,29.224,37.407
+Z002,Berkeley,B000,San Francisco EMS Base,10.601,13.57
+Z002,Berkeley,B001,Oakland EMS Base,4.771,6.107
+Z002,Berkeley,B002,Berkeley EMS Base,0.989,1.265
+Z002,Berkeley,B003,Hayward EMS Base,17.149,21.95
+Z002,Berkeley,B004,Fremont EMS Base,27.404,35.077
+Z002,Berkeley,B005,San Jose EMS Base,42.773,54.75
+Z002,Berkeley,B006,Palo Alto EMS Base,30.03,38.439
+Z002,Berkeley,B007,San Mateo EMS Base,22.13,28.326
+Z002,Berkeley,B008,San Rafael EMS Base,15.01,19.212
+Z002,Berkeley,B009,Vallejo EMS Base,16.127,20.642
+Z002,Berkeley,B010,Concord EMS Base,14.463,18.512
+Z002,Berkeley,B011,Livermore EMS Base,31.003,39.684
+Z003,Richmond,B000,San Francisco EMS Base,11.949,15.295
+Z003,Richmond,B001,Oakland EMS Base,10.317,13.206
+Z003,Richmond,B002,Berkeley EMS Base,5.48,7.014
+Z003,Richmond,B003,Hayward EMS Base,23.154,29.637
+Z003,Richmond,B004,Fremont EMS Base,33.388,42.736
+Z003,Richmond,B005,San Jose EMS Base,48.696,62.33
+Z003,Richmond,B006,Palo Alto EMS Base,35.44,45.364
+Z003,Richmond,B007,San Mateo EMS Base,26.285,33.645
+Z003,Richmond,B008,San Rafael EMS Base,9.499,12.159
+Z003,Richmond,B009,Vallejo EMS Base,12.639,16.178
+Z003,Richmond,B010,Concord EMS Base,16.627,21.283
+Z003,Richmond,B011,Livermore EMS Base,36.655,46.919
+Z004,Hayward,B000,San Francisco EMS Base,19.996,25.595
+Z004,Hayward,B001,Oakland EMS Base,13.528,17.316
+Z004,Hayward,B002,Berkeley EMS Base,18.047,23.1
+Z004,Hayward,B003,Hayward EMS Base,0.354,0.454
+Z004,Hayward,B004,Fremont EMS Base,9.931,12.712
+Z004,Hayward,B005,San Jose EMS Base,25.423,32.542
+Z004,Hayward,B006,Palo Alto EMS Base,15.508,19.851
+Z004,Hayward,B007,San Mateo EMS Base,16.138,20.657
+Z004,Hayward,B008,San Rafael EMS Base,31.79,40.691
+Z004,Hayward,B009,Vallejo EMS Base,31.629,40.485
+Z004,Hayward,B010,Concord EMS Base,21.781,27.879
+Z004,Hayward,B011,Livermore EMS Base,17.518,22.423
+Z005,Fremont,B000,San Francisco EMS Base,28.338,36.273
+Z005,Fremont,B001,Oakland EMS Base,23.05,29.503
+Z005,Fremont,B002,Berkeley EMS Base,27.707,35.465
+Z005,Fremont,B003,Hayward EMS Base,10.076,12.897
+Z005,Fremont,B004,Fremont EMS Base,0.207,0.266
+Z005,Fremont,B005,San Jose EMS Base,15.744,20.153
+Z005,Fremont,B006,Palo Alto EMS Base,10.811,13.838
+Z005,Fremont,B007,San Mateo EMS Base,19.178,24.548
+Z005,Fremont,B008,San Rafael EMS Base,41.199,52.735
+Z005,Fremont,B009,Vallejo EMS Base,41.146,52.667
+Z005,Fremont,B010,Concord EMS Base,30.198,38.654
+Z005,Fremont,B011,Livermore EMS Base,15.36,19.661
+Z006,San Jose,B000,San Francisco EMS Base,42.004,53.765
+Z006,San Jose,B001,Oakland EMS Base,38.115,48.788
+Z006,San Jose,B002,Berkeley EMS Base,42.924,54.943
+Z006,San Jose,B003,Hayward EMS Base,25.552,32.707
+Z006,San Jose,B004,Fremont EMS Base,15.371,19.674
+Z006,San Jose,B005,San Jose EMS Base,0.854,1.093
+Z006,San Jose,B006,Palo Alto EMS Base,15.977,20.45
+Z006,San Jose,B007,San Mateo EMS Base,28.998,37.117
+Z006,San Jose,B008,San Rafael EMS Base,55.878,71.524
+Z006,San Jose,B009,Vallejo EMS Base,56.722,72.604
+Z006,San Jose,B010,Concord EMS Base,45.425,58.144
+Z006,San Jose,B011,Livermore EMS Base,24.481,31.336
+Z007,Santa Clara,B000,San Francisco EMS Base,38.628,49.444
+Z007,Santa Clara,B001,Oakland EMS Base,35.253,45.124
+Z007,Santa Clara,B002,Berkeley EMS Base,40.124,51.359
+Z007,Santa Clara,B003,Hayward EMS Base,23.138,29.617
+Z007,Santa Clara,B004,Fremont EMS Base,13.362,17.103
+Z007,Santa Clara,B005,San Jose EMS Base,4.715,6.035
+Z007,Santa Clara,B006,Palo Alto EMS Base,12.162,15.568
+Z007,Santa Clara,B007,San Mateo EMS Base,25.214,32.274
+Z007,Santa Clara,B008,San Rafael EMS Base,52.743,67.511
+Z007,Santa Clara,B009,Vallejo EMS Base,54.436,69.678
+Z007,Santa Clara,B010,Concord EMS Base,43.751,56.001
+Z007,Santa Clara,B011,Livermore EMS Base,24.802,31.747
+Z008,Sunnyvale,B000,San Francisco EMS Base,35.026,44.833
+Z008,Sunnyvale,B001,Oakland EMS Base,32.431,41.512
+Z008,Sunnyvale,B002,Berkeley EMS Base,37.35,47.807
+Z008,Sunnyvale,B003,Hayward EMS Base,21.172,27.1
+Z008,Sunnyvale,B004,Fremont EMS Base,12.531,16.039
+Z008,Sunnyvale,B005,San Jose EMS Base,9.282,11.881
+Z008,Sunnyvale,B006,Palo Alto EMS Base,8.024,10.271
+Z008,Sunnyvale,B007,San Mateo EMS Base,21.004,26.885
+Z008,Sunnyvale,B008,San Rafael EMS Base,49.434,63.276
+Z008,Sunnyvale,B009,Vallejo EMS Base,52.267,66.901
+Z008,Sunnyvale,B010,Concord EMS Base,42.442,54.326
+Z008,Sunnyvale,B011,Livermore EMS Base,26.175,33.505
+Z009,Palo Alto,B000,San Francisco EMS Base,27.516,35.221
+Z009,Palo Alto,B001,Oakland EMS Base,25.779,32.997
+Z009,Palo Alto,B002,Berkeley EMS Base,30.687,39.279
+Z009,Palo Alto,B003,Hayward EMS Base,16.268,20.823
+Z009,Palo Alto,B004,Fremont EMS Base,11.176,14.305
+Z009,Palo Alto,B005,San Jose EMS Base,16.488,21.104
+Z009,Palo Alto,B006,Palo Alto EMS Base,0.536,0.686
+Z009,Palo Alto,B007,San Mateo EMS Base,13.286,17.006
+Z009,Palo Alto,B008,San Rafael EMS Base,42.118,53.911
+Z009,Palo Alto,B009,Vallejo EMS Base,46.22,59.162
+Z009,Palo Alto,B010,Concord EMS Base,37.742,48.31
+Z009,Palo Alto,B011,Livermore EMS Base,26.553,33.988
+Z010,Mountain View,B000,San Francisco EMS Base,32.527,41.635
+Z010,Mountain View,B001,Oakland EMS Base,30.399,38.911
+Z010,Mountain View,B002,Berkeley EMS Base,35.323,45.213
+Z010,Mountain View,B003,Hayward EMS Base,19.809,25.356
+Z010,Mountain View,B004,Fremont EMS Base,12.255,15.686
+Z010,Mountain View,B005,San Jose EMS Base,12.104,15.493
+Z010,Mountain View,B006,Palo Alto EMS Base,5.401,6.913
+Z010,Mountain View,B007,San Mateo EMS Base,18.22,23.322
+Z010,Mountain View,B008,San Rafael EMS Base,47.068,60.247
+Z010,Mountain View,B009,Vallejo EMS Base,50.551,64.705
+Z010,Mountain View,B010,Concord EMS Base,41.287,52.848
+Z010,Mountain View,B011,Livermore EMS Base,26.851,34.37
+Z011,Redwood City,B000,San Francisco EMS Base,22.339,28.594
+Z011,Redwood City,B001,Oakland EMS Base,22.007,28.169
+Z011,Redwood City,B002,Berkeley EMS Base,26.774,34.271
+Z011,Redwood City,B003,Hayward EMS Base,15.39,19.7
+Z011,Redwood City,B004,Fremont EMS Base,14.306,18.312
+Z011,Redwood City,B005,San Jose EMS Base,22.401,28.673
+Z011,Redwood City,B006,Palo Alto EMS Base,5.764,7.378
+Z011,Redwood City,B007,San Mateo EMS Base,7.411,9.486
+Z011,Redwood City,B008,San Rafael EMS Base,37.158,47.562
+Z011,Redwood City,B009,Vallejo EMS Base,42.814,54.802
+Z011,Redwood City,B010,Concord EMS Base,35.896,45.947
+Z011,Redwood City,B011,Livermore EMS Base,29.263,37.457
+Z012,San Mateo,B000,San Francisco EMS Base,15.45,19.776
+Z012,San Mateo,B001,Oakland EMS Base,16.962,21.711
+Z012,San Mateo,B002,Berkeley EMS Base,21.315,27.283
+Z012,San Mateo,B003,Hayward EMS Base,15.199,19.454
+Z012,San Mateo,B004,Fremont EMS Base,18.59,23.795
+Z012,San Mateo,B005,San Jose EMS Base,29.282,37.481
+Z012,San Mateo,B006,Palo Alto EMS Base,12.779,16.357
+Z012,San Mateo,B007,San Mateo EMS Base,0.887,1.135
+Z012,San Mateo,B008,San Rafael EMS Base,30.342,38.838
+Z012,San Mateo,B009,Vallejo EMS Base,37.602,48.13
+Z012,San Mateo,B010,Concord EMS Base,32.728,41.892
+Z012,San Mateo,B011,Livermore EMS Base,31.919,40.856
+Z013,Daly City,B000,San Francisco EMS Base,6.45,8.256
+Z013,Daly City,B001,Oakland EMS Base,13.932,17.833
+Z013,Daly City,B002,Berkeley EMS Base,15.953,20.42
+Z013,Daly City,B003,Hayward EMS Base,21.097,27.005
+Z013,Daly City,B004,Fremont EMS Base,28.218,36.118
+Z013,Daly City,B005,San Jose EMS Base,40.669,52.057
+Z013,Daly City,B006,Palo Alto EMS Base,24.403,31.236
+Z013,Daly City,B007,San Mateo EMS Base,11.646,14.907
+Z013,Daly City,B008,San Rafael EMS Base,20.05,25.663
+Z013,Daly City,B009,Vallejo EMS Base,31.025,39.712
+Z013,Daly City,B010,Concord EMS Base,30.749,39.358
+Z013,Daly City,B011,Livermore EMS Base,38.803,49.667
+Z014,San Rafael,B000,San Francisco EMS Base,15.067,19.286
+Z014,San Rafael,B001,Oakland EMS Base,18.858,24.139
+Z014,San Rafael,B002,Berkeley EMS Base,14.901,19.073
+Z014,San Rafael,B003,Hayward EMS Base,32.013,40.977
+Z014,San Rafael,B004,Fremont EMS Base,41.917,53.654
+Z014,San Rafael,B005,San Jose EMS Base,56.707,72.585
+Z014,San Rafael,B006,Palo Alto EMS Base,42.004,53.766
+Z014,San Rafael,B007,San Mateo EMS Base,30.739,39.346
+Z014,San Rafael,B008,San Rafael EMS Base,0.922,1.181
+Z014,San Rafael,B009,Vallejo EMS Base,17.393,22.263
+Z014,San Rafael,B010,Concord EMS Base,26.297,33.66
+Z014,San Rafael,B011,Livermore EMS Base,46.734,59.82
+Z015,Vallejo,B000,San Francisco EMS Base,24.581,31.464
+Z015,Vallejo,B001,Oakland EMS Base,20.798,26.621
+Z015,Vallejo,B002,Berkeley EMS Base,16.264,20.818
+Z015,Vallejo,B003,Hayward EMS Base,31.237,39.984
+Z015,Vallejo,B004,Fremont EMS Base,41.286,52.846
+Z015,Vallejo,B005,San Jose EMS Base,56.804,72.71
+Z015,Vallejo,B006,Palo Alto EMS Base,45.661,58.447
+Z015,Vallejo,B007,San Mateo EMS Base,38.172,48.86
+Z015,Vallejo,B008,San Rafael EMS Base,16.591,21.237
+Z015,Vallejo,B009,Vallejo EMS Base,0.097,0.124
+Z015,Vallejo,B010,Concord EMS Base,14.084,18.027
+Z015,Vallejo,B011,Livermore EMS Base,39.964,51.153
+Z016,Concord,B000,San Francisco EMS Base,25.594,32.76
+Z016,Concord,B001,Oakland EMS Base,17.409,22.283
+Z016,Concord,B002,Berkeley EMS Base,16.004,20.485
+Z016,Concord,B003,Hayward EMS Base,21.291,27.252
+Z016,Concord,B004,Fremont EMS Base,29.957,38.345
+Z016,Concord,B005,San Jose EMS Base,44.901,57.473
+Z016,Concord,B006,Palo Alto EMS Base,37.007,47.369
+Z016,Concord,B007,San Mateo EMS Base,33.682,43.113
+Z016,Concord,B008,San Rafael EMS Base,26.326,33.697
+Z016,Concord,B009,Vallejo EMS Base,15.144,19.384
+Z016,Concord,B010,Concord EMS Base,1.004,1.285
+Z016,Concord,B011,Livermore EMS Base,25.433,32.554
+Z017,Walnut Creek,B000,San Francisco EMS Base,21.65,27.712
+Z017,Walnut Creek,B001,Oakland EMS Base,12.987,16.623
+Z017,Walnut Creek,B002,Berkeley EMS Base,12.619,16.153
+Z017,Walnut Creek,B003,Hayward EMS Base,16.431,21.032
+Z017,Walnut Creek,B004,Fremont EMS Base,25.529,32.678
+Z017,Walnut Creek,B005,San Jose EMS Base,40.757,52.169
+Z017,Walnut Creek,B006,Palo Alto EMS Base,32.093,41.079
+Z017,Walnut Creek,B007,San Mateo EMS Base,28.699,36.735
+Z017,Walnut Creek,B008,San Rafael EMS Base,24.899,31.871
+Z017,Walnut Creek,B009,Vallejo EMS Base,17.061,21.839
+Z017,Walnut Creek,B010,Concord EMS Base,5.119,6.552
+Z017,Walnut Creek,B011,Livermore EMS Base,23.089,29.554
+Z018,Livermore,B000,San Francisco EMS Base,36.296,46.459
+Z018,Livermore,B001,Oakland EMS Base,28.205,36.102
+Z018,Livermore,B002,Berkeley EMS Base,31.391,40.181
+Z018,Livermore,B003,Hayward EMS Base,17.339,22.194
+Z018,Livermore,B004,Fremont EMS Base,15.225,19.488
+Z018,Livermore,B005,San Jose EMS Base,24.247,31.037
+Z018,Livermore,B006,Palo Alto EMS Base,25.998,33.278
+Z018,Livermore,B007,San Mateo EMS Base,32.427,41.507
+Z018,Livermore,B008,San Rafael EMS Base,45.522,58.269
+Z018,Livermore,B009,Vallejo EMS Base,39.593,50.679
+Z018,Livermore,B010,Concord EMS Base,25.826,33.057
+Z018,Livermore,B011,Livermore EMS Base,0.474,0.607
+Z019,Antioch,B000,San Francisco EMS Base,37.225,47.648
+Z019,Antioch,B001,Oakland EMS Base,28.462,36.431
+Z019,Antioch,B002,Berkeley EMS Base,28.031,35.88
+Z019,Antioch,B003,Hayward EMS Base,27.539,35.25
+Z019,Antioch,B004,Fremont EMS Base,33.222,42.525
+Z019,Antioch,B005,San Jose EMS Base,46.036,58.927
+Z019,Antioch,B006,Palo Alto EMS Base,42.529,54.437
+Z019,Antioch,B007,San Mateo EMS Base,42.555,54.471
+Z019,Antioch,B008,San Rafael EMS Base,38.641,49.46
+Z019,Antioch,B009,Vallejo EMS Base,25.562,32.72
+Z019,Antioch,B010,Concord EMS Base,13.297,17.02
+Z019,Antioch,B011,Livermore EMS Base,22.706,29.063

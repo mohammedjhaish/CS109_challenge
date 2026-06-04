@@ -1,0 +1,257 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "SF-MIS",
+        "neighborhood": "Mission District",
+        "county": "San Francisco County",
+        "population": 64200,
+        "predicted_calls_daily": 11.8,
+        "current_response_minutes": 8.9,
+        "optimized_response_minutes": 5.8,
+        "probability_over_8": 0.18,
+        "equity_risk_score": 82,
+        "current_ambulances": 1,
+        "optimized_ambulances": 2,
+        "recommendation": "Demand peaks after the evening commute and the zone has a high share of residents who face mobility barriers. Adding one ambulance nearby cuts the longest waits without pulling coverage from adjacent neighborhoods."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.435,37.748],[-122.405,37.748],[-122.405,37.775],[-122.435,37.775],[-122.435,37.748]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "SF-SOM",
+        "neighborhood": "SoMa",
+        "county": "San Francisco County",
+        "population": 48500,
+        "predicted_calls_daily": 10.6,
+        "current_response_minutes": 7.6,
+        "optimized_response_minutes": 5.3,
+        "probability_over_8": 0.13,
+        "equity_risk_score": 76,
+        "current_ambulances": 1,
+        "optimized_ambulances": 1,
+        "recommendation": "SoMa has steady all-day call activity and fast access to several arterials. The model keeps one dedicated unit here while nearby optimized bases provide backup during surges."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.415,37.775],[-122.385,37.775],[-122.385,37.797],[-122.415,37.797],[-122.415,37.775]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "SF-BAY",
+        "neighborhood": "Bayview",
+        "county": "San Francisco County",
+        "population": 37600,
+        "predicted_calls_daily": 8.1,
+        "current_response_minutes": 10.2,
+        "optimized_response_minutes": 6.1,
+        "probability_over_8": 0.21,
+        "equity_risk_score": 91,
+        "current_ambulances": 0,
+        "optimized_ambulances": 1,
+        "recommendation": "Bayview is farther from the existing central units and carries one of the highest equity-risk scores. The optimized plan adds local coverage to reduce the number of calls that wait longer than eight minutes."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.405,37.715],[-122.365,37.715],[-122.365,37.748],[-122.405,37.748],[-122.405,37.715]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "SF-RIC",
+        "neighborhood": "Richmond District",
+        "county": "San Francisco County",
+        "population": 59800,
+        "predicted_calls_daily": 6.8,
+        "current_response_minutes": 7.1,
+        "optimized_response_minutes": 6.2,
+        "probability_over_8": 0.11,
+        "equity_risk_score": 54,
+        "current_ambulances": 1,
+        "optimized_ambulances": 1,
+        "recommendation": "Coverage remains stable. The neighborhood has moderate demand and an existing unit can continue serving it while the new plan focuses extra capacity on zones with larger access gaps."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.505,37.772],[-122.455,37.772],[-122.455,37.793],[-122.505,37.793],[-122.505,37.772]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "OAK-DTW",
+        "neighborhood": "Downtown Oakland",
+        "county": "Alameda County",
+        "population": 52100,
+        "predicted_calls_daily": 12.7,
+        "current_response_minutes": 9.4,
+        "optimized_response_minutes": 5.4,
+        "probability_over_8": 0.16,
+        "equity_risk_score": 86,
+        "current_ambulances": 1,
+        "optimized_ambulances": 2,
+        "recommendation": "Downtown Oakland has the highest predicted call density in the mock forecast. A second unit absorbs overlapping calls during commute hours and improves backup coverage for West Oakland."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.285,37.785],[-122.245,37.785],[-122.245,37.815],[-122.285,37.815],[-122.285,37.785]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "OAK-FRU",
+        "neighborhood": "Fruitvale",
+        "county": "Alameda County",
+        "population": 55200,
+        "predicted_calls_daily": 11.4,
+        "current_response_minutes": 11.1,
+        "optimized_response_minutes": 5.9,
+        "probability_over_8": 0.19,
+        "equity_risk_score": 94,
+        "current_ambulances": 0,
+        "optimized_ambulances": 1,
+        "recommendation": "Fruitvale combines high forecast demand, longer current travel paths, and the dashboard's highest equity-risk score. The model prioritizes a nearby ambulance because the improvement is large and concentrated among residents with the weakest baseline access."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.235,37.755],[-122.195,37.755],[-122.195,37.785],[-122.235,37.785],[-122.235,37.755]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "BER-CEN",
+        "neighborhood": "Central Berkeley",
+        "county": "Alameda County",
+        "population": 42700,
+        "predicted_calls_daily": 7.4,
+        "current_response_minutes": 7.8,
+        "optimized_response_minutes": 6.4,
+        "probability_over_8": 0.12,
+        "equity_risk_score": 63,
+        "current_ambulances": 1,
+        "optimized_ambulances": 1,
+        "recommendation": "Berkeley keeps its current unit. Demand is meaningful, but travel links and nearby optimized Oakland coverage keep additional ambulances more valuable elsewhere."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.285,37.855],[-122.245,37.855],[-122.245,37.885],[-122.285,37.885],[-122.285,37.855]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "HAY-CEN",
+        "neighborhood": "Central Hayward",
+        "county": "Alameda County",
+        "population": 61100,
+        "predicted_calls_daily": 9.2,
+        "current_response_minutes": 9.7,
+        "optimized_response_minutes": 6.7,
+        "probability_over_8": 0.2,
+        "equity_risk_score": 80,
+        "current_ambulances": 0,
+        "optimized_ambulances": 1,
+        "recommendation": "Hayward sits between existing clusters and currently receives slower backup responses. The optimized plan fills that geographic gap with one unit, improving both local response and regional resilience."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.115,37.645],[-122.075,37.645],[-122.075,37.685],[-122.115,37.685],[-122.115,37.645]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "SM-DTW",
+        "neighborhood": "Downtown San Mateo",
+        "county": "San Mateo County",
+        "population": 49800,
+        "predicted_calls_daily": 7.1,
+        "current_response_minutes": 7.5,
+        "optimized_response_minutes": 6.0,
+        "probability_over_8": 0.1,
+        "equity_risk_score": 58,
+        "current_ambulances": 1,
+        "optimized_ambulances": 1,
+        "recommendation": "San Mateo remains a balanced anchor for the Peninsula. One ambulance is retained because its location provides efficient access north and south without a major equity penalty."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.345,37.545],[-122.305,37.545],[-122.305,37.585],[-122.345,37.585],[-122.345,37.545]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "RWC-DTW",
+        "neighborhood": "Redwood City",
+        "county": "San Mateo County",
+        "population": 47600,
+        "predicted_calls_daily": 7.8,
+        "current_response_minutes": 8.4,
+        "optimized_response_minutes": 6.2,
+        "probability_over_8": 0.14,
+        "equity_risk_score": 67,
+        "current_ambulances": 0,
+        "optimized_ambulances": 1,
+        "recommendation": "The forecast identifies a recurring Peninsula coverage gap. A Redwood City unit shortens travel distance for local calls and reduces reliance on San Mateo during overlapping incidents."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.255,37.465],[-122.215,37.465],[-122.215,37.505],[-122.255,37.505],[-122.255,37.465]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "PA-CEN",
+        "neighborhood": "Palo Alto",
+        "county": "Santa Clara County",
+        "population": 39200,
+        "predicted_calls_daily": 5.6,
+        "current_response_minutes": 6.9,
+        "optimized_response_minutes": 6.3,
+        "probability_over_8": 0.08,
+        "equity_risk_score": 39,
+        "current_ambulances": 1,
+        "optimized_ambulances": 0,
+        "recommendation": "Palo Alto has comparatively lower risk and good access from adjacent Peninsula units. The model shifts its dedicated ambulance toward Redwood City while preserving acceptable response times here."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.165,37.425],[-122.125,37.425],[-122.125,37.465],[-122.165,37.465],[-122.165,37.425]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "SJC-DTW",
+        "neighborhood": "Downtown San Jose",
+        "county": "Santa Clara County",
+        "population": 78200,
+        "predicted_calls_daily": 12.2,
+        "current_response_minutes": 9.1,
+        "optimized_response_minutes": 5.6,
+        "probability_over_8": 0.15,
+        "equity_risk_score": 83,
+        "current_ambulances": 1,
+        "optimized_ambulances": 2,
+        "recommendation": "Downtown San Jose is a high-volume southern anchor. Two optimized units improve local response during overlapping calls and keep a nearby ambulance available for neighboring communities."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-121.915,37.315],[-121.865,37.315],[-121.865,37.355],[-121.915,37.355],[-121.915,37.315]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "SC-CEN",
+        "neighborhood": "Santa Clara",
+        "county": "Santa Clara County",
+        "population": 68500,
+        "predicted_calls_daily": 8.7,
+        "current_response_minutes": 8.2,
+        "optimized_response_minutes": 6.4,
+        "probability_over_8": 0.12,
+        "equity_risk_score": 61,
+        "current_ambulances": 1,
+        "optimized_ambulances": 1,
+        "recommendation": "Santa Clara retains one ambulance. The optimized San Jose units provide additional surge support while the local ambulance protects west-side response times."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-121.985,37.335],[-121.935,37.335],[-121.935,37.375],[-121.985,37.375],[-121.985,37.335]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "FRE-CEN",
+        "neighborhood": "Central Fremont",
+        "county": "Alameda County",
+        "population": 73500,
+        "predicted_calls_daily": 8.4,
+        "current_response_minutes": 8.8,
+        "optimized_response_minutes": 6.5,
+        "probability_over_8": 0.17,
+        "equity_risk_score": 69,
+        "current_ambulances": 0,
+        "optimized_ambulances": 1,
+        "recommendation": "Fremont is a large zone with long backup travel paths. One optimized unit closes the East Bay-to-South Bay gap and lowers the chance that residents wait longer than eight minutes."
+      },
+      "geometry": { "type": "Polygon", "coordinates": [[[-122.005,37.525],[-121.955,37.525],[-121.955,37.575],[-122.005,37.575],[-122.005,37.525]]] }
+    }
+  ]
+}
